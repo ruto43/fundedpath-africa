@@ -1,138 +1,30 @@
-<!doctype html>
-<html lang="en" data-theme="dark"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FundedPath Africa | Scholarships Fellowships Internships for African Students</title>
-<meta name="description" content="Funded scholarships, fellowships and internships for African students. Kenya and global deadlines, official links, no fees.">
-<meta property="og:title" content="FundedPath Africa"><meta property="og:description" content="258+ funded opportunities for African students. Closing-soon deadlines, official links."><meta property="og:image" content="logo.webp">
-<link rel="icon" href="logo.webp">
-<script>/* Analytics: set ID to enable GA4. Events also pushed to dataLayer for GTM/Plausible. */
-window.ANALYTICS_ID='';window.dataLayer=window.dataLayer||[];
-function track(e,p){window.dataLayer.push({event:e,...(p||{})});if(window.gtag)gtag('event',e,p||{})}
-if(window.ANALYTICS_ID){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+window.ANALYTICS_ID;document.head.appendChild(s);window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',window.ANALYTICS_ID)}
-</script>
-<style>
-:root{--bg:#071a3a;--card:#0d2a57;--text:#fff;--muted:#cbd8f2;--gold:#f2c14e;--border:#ffffff26;--chip:#12356e}
-[data-theme=light]{--bg:#f7f3ea;--card:#fff;--text:#10244a;--muted:#52617d;--border:#10244a26;--chip:#efe6d2}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:var(--bg);color:var(--text);padding-bottom:0}
-header{padding:26px 5vw 10px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-header img{width:88px;height:88px;border-radius:18px;border:2px solid var(--gold)}
-h1{font-family:Georgia,serif;font-size:clamp(30px,6vw,60px);margin:0;line-height:1.05}
-.gold{color:var(--gold)}.muted{color:var(--muted)}
-button,select,input{padding:11px 14px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:15px;cursor:pointer}
-.bar{display:flex;gap:10px;flex-wrap:wrap;padding:14px 5vw}.bar input{flex:2;min-width:220px}
-.chips{display:flex;gap:8px;flex-wrap:wrap;padding:0 5vw 16px}
-.chip{border-radius:99px;background:var(--chip);padding:8px 14px;font-weight:600}
-.chip.on{background:var(--gold);color:#10244a;border-color:var(--gold)}
-main{padding:0 5vw 50px}
-.strip{display:flex;gap:14px;overflow-x:auto;padding:6px 2px 18px;scroll-snap-type:x mandatory}
-.strip .card{min-width:280px;max-width:320px;scroll-snap-align:start;border:2px solid var(--gold)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
-.card h3{margin:4px 0}.tag{display:inline-block;background:var(--gold);color:#10244a;padding:4px 9px;border-radius:99px;font-weight:700;font-size:12px;margin-right:4px}
-.count{font-size:22px;font-weight:800;color:var(--gold)}
-a{color:var(--gold);font-weight:700}
-.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
-.actions a,.actions button{text-decoration:none;font-size:14px;padding:9px 12px;border-radius:10px;border:1px solid var(--border);background:transparent;color:var(--text)}
-.actions .apply{background:var(--gold);color:#10244a;border-color:var(--gold)}
-section.panel{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px;margin:26px 0}
-footer{padding:30px 5vw 90px;color:var(--muted)}
-dialog{border:1px solid var(--border);border-radius:18px;background:var(--card);color:var(--text);max-width:min(640px,92vw);padding:24px}
-dialog::backdrop{background:#000a}
-#sticky{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:2px solid var(--gold);padding:10px 14px;display:none;gap:10px;align-items:center;z-index:50}
-#sticky .name{flex:1;font-weight:700;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-@media(max-width:700px){#sticky.show{display:flex}body{padding-bottom:70px}}
-</style></head><body>
-<header><img src="logo.webp" alt="FundedPath Africa logo"><div>
-<div class="gold"><b>FUNDEDPATH AFRICA · KENYA &amp; THE WORLD</b></div>
-<h1>Funded scholarships for African students</h1>
-<p class="muted" id="stats">Loading opportunities…</p></div>
-<button onclick="toggleTheme()" aria-label="Toggle dark light mode">☀️ / 🌙</button></header>
-
-<div class="bar"><input id="q" placeholder="Search CEMA, Chevening, Kenya…" aria-label="Search">
-<select id="type" aria-label="Type"><option value="">All types</option></select>
-<select id="sort" aria-label="Sort"><option value="deadline">Sort: deadline soonest</option><option value="name">Sort: name</option></select></div>
-
-<nav class="chips" id="chips" aria-label="Quick filters"></nav>
-
-<main>
-<h2>⏰ Closing soon</h2><div class="strip" id="closing"></div>
-
-<section class="panel" id="alerts"><h2>🔔 Deadline alerts</h2>
-<p class="muted">Get closing-soon opportunities for your country and level. Alerts are launching soon — register your interest and follow daily deadlines on X meanwhile.</p>
-<form id="alertForm"><input required type="email" id="alertEmail" placeholder="Your email" aria-label="Email">
-<input id="alertCountry" placeholder="Country (e.g. Kenya)" aria-label="Country">
-<select id="alertLevel"><option>Undergraduate</option><option>Master's</option><option>PhD</option><option>Recent graduate</option></select>
-<button type="submit">Notify me</button></form><p id="alertMsg" class="gold"></p></section>
-
-<h2 id="allTitle">All opportunities</h2><div class="grid" id="grid"></div>
-
-<section class="panel" id="trust"><h2>🛡️ How we verify — and stay safe</h2>
-<ul>
-<li><b>Official links only:</b> every listing links to the provider, university, government or embassy page — we never host application forms.</li>
-<li><b>Last verified:</b> dated listings show when we last checked the official page. Typical windows are labelled where a cycle date is not yet published.</li>
-<li><b>No fees, ever:</b> FundedPath Africa never charges to apply. <b>Scam warning:</b> if anyone asks for an application, processing or “activation” fee, or payment via personal M-Pesa, it is not us and likely not the provider — stop and report it.</li>
-<li><b>Check before you apply:</b> confirm deadline, eligibility and documents on the official page; deadlines can change.</li>
-</ul></section>
-</main>
-<footer>FundedPath Africa · Daily deadlines on X <a href="https://x.com/ruto46998" target="_blank" rel="noopener">@ruto46998</a> · Official provider links · No application fees.</footer>
-
-<dialog id="detail"></dialog>
-<div id="sticky"><span class="name" id="stickyName"></span><button id="stickySave">☆ Save</button><a id="stickyShare" target="_blank" rel="noopener">WhatsApp</a><a id="stickyApply" class="apply" target="_blank" rel="noopener" style="background:var(--gold);color:#10244a;padding:11px 14px;border-radius:12px;text-decoration:none">Apply →</a></div>
-
-<script>
-let D=[],chip='all';
-const $=id=>document.getElementById(id);
-const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const favs=()=>JSON.parse(localStorage.favs||'[]');
-function toggleTheme(){let t=document.documentElement.dataset.theme=='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.theme=t;track('theme_toggle',{theme:t})}
-document.documentElement.dataset.theme=localStorage.theme||'dark';
-function daysLeft(x){if(!x.deadline)return null;return Math.ceil((new Date(x.deadline+'T23:59:59')-Date.now())/864e5)}
-function wa(x){return 'https://wa.me/?text='+encodeURIComponent('🎓 '+x.name+(x.deadline?' — deadline '+x.deadline:'')+'\n'+(x.url||'')+'\nMore funded opportunities: FundedPath Africa')}
-function card(x,strip){
- const d=daysLeft(x),saved=favs().includes(x.id);
- return `<article class="card"><div><span class="tag">${esc(x.type||'Opportunity')}</span>${x.kenya?'<span class="tag">🇰🇪 Kenya</span>':''}</div>
- <h3>${esc(x.name)}</h3><p class="muted">${esc(x.country)}${x.levels?' · '+esc(x.levels):''}</p>
- ${strip&&d!==null?`<div class="count">${d<0?'Closed':d===0?'Closes today!':d+' days left'}</div>`:''}
- <p>${esc(x.description)}</p><p><b>${esc(x.funding)}</b></p>
- <p class="gold"><b>${x.deadline?'Deadline: '+esc(x.deadline):esc(x.window||'Typical window — check official page')}</b></p>
- <p class="muted" style="font-size:13px">${x.last_verified?'✓ Last verified '+esc(x.last_verified):'Source: '+esc(x.source||'Official')} · Official link</p>
- <div class="actions">
- ${x.url?`<a class="apply" href="${esc(x.url)}" target="_blank" rel="noopener" onclick="track('apply_click',{name:'${esc(x.name)}'})">Official apply →</a>`:''}
- <button onclick="toggleFav('${x.id}')">${saved?'★ Saved':'☆ Save'}</button>
- <a href="${wa(x)}" target="_blank" rel="noopener" onclick="track('whatsapp_share',{name:'${esc(x.name)}'})">WhatsApp</a>
- <button onclick="showDetail('${x.id}')">Details</button>
- <a href="${esc(x.report_url)}" target="_blank" rel="noopener" onclick="track('report_broken',{name:'${esc(x.name)}'})">Report broken</a>
- </div></article>`}
-function toggleFav(id){let f=favs();f=f.includes(id)?f.filter(v=>v!==id):[...f,id];localStorage.favs=JSON.stringify(f);track('favourite_toggle',{id});render();renderChips()}
-function showDetail(id){const x=D.find(v=>v.id===id);if(!x)return;
- $('detail').innerHTML=`<button onclick="document.getElementById('detail').close()" style="float:right">✕</button>`+card(x,true);
- $('detail').showModal();track('detail_view',{name:x.name});
- $('stickyName').textContent=x.name;$('stickyApply').href=x.url||'#';$('stickyShare').href=wa(x);
- $('stickySave').textContent=favs().includes(id)?'★ Saved':'☆ Save';
- $('stickySave').onclick=()=>{toggleFav(id);showDetail(id)};
- $('sticky').classList.add('show')}
-const CHIPS=[['all','All'],['kenya','🇰🇪 Kenya'],['fully','Fully funded'],['jan','Closing in January'],['Internship','Internships'],['Scholarship','Scholarships'],['Fellowship','Fellowships'],['saved','★ Saved']];
-function renderChips(){$('chips').innerHTML=CHIPS.map(([k,l])=>`<button class="chip ${chip===k?'on':''}" onclick="setChip('${k}')">${l}${k==='saved'?' ('+favs().length+')':''}</button>`).join('')}
-function setChip(k){chip=k;track('chip_filter',{chip:k});renderChips();render()}
-function chipMatch(x){if(chip==='all')return true;if(chip==='kenya')return x.kenya;
- if(chip==='fully')return /fully/i.test(x.funding||'');
- if(chip==='jan')return x.deadline&&x.deadline.slice(5,7)==='01';
- if(chip==='saved')return favs().includes(x.id);
- return x.type===chip||(chip==='Internship'&&/internship/i.test(x.type||''))}
-function render(){let q=$('q').value.toLowerCase(),t=$('type').value;
- let out=D.filter(x=>(!q||JSON.stringify(x).toLowerCase().includes(q))&&(!t||x.type===t)&&chipMatch(x));
- out.sort((a,b)=>$('sort').value==='name'?a.name.localeCompare(b.name):(a.deadline||'9999').localeCompare(b.deadline||'9999'));
- $('grid').innerHTML=out.map(x=>card(x)).join('')||'<p>No matches. Try another filter.</p>';
- $('allTitle').textContent='Opportunities ('+out.length+')';
- $('stats').textContent=D.length+' opportunities · '+D.filter(x=>x.kenya).length+' Kenya-linked · '+favs().length+' saved · Updated 30 Dec 2026'}
-$('alertForm').addEventListener('submit',e=>{e.preventDefault();
- const v={email:$('alertEmail').value,country:$('alertCountry').value,level:$('alertLevel').value,at:new Date().toISOString()};
- localStorage.alertInterest=JSON.stringify(v);track('alert_signup',{level:v.level});
- $('alertMsg').textContent='✓ Registered interest — alerts launching soon. Follow @ruto46998 on X for daily deadlines meanwhile.'});
-fetch('data.json').then(r=>r.json()).then(d=>{D=d;
- const soon=d.filter(x=>{const n=daysLeft(x);return n!==null&&n>=0}).sort((a,b)=>a.deadline.localeCompare(b.deadline));
- $('closing').innerHTML=soon.map(x=>card(x,true)).join('')||'<p>No dated deadlines right now.</p>';
- [...new Set(d.map(x=>x.type).filter(Boolean))].sort().forEach(t=>$('type').innerHTML+=`<option>${esc(t)}</option>`);
- renderChips();render();track('page_view',{count:d.length})});
-['q','type','sort'].forEach(id=>$(id).addEventListener('input',render));
-</script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | FundedPath Africa</title><meta name="description" content="Funded scholarships, fellowships and internships for African students, with official links and deadlines.">
+<meta property="og:title" content="Home | FundedPath Africa"><meta property="og:description" content="Funded scholarships, fellowships and internships for African students, with official links and deadlines."><meta property="og:image" content="https://fundedpath-africa.netlify.app/logo.webp"><meta property="og:type" content="website">
+<link rel="icon" href="logo.webp"><link rel="stylesheet" href="style.css"><script>document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script></head>
+<body><header><a class="brand" href="index.html"><img src="logo.webp" alt="FundedPath Africa logo"><span>FundedPath <em>Africa</em></span></a>
+<button id="theme" aria-label="Toggle dark light mode">◐</button><nav><a class="on" href="index.html">Home</a><a class="" href="opportunities.html">Opportunities</a><a class="" href="kenya.html">Kenya</a><a class="" href="closing-soon.html">Closing Soon</a><a class="" href="scholarships.html">Scholarships</a><a class="" href="fellowships.html">Fellowships</a><a class="" href="internships.html">Internships</a><a class="" href="about.html">About</a><a class="" href="contact.html">Contact</a></nav><div class="social"><span>Visit us:</span><a href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D" target="_blank" rel="noopener" aria-label="WhatsApp Channel"><b>💬</b> WhatsApp Channel</a><a href="https://x.com/ruto46998" target="_blank" rel="noopener" aria-label="X"><b>𝕏</b> X</a><a href="https://facebook.com/FundedPathAfrica" target="_blank" rel="noopener" aria-label="Facebook"><b>f</b> Facebook</a><a href="https://www.linkedin.com/company/fundedpath-africa" target="_blank" rel="noopener" aria-label="LinkedIn"><b>in</b> LinkedIn</a></div></header>
+<main><section class="hero"><img class="heroLogo" src="logo.webp" alt="FundedPath Africa"><h1>Funded scholarships, fellowships &amp; internships for African students</h1>
+<p>275 verified opportunities with official application links, deadlines and funding — free, no application fees ever.</p>
+<form action="opportunities.html"><input name="q" type="search" placeholder="Search scholarships, countries, levels…"><button class="btn">Search</button></form><div class="social heroSocial"><span>Visit us:</span><a href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D" target="_blank" rel="noopener" aria-label="WhatsApp Channel"><b>💬</b> WhatsApp Channel</a><a href="https://x.com/ruto46998" target="_blank" rel="noopener" aria-label="X"><b>𝕏</b> X</a><a href="https://facebook.com/FundedPathAfrica" target="_blank" rel="noopener" aria-label="Facebook"><b>f</b> Facebook</a><a href="https://www.linkedin.com/company/fundedpath-africa" target="_blank" rel="noopener" aria-label="LinkedIn"><b>in</b> LinkedIn</a></div></section>
+<section><h2>Browse by category</h2><div class="cats"><a href="opportunities.html"><span>🎓</span><strong>Opportunities</strong><small>275 opportunities</small></a><a href="kenya.html"><span>🇰🇪</span><strong>Kenya Opportunities</strong><small>10 opportunities</small></a><a href="closing-soon.html"><span>⏰</span><strong>Closing Soon</strong><small>4 opportunities</small></a><a href="scholarships.html"><span>🏆</span><strong>Scholarships</strong><small>159 opportunities</small></a><a href="fellowships.html"><span>🤝</span><strong>Fellowships</strong><small>63 opportunities</small></a><a href="internships.html"><span>💼</span><strong>Internships</strong><small>50 opportunities</small></a></div></section>
+<section><h2>⏰ Closing soon — confirmed deadlines</h2><div class="grid"><article class="card" data-search="cema internship program 2027 internship kenya recent graduates 6 months, 10 places" data-type="Internship">
+<span class="tag">Internship</span><span class="tag ke">🇰🇪 Kenya</span>
+<h3><a href="opportunity/cema-internship-program-2027.html">CEMA Internship Program 2027</a></h3>
+<p>University of Nairobi CEMA: Software/AI, Data Science &amp; Modelling, Epidemiology &amp; Statistics, Health Economics. Eligible to work in Kenya.</p><p class="meta">📍 Kenya · 🎓 Recent graduates<br>💰 6 months, 10 places<br><span class="deadline" data-deadline="2027-01-08">⏳ Closes 2027-01-08</span></p>
+<div class="actions"><a class="btn" href="opportunity/cema-internship-program-2027.html">View details</a><button class="save" data-id="cema-internship-program-2027">☆ Save</button></div></article><article class="card" data-search="vienna biocenter talents for future research internship austria undergraduate ~€820/month + accommodation/travel" data-type="Research Internship">
+<span class="tag">Research Internship</span><span class="tag ke">🇰🇪 Kenya</span>
+<h3><a href="opportunity/vienna-biocenter-talents-for-future.html">Vienna BioCenter Talents for Future</a></h3>
+<p>Kenya eligible. 1 Jun-31 Aug 2027.</p><p class="meta">📍 Austria · 🎓 Undergraduate<br>💰 ~€820/month + accommodation/travel<br><span class="deadline" data-deadline="2027-01-11">⏳ Closes 2027-01-11</span></p>
+<div class="actions"><a class="btn" href="opportunity/vienna-biocenter-talents-for-future.html">View details</a><button class="save" data-id="vienna-biocenter-talents-for-future">☆ Save</button></div></article><article class="card" data-search="nhc industrial attachment jan-mar 2027 internship kenya continuing students 61 places, unpaid attachment" data-type="Internship">
+<span class="tag">Internship</span><span class="tag ke">🇰🇪 Kenya</span>
+<h3><a href="opportunity/nhc-industrial-attachment-jan-mar-2027.html">NHC Industrial Attachment Jan-Mar 2027</a></h3>
+<p>National Housing Corporation attachment. Apply hr@nhckenya.go.ke</p><p class="meta">📍 Kenya · 🎓 Continuing students<br>💰 61 places, unpaid attachment<br><span class="deadline" data-deadline="2027-01-15">⏳ Closes 2027-01-15</span></p>
+<div class="actions"><a class="btn" href="opportunity/nhc-industrial-attachment-jan-mar-2027.html">View details</a><button class="save" data-id="nhc-industrial-attachment-jan-mar-2027">☆ Save</button></div></article><article class="card" data-search="mext teacher training scholarship kenya 2027 scholarship japan teachers 5+ years fully funded, ¥143,000/month + flights" data-type="Scholarship">
+<span class="tag">Scholarship</span><span class="tag ke">🇰🇪 Kenya</span>
+<h3><a href="opportunity/mext-teacher-training-scholarship-kenya-2027.html">MEXT Teacher Training Scholarship Kenya 2027</a></h3>
+<p>Via Embassy of Japan in Kenya. Documents reach Embassy by 22 Jan 2027 4:30pm EAT.</p><p class="meta">📍 Japan · 🎓 Teachers 5+ years<br>💰 Fully funded, ¥143,000/month + flights<br><span class="deadline" data-deadline="2027-01-22">⏳ Closes 2027-01-22</span></p>
+<div class="actions"><a class="btn" href="opportunity/mext-teacher-training-scholarship-kenya-2027.html">View details</a><button class="save" data-id="mext-teacher-training-scholarship-kenya-2027">☆ Save</button></div></article></div></section>
+<section class="notice"><h2>🛡️ Stay safe</h2><p>FundedPath Africa never charges to apply. If anyone asks for an application, processing or “activation” fee, or payment via personal M-Pesa, it is not us — stop and report it.</p><a href="about.html">How we verify →</a></section></main>
+<footer><strong>FundedPath Africa</strong><p>Funded scholarships, fellowships &amp; internships for African students. Official links only — we never charge application fees.</p><div class="social"><span>Visit us:</span><a href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D" target="_blank" rel="noopener" aria-label="WhatsApp Channel"><b>💬</b> WhatsApp Channel</a><a href="https://x.com/ruto46998" target="_blank" rel="noopener" aria-label="X"><b>𝕏</b> X</a><a href="https://facebook.com/FundedPathAfrica" target="_blank" rel="noopener" aria-label="Facebook"><b>f</b> Facebook</a><a href="https://www.linkedin.com/company/fundedpath-africa" target="_blank" rel="noopener" aria-label="LinkedIn"><b>in</b> LinkedIn</a></div><p><a href="about.html">How we verify</a> · <a href="contact.html">Submit an opportunity</a> · <a href="privacy.html">Privacy</a></p><p>© 2026 FundedPath Africa</p></footer>
+<script src="app.js"></script></body></html>
