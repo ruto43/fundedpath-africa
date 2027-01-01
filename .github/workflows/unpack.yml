@@ -1,4 +1,4 @@
-name: Unpack site zip
+name: Unpack Accelerator zip
 on:
   push:
     paths:
@@ -10,26 +10,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack and publish consensus improvements
+      - name: Unpack and publish Accelerator
         run: |
           set -e
           unzip -o fundedpath-push-ready.zip -d /tmp/site
           echo "--- zip contents ---"
-          find /tmp/site -maxdepth 2 -type f | sort | head -100
+          find /tmp/site -maxdepth 3 -type f | sort | head -100
           SRC=/tmp/site
-          if [ ! -f "$SRC/index.html" ]; then
-            FOUND=$(find /tmp/site -maxdepth 3 -name index.html | head -1)
+          if [ ! -f "$SRC/accelerator.html" ] && [ ! -f "$SRC/index.html" ]; then
+            FOUND=$(find /tmp/site -maxdepth 3 -name accelerator.html | head -1)
+            if [ -z "$FOUND" ]; then FOUND=$(find /tmp/site -maxdepth 3 -name index.html | head -1); fi
             SRC=$(dirname "$FOUND")
           fi
           echo "Publishing from: $SRC"
           rsync -a --exclude '.git/' --exclude '.github/' --exclude 'fundedpath-push-ready.zip' "$SRC"/ ./
           rm -f fundedpath-push-ready.zip .github/workflows/unpack.yml
           ls -la
-          echo "--- chips / deadlines / colours check ---"
-          grep -RniE 'chip|deadline|closing' index.html style.css app.js 2>/dev/null | head -60 || true
+          echo "--- accelerator check ---"
+          ls -l accelerator.html
+          grep -niE 'accelerator' accelerator.html | head -20 || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git status --short
-          git commit -m "Publish consensus improvements: chips, deadlines and colours" || echo "nothing to commit"
+          git commit -m "Publish Accelerator page from zip" || echo "nothing to commit"
+          git pull --rebase origin main || true
           git push
