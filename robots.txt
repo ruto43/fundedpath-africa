@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://fundedpath-africa.netlify.app/sitemap.xml
+Sitemap: https://ruto43.github.io/fundedpath-africa/sitemap.xml

@@ -2,7 +2,7 @@
 
 Free, public, read-only JSON. No key, no fees. Official provider links;
 exact deadlines only where the provider publishes them — typical windows are
-labelled unconfirmed. Please link back to https://fundedpath-africa.netlify.app
+labelled unconfirmed. Please link back to https://ruto43.github.io/fundedpath-africa
 
 ## Endpoints
 

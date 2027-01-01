@@ -9,22 +9,23 @@ for r in rows: r['status']='expired' if r.get('deadline') and r['deadline']<TODA
 all_rows=rows; expired=[r for r in rows if r['status']=='expired']; rows=[r for r in rows if r['status']=='active']
 write_flag_svgs(f'{SRC}/flags',[c for r in all_rows for c in r['host_country_codes']])
 assert len({r['id'] for r in rows})==len(rows)
-SOC=[('WhatsApp Channel','https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D','💬'),('X','https://x.com/ruto46998','𝕏'),('Facebook','https://facebook.com/FundedPathAfrica','f'),('LinkedIn','https://www.linkedin.com/company/fundedpath-africa','in')]
+SITE='https://ruto43.github.io/fundedpath-africa/'
+SOC=[('Website',SITE,'🌐'),('WhatsApp Channel','https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D','💬'),('X','https://x.com/ruto46998','𝕏'),('Facebook','https://facebook.com/FundedPathAfrica','f'),('LinkedIn','https://www.linkedin.com/company/fundedpath-africa','in')]
 NAV=[('Home','index.html'),('Opportunities','opportunities.html'),('Kenya','kenya.html'),('Closing Soon','closing-soon.html'),('Scholarships','scholarships.html'),('Fellowships','fellowships.html'),('Internships','internships.html'),('About','about.html'),('Contact','contact.html')]
 def e(x): return html.escape(str(x or ''),quote=True)
 def social(cls='social'):
  return '<div class="'+cls+'"><span>Visit us:</span>'+''.join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}"><b>{i}</b> {n}</a>' for n,u,i in SOC)+'</div>'
-def page(title,desc,body,path='',active=''):
+def page(title,desc,body,path='',active='',canonical=''):
  pre='../' if path else ''
  nav=''.join(f'<a class="{"on" if n==active else ""}" href="{pre}{u}">{n}</a>' for n,u in NAV)
  return f'''<!doctype html><html lang="en"><head><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-G61LW30KW5"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-G61LW30KW5');</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} | FundedPath Africa</title><meta name="description" content="{e(desc)}">
-<meta property="og:title" content="{e(title)} | FundedPath Africa"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="https://fundedpath-africa.netlify.app/logo.webp"><meta property="og:type" content="website">
+<meta property="og:title" content="{e(title)} | FundedPath Africa"><meta property="og:description" content="{e(desc)}"><link rel="canonical" href="{SITE}{e(canonical)}"><meta property="og:url" content="{SITE}{e(canonical)}"><meta property="og:image" content="{SITE}logo.webp"><meta property="og:type" content="website">
 <link rel="icon" href="{pre}logo.webp"><link rel="manifest" href="{pre}manifest.webmanifest"><meta name="theme-color" content="#0B1F4A"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="FundedPath"><link rel="apple-touch-icon" href="{pre}icons/icon-192.png"><link rel="stylesheet" href="{pre}style.css"><script>document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script></head>
 <body><header><a class="brand" href="{pre}index.html"><img src="{pre}logo.webp" alt="FundedPath Africa logo"><span>FundedPath <em>Africa</em></span></a>
 <button id="theme" aria-label="Toggle dark light mode">◐</button><nav>{nav}</nav>{social()}</header>
 <main>{body}</main>
-<footer><strong>FundedPath Africa</strong><p>Funded scholarships, fellowships &amp; internships for African students. Official links only — we never charge application fees.</p>{social()}<p><a href="{pre}about.html">How we verify</a> · <a href="{pre}contact.html">Submit an opportunity</a> · <a href="{pre}privacy.html">Privacy</a></p><p>© 2027 FundedPath Africa</p></footer>
+<footer><strong>FundedPath Africa</strong><p>Funded scholarships, fellowships &amp; internships for African students. Official links only — we never charge application fees.</p>{social()}<p><a href="{pre}about.html">How we verify</a> · <a href="{pre}contact.html">Submit an opportunity</a> · <a href="{pre}privacy.html">Privacy</a></p><p><a href="https://ruto43.github.io/fundedpath-africa/">ruto43.github.io/fundedpath-africa</a></p><p>© 2027 FundedPath Africa</p></footer>
 <a class="waFloat" href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D" target="_blank" rel="noopener" aria-label="Join WhatsApp Channel">💬 Join WhatsApp</a><button id="installBtn" class="installBtn" hidden>⬇ Install app</button><script src="{pre}app.js"></script></body></html>'''
 def flaghtml(r,pre=''):
  return ''.join(f'<img class="flagIcon" src="{pre}{e(s)}" alt="{e(r["host_country"])} flag" width="24" height="16" loading="lazy">' for s in r['host_flag_svgs'][:4])
@@ -77,9 +78,9 @@ files={'index.html':page('Home','Funded scholarships, fellowships and internship
 'contact.html':page('Contact / Submit Opportunity','Contact FundedPath Africa or submit an opportunity.',f'''<section class="hero small"><h1>Contact / Submit an opportunity</h1><p>Found a scholarship, fellowship or internship we should list? Send the official link — we verify before publishing.</p>{social()}</section><section class="prose"><p>Fastest: message us via our <a href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D">WhatsApp Channel</a>, <a href="https://facebook.com/FundedPathAfrica">Facebook</a>, <a href="https://x.com/ruto46998">X</a> or <a href="https://www.linkedin.com/company/fundedpath-africa">LinkedIn</a>.</p><p>Report a broken link from any opportunity page, or open an issue on <a href="https://github.com/ruto43/fundedpath-africa/issues">GitHub</a>.</p></section>''',active='Contact'),
 'offline.html':page('Offline','You are offline.',f'''<section class="hero"><h1>You are offline</h1><p>Reconnect to browse the latest opportunities.</p><p><a class="btn" href="index.html">Home</a></p></section>'''),
 'privacy.html':page('Privacy','FundedPath Africa privacy policy.',f'''<section class="hero small"><h1>Privacy</h1></section><section class="prose"><p>We use <strong>Google Analytics</strong> (measurement ID G-G61LW30KW5) to count visits and see which pages are useful. Google Analytics may set cookies and collect device, browser, approximate location and pages visited. You can block cookies in your browser or use Google's Analytics opt-out add-on; the site works without them.</p><p>FundedPath Africa does not require an account. Saved favourites and your dark/light choice are stored only in your browser (localStorage) and are not sent to us.</p><p>We link to official provider sites; their privacy policies apply once you leave this site. Never send us your passport, ID, bank or M-Pesa details — we will never ask for them.</p>{social()}</section>''')}
-for n,c in files.items(): open(f'{SRC}/{n}','w').write(c)
+for n,c in files.items(): open(f'{SRC}/{n}','w').write(c.replace('href="'+SITE+'"','href="'+SITE+('' if n=='index.html' else n)+'"').replace('content="'+SITE+'"','content="'+SITE+('' if n=='index.html' else n)+'"'))
 for r in rows:
- share='https://wa.me/?text='+html.escape(f"{r['name']} — {r['funding']}. Apply: {r['url'] or 'https://fundedpath-africa.netlify.app/opportunity/'+r['id']+'.html'}",quote=True)
+ share='https://wa.me/?text='+html.escape(f"{r['name']} — {r['funding']}. Apply: {r['url'] or 'https://ruto43.github.io/fundedpath-africa/opportunity/'+r['id']+'.html'}",quote=True)
  dl=f"⏳ <strong>Deadline:</strong> {e(r['deadline'])} (confirmed)" if r.get('deadline') else (f"🗓 <strong>Typical window:</strong> {e(r['window'])} <em>(unconfirmed — check official site)</em>" if r.get('window') else "🗓 <strong>Dates:</strong> check official site")
  body=f'''<article class="detail"><span class="tag">{e(r['type'])}</span> <span class="tag flag" title="Offering / host country">{flaghtml(r,'../')} {e(r['host_country'])}</span>
 <h1>{e(r['name'])}</h1><p class="lead">{e(r['description'])}</p>
@@ -90,7 +91,7 @@ for r in rows:
 <button class="save" data-id="{e(r['id'])}">☆ Save</button><a class="btn alt" href="{share}" target="_blank" rel="noopener">Share on WhatsApp</a></div>
 <p><a href="{e(r['report_url'])}" target="_blank" rel="noopener">Report broken link</a> · <a href="../opportunities.html">← All opportunities</a></p>
 <section class="notice"><h2>Visit us for daily deadlines</h2>{social()}</section></article>'''
- open(f"{SRC}/opportunity/{r['id']}.html",'w').write(page(r['name'],f"{r['name']}: {r['funding']}. {r['description'][:140]}",body,path='opportunity/'))
+ open(f"{SRC}/opportunity/{r['id']}.html",'w').write(page(r['name'],f"{r['name']}: {r['funding']}. {r['description'][:140]}",body,path='opportunity/',canonical=f"opportunity/{r['id']}.html"))
 open(f'{SRC}/style.css','w').write(''':root{--bg:#F6F8FC;--card:#fff;--surface:#fff;--text:#14213D;--muted:#5B6B82;--indigo:#0B1F4A;--terra:#B8860B;--ochre:#C98A1B;--gold:#FFC800;--line:#D9E1EE}
 [data-theme=dark]{--bg:#07122B;--card:#0E2148;--surface:#0E2148;--text:#F5F8FF;--muted:#B9C6DE;--indigo:#FFC800;--terra:#FFC800;--line:#29406E}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
@@ -116,7 +117,8 @@ input,select{padding:.7rem;border:1px solid var(--line);border-radius:10px;backg
 .notice,.prose,.detail{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:1.2rem;margin:1.2rem 0}.detail h1{line-height:1.2}.lead{font-size:1.08rem}.facts{list-style:none;padding:0;display:grid;gap:.5rem}
 footer{background:#0B1F4A;color:#fff;padding:1.5rem 1rem;margin-top:2rem}footer a{color:#fff}footer .social a{border-color:#ffffff44}
 .waFloat{position:fixed;right:1rem;bottom:1rem;z-index:20;background:#25d366;color:#063!important;font-weight:800;text-decoration:none;padding:.75rem 1rem;border-radius:999px;box-shadow:0 4px 16px #0004}
-.installBtn{position:fixed;left:1rem;bottom:1rem;z-index:20;background:var(--gold);color:#261F1B;border:0;font-weight:800;padding:.75rem 1rem;border-radius:999px;box-shadow:0 4px 16px #0004;cursor:pointer;font:inherit}
+.installBtn{position:fixed;left:1rem;bottom:1rem;z-index:20;background:#FFC800;color:#0B1F4A;border:0;font-weight:800;padding:.75rem 1rem;border-radius:999px;box-shadow:0 4px 16px #0004;cursor:pointer;font:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}header{box-shadow:0 2px 14px #0B1F4A33}.hero{box-shadow:0 10px 30px #0B1F4A26;padding:3rem 1.2rem}.hero h1{max-width:820px;margin:.2rem auto}.hero p{max-width:680px;margin-inline:auto}.card,.cats a{transition:transform .15s,box-shadow .15s,border-color .15s}.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px #0B1F4A1c;border-color:#FFC800}.tools{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:.8rem}section>h2{margin:1.6rem 0 .8rem}@media(max-width:640px){main{padding:.7rem}.hero{padding:2rem .9rem;border-radius:18px}.hero form{flex-direction:column}.hero form .btn{justify-content:center}nav{order:3;width:100%}#theme{margin-left:auto}.grid{grid-template-columns:1fr}.waFloat{right:.7rem;bottom:.7rem}}
 ''')
 open(f'{SRC}/app.js','w').write('''
 document.getElementById('theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.theme=t};
@@ -160,8 +162,8 @@ let deferredInstall;addEventListener('beforeinstallprompt',e=>{e.preventDefault(
 const ib=document.getElementById('installBtn');if(ib)ib.onclick=async()=>{if(!deferredInstall)return;deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;ib.hidden=true};
 ''')
 urls=['','opportunities.html','kenya.html','closing-soon.html','scholarships.html','fellowships.html','internships.html','about.html','contact.html','privacy.html']+[f"opportunity/{r['id']}.html" for r in rows]
-open(f'{SRC}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>https://fundedpath-africa.netlify.app/{u}</loc></url>\n' for u in urls)+'</urlset>\n')
-open(f'{SRC}/robots.txt','w').write('User-agent: *\nAllow: /\nSitemap: https://fundedpath-africa.netlify.app/sitemap.xml\n')
+open(f'{SRC}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>https://ruto43.github.io/fundedpath-africa/{u}</loc></url>\n' for u in urls)+'</urlset>\n')
+open(f'{SRC}/robots.txt','w').write('User-agent: *\nAllow: /\nSitemap: https://ruto43.github.io/fundedpath-africa/sitemap.xml\n')
 
 # --- Opportunities API (static JSON endpoint; data.json kept for compatibility) ---
 import datetime
