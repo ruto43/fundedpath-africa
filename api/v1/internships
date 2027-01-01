@@ -1,0 +1,1476 @@
+{
+ "meta": {
+  "name": "FundedPath Africa Opportunities API",
+  "version": "1.1",
+  "updated_at": "2027-01-01T19:21:05+00:00",
+  "count": 53,
+  "kenya_count": 16,
+  "closing_soon_count": 15,
+  "expired_count": 0,
+  "total_including_expired": 285,
+  "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
+  "endpoints": {
+   "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
+   "v1_kenya": "https://ruto43.github.io/fundedpath-africa/api/v1/kenya.json",
+   "v1_closing_soon": "https://ruto43.github.io/fundedpath-africa/api/v1/closing-soon.json",
+   "v1_scholarships": "https://ruto43.github.io/fundedpath-africa/api/v1/scholarships.json",
+   "v1_fellowships": "https://ruto43.github.io/fundedpath-africa/api/v1/fellowships.json",
+   "v1_internships": "https://ruto43.github.io/fundedpath-africa/api/v1/internships.json",
+   "v1_expired": "https://ruto43.github.io/fundedpath-africa/api/v1/expired.json",
+   "all": "https://ruto43.github.io/fundedpath-africa/api/opportunities.json",
+   "legacy": "https://ruto43.github.io/fundedpath-africa/data.json",
+   "meta": "https://ruto43.github.io/fundedpath-africa/api/meta.json"
+  },
+  "docs": "https://ruto43.github.io/fundedpath-africa/API.md",
+  "endpoint": "https://ruto43.github.io/fundedpath-africa/api/v1/internships.json"
+ },
+ "data": [
+  {
+   "name": "Communications Authority of Kenya Student Attachment 2027",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Ongoing university students",
+   "funding": "Attachment — stipend not stated in advert",
+   "description": "Three-month student attachment in 17 functional areas for the January–March 2027 and April–June 2027 periods. Applicants must be ongoing students at a recognised university. Attach a one-page CV, copy of National ID, cover letter naming the department, and an institution letter confirming enrolment and supporting the attachment. Apply only through the official Google Form in the CA advert. Only shortlisted candidates are contacted; canvassing or missing documents means automatic disqualification.",
+   "window": "Open now — closes 15 Jan 2027, 5:00pm EAT",
+   "deadline": "2027-01-15",
+   "url": "https://forms.gle/Bd4fZvJLN9JWXcor8",
+   "kenya": true,
+   "source": "Communications Authority of Kenya advert, 29 Dec 2026",
+   "id": "communications-authority-of-kenya-student-attachment-2027",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Communications%20Authority%20of%20Kenya%20Student%20Attachment%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Standard Media Group Industrial Attachment — January 2027 Intake",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Degree/diploma students in year 3 or 4",
+   "funding": "Attachment — pay not stated in notice",
+   "description": "Industrial attachment at Standard Group for students in any degree or diploma programme who are in their third or fourth year and computer literate. Email a CV, cover letter and institution attachment letter to internship@standardmedia.co.ke with the subject line Attachment Application. Apply by email to internship@standardmedia.co.ke, subject Attachment Application. Do not pay anyone to apply.",
+   "window": "Open now — closes 8 Jan 2027",
+   "deadline": "2027-01-08",
+   "url": "https://www.tuko.co.ke/business-economy/economy/650849-standard-media-group-announces-january-2027-industrial-attachment-diploma-degree-students/",
+   "kenya": true,
+   "source": "Standard Group Facebook notice, 24 Dec 2026, reported by Tuko",
+   "id": "standard-media-group-industrial-attachment-january-2027-intake",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Standard%20Media%20Group%20Industrial%20Attachment%20%E2%80%94%20January%202027%20Intake",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "AFRACA Digital Programme Internships 2027 (Nairobi / remote)",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Diploma holders / recent graduates (varies by role)",
+   "funding": "Monthly stipend (amount not stated); four months full-time from 1 Feb 2027",
+   "description": "AFRACA (African Rural and Agricultural Credit Association, Secretariat in Nairobi) is recruiting interns for its digital programme: Data Science and Business Analysis, Data Migration, Software Development (Architecture Track), Cybersecurity, Cloud and DevOps, UX Design, Digital Marketing and Social Media, and Digital Library and Cataloguing. Remote or hybrid for most roles; applicants outside Kenya may apply for remote placements. Email CV, cover letter, work samples/portfolio and diploma copy to afraca@africaonline.co.ke and alex.gabriel@afraca.org, subject Internship Application: [role]. Each role has its own notice on afraca.org — read the one you apply for.",
+   "window": "Open now — closes 18 Jan 2027",
+   "deadline": "2027-01-18",
+   "url": "https://www.afraca.org/news/internship-2027-data-science",
+   "kenya": true,
+   "source": "AFRACA official internship notices, 17 Dec 2026",
+   "id": "afraca-digital-programme-internships-2027-nairobi-remote",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20AFRACA%20Digital%20Programme%20Internships%202027%20%28Nairobi%20/%20remote%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "CEMA Internship Program 2027",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Recent graduates",
+   "funding": "6 months, 10 places",
+   "description": "University of Nairobi CEMA: Software/AI, Data Science & Modelling, Epidemiology & Statistics, Health Economics. Eligible to work in Kenya.",
+   "window": "Closes 8 Jan 2027",
+   "deadline": "2027-01-08",
+   "url": "https://cema-africa.uonbi.ac.ke",
+   "kenya": true,
+   "source": "Official",
+   "id": "cema-internship-program-2027",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20CEMA%20Internship%20Program%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "NHC Industrial Attachment Jan-Mar 2027",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Continuing students",
+   "funding": "61 places, unpaid attachment",
+   "description": "National Housing Corporation attachment. Apply hr@nhckenya.go.ke",
+   "window": "Closes 15 Jan 2027",
+   "deadline": "2027-01-15",
+   "url": "https://www.nhckenya.go.ke",
+   "kenya": true,
+   "source": "Official",
+   "id": "nhc-industrial-attachment-jan-mar-2027",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20NHC%20Industrial%20Attachment%20Jan-Mar%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Vienna BioCenter Talents for Future",
+   "type": "Research Internship",
+   "country": "Austria",
+   "levels": "Undergraduate",
+   "funding": "~€820/month + accommodation/travel",
+   "description": "Kenya eligible. 1 Jun-31 Aug 2027.",
+   "window": "Closes 11 Jan 2027",
+   "deadline": "2027-01-11",
+   "url": "https://training.vbc.ac.at/summer-school/talents-for-future/",
+   "kenya": true,
+   "source": "Official",
+   "id": "vienna-biocenter-talents-for-future",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Vienna%20BioCenter%20Talents%20for%20Future",
+   "host_country": "Austria",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "A*STAR Research Attachment Programme (ARAP)",
+   "type": "Research Internship",
+   "country": "Singapore",
+   "levels": "PhD; Postgraduate",
+   "funding": "Stipend",
+   "description": "Overseas-based postgraduate/PhD students jointly nominated by their home university and an A*STAR supervisor, normally with at least Second Class Upper Honours or equivalent.",
+   "window": "Nomination deadlines in June and December",
+   "deadline": "",
+   "url": "https://www.a-star.edu.sg/scholarships/international-awards/astar-research-attachment-programme-arap",
+   "kenya": false,
+   "source": "Official",
+   "id": "a-star-research-attachment-programme-arap",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20A%2ASTAR%20Research%20Attachment%20Programme%20%28ARAP%29",
+   "host_country": "Singapore",
+   "host_country_codes": [
+    "SG"
+   ],
+   "host_flag_svgs": [
+    "flags/sg.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "African Development Bank Internship Program",
+   "type": "Internship",
+   "country": "Côte d'Ivoire and regional/country offices",
+   "levels": "Master's; Recent graduates",
+   "funding": "Stipend",
+   "description": "Master's students and recent master's graduates from AfDB member countries, generally aged 30 or under.",
+   "window": "Two sessions per year (Session 1 opened September-October for January start in cycle checked)",
+   "deadline": "",
+   "url": "https://www.afdb.org/en/about-us/careers/internship-programme/terms-and-conditions",
+   "kenya": false,
+   "source": "Official",
+   "id": "african-development-bank-internship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20African%20Development%20Bank%20Internship%20Program",
+   "host_country": "Côte d'Ivoire and regional/country offices",
+   "host_country_codes": [
+    "CI"
+   ],
+   "host_flag_svgs": [
+    "flags/ci.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "West Africa"
+  },
+  {
+   "name": "African Union Internship Program",
+   "type": "Internship",
+   "country": "Ethiopia",
+   "levels": "Bachelor's; Master's; Recent graduates",
+   "funding": "Unpaid",
+   "description": "Nationals of African Union member states; cycle checked for applicants aged 32 or under.",
+   "window": "Call-based (cycle checked closed in December)",
+   "deadline": "",
+   "url": "https://AU.int/en/internships",
+   "kenya": false,
+   "source": "Official",
+   "id": "african-union-internship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20African%20Union%20Internship%20Program",
+   "host_country": "Ethiopia",
+   "host_country_codes": [
+    "ET"
+   ],
+   "host_flag_svgs": [
+    "flags/et.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Caltech Summer Undergraduate Research Fellowships (SURF)",
+   "type": "Research Internship",
+   "country": "United States",
+   "levels": "Bachelor's",
+   "funding": "Stipend",
+   "description": "Continuing undergraduate students from Caltech or other universities, including international students, who secure a Caltech faculty mentor before applying.",
+   "window": "November-February",
+   "deadline": "",
+   "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+   "kenya": false,
+   "source": "Official",
+   "id": "caltech-summer-undergraduate-research-fellowships-surf",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Caltech%20Summer%20Undergraduate%20Research%20Fellowships%20%28SURF%29",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "CIFOR-ICRAF / World Agroforestry Internship",
+   "type": "Research Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's",
+   "funding": "Varies",
+   "description": "Undergraduate students interested in agroforestry research and development projects, from developing or developed countries.",
+   "window": "Rolling/application-based - check current intake",
+   "deadline": "",
+   "url": "https://worldagroforestry.org/cdu/learning-opportunity/individual/internship",
+   "kenya": false,
+   "source": "Official",
+   "id": "cifor-icraf-world-agroforestry-internship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20CIFOR-ICRAF%20/%20World%20Agroforestry%20Internship",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Cold Spring Harbor Laboratory Undergraduate Research Program",
+   "type": "Research Internship",
+   "country": "United States",
+   "levels": "Bachelor's",
+   "funding": "Stipend",
+   "description": "Undergraduate students, principally in biology and related quantitative or physical sciences.",
+   "window": "Closes in January",
+   "deadline": "",
+   "url": "https://cshl.embark.com/apply/urp2027",
+   "kenya": false,
+   "source": "Official",
+   "id": "cold-spring-harbor-laboratory-undergraduate-research-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Cold%20Spring%20Harbor%20Laboratory%20Undergraduate%20Research%20Program",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "DESY Summer Student Programme",
+   "type": "Research Internship",
+   "country": "Germany",
+   "levels": "Bachelor's; Master's",
+   "funding": "Stipend",
+   "description": "Undergraduate students in physics or related scientific/engineering disciplines.",
+   "window": "December-January",
+   "deadline": "",
+   "url": "https://summerstudents.desy.de/frequently_asked_questions",
+   "kenya": false,
+   "source": "Official",
+   "id": "desy-summer-student-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20DESY%20Summer%20Student%20Programme",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "EMBL-EBI Trainees and Interns",
+   "type": "Research Internship",
+   "country": "United Kingdom",
+   "levels": "Bachelor's; Master's; PhD",
+   "funding": "Varies",
+   "description": "Students interested in a research project who contact an EMBL-EBI group leader directly.",
+   "window": "Rolling",
+   "deadline": "",
+   "url": "https://www.ebi.ac.uk/about/jobs/internships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "embl-ebi-trainees-and-interns",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20EMBL-EBI%20Trainees%20and%20Interns",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "EPFL School of Life Sciences Summer Research Program",
+   "type": "Research Internship",
+   "country": "Switzerland",
+   "levels": "Bachelor's; Master's",
+   "funding": "Stipend",
+   "description": "International life-sciences students with at least two years of undergraduate study or in the first year of a master's, normally GPA at least 3.75/4.0 or top 5% of class.",
+   "window": "October-November",
+   "deadline": "",
+   "url": "https://www.epfl.ch/schools/sv/education/summer-research-program/",
+   "kenya": false,
+   "source": "Official",
+   "id": "epfl-school-of-life-sciences-summer-research-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20EPFL%20School%20of%20Life%20Sciences%20Summer%20Research%20Program",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ESA Graduate Trainee Programme",
+   "type": "Internship",
+   "country": "Multiple (ESA sites)",
+   "levels": "Master's; Recent graduates",
+   "funding": "Paid",
+   "description": "Final-year master's students or recent master's graduates in engineering, science, IT or business services, with about one year or less of professional experience.",
+   "window": "February-March (opportunities published in February)",
+   "deadline": "",
+   "url": "https://www.esa.int/careers/careers/launch-your-career/entry-level-programmes/esa-graduate-trainee-programme",
+   "kenya": false,
+   "source": "Official",
+   "id": "esa-graduate-trainee-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ESA%20Graduate%20Trainee%20Programme",
+   "host_country": "Multiple (ESA sites)",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ETH Zurich Student Summer Research Fellowship",
+   "type": "Research Internship",
+   "country": "Switzerland",
+   "levels": "Bachelor's; Master's",
+   "funding": "Stipend",
+   "description": "Bachelor's students in at least their third year or master's students in computer science or a closely related field, studying outside ETH Zurich.",
+   "window": "November-December",
+   "deadline": "",
+   "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "eth-zurich-student-summer-research-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ETH%20Zurich%20Student%20Summer%20Research%20Fellowship",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "European Commission Blue Book Traineeship",
+   "type": "Internship",
+   "country": "Belgium and other EU locations",
+   "levels": "Bachelor's; Master's; PhD",
+   "funding": "Stipend",
+   "description": "Graduates with at least a completed three-year higher-education degree meeting language requirements and with no more than six weeks of prior EU-institution work experience.",
+   "window": "Two annual periods, broadly February-March and August-September",
+   "deadline": "",
+   "url": "https://traineeships.ec.europa.eu/about/programme-essentials_en?prefLang=de",
+   "kenya": false,
+   "source": "Official",
+   "id": "european-commission-blue-book-traineeship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20European%20Commission%20Blue%20Book%20Traineeship",
+   "host_country": "Belgium and other EU locations",
+   "host_country_codes": [
+    "BE",
+    "EU"
+   ],
+   "host_flag_svgs": [
+    "flags/be.svg",
+    "flags/eu.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "FAO Internship Programme",
+   "type": "Internship",
+   "country": "Italy and regional/country offices",
+   "levels": "Bachelor's; Master's; Recent graduates",
+   "funding": "Stipend",
+   "description": "Students and recent graduates applying through regional or headquarters calls for expression of interest.",
+   "window": "Calls vary (cycle checked closed in December)",
+   "deadline": "",
+   "url": "https://www.fao.org/employment/collaborate-with-us/internship-programme/en/",
+   "kenya": false,
+   "source": "Official",
+   "id": "fao-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20FAO%20Internship%20Programme",
+   "host_country": "Italy and regional/country offices",
+   "host_country_codes": [
+    "IT"
+   ],
+   "host_flag_svgs": [
+    "flags/it.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "IAEA Internship Programme",
+   "type": "Internship",
+   "country": "Austria",
+   "levels": "Bachelor's; Master's; PhD; Recent graduates",
+   "funding": "Stipend",
+   "description": "People studying toward a university degree or who recently received one.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://www.iaea.org/about/employment/internships",
+   "kenya": false,
+   "source": "Official",
+   "id": "iaea-internship-programme",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20IAEA%20Internship%20Programme",
+   "host_country": "Austria",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "icipe Dissertation Research Internship Programme (DRIP)",
+   "type": "Research Internship",
+   "country": "Kenya and other African project countries",
+   "levels": "Master's; PhD",
+   "funding": "Varies",
+   "description": "Registered master's or doctoral students, or candidates for project-specific PhD positions, meeting each call's nationality, degree and subject requirements.",
+   "window": "Rolling by project call (throughout the year)",
+   "deadline": "",
+   "url": "https://scholarships.icipe.org/calls/65",
+   "kenya": false,
+   "source": "Official",
+   "id": "icipe-dissertation-research-internship-programme-drip",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20icipe%20Dissertation%20Research%20Internship%20Programme%20%28DRIP%29",
+   "host_country": "Kenya and other African project countries",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "IITA Graduate Internship Programme",
+   "type": "Internship",
+   "country": "Nigeria",
+   "levels": "Bachelor's",
+   "funding": "Varies",
+   "description": "Recent Nigerian graduates meeting the degree and field requirements of each vacancy.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://apply.workable.com/iita/j/7C8EAA2E08/",
+   "kenya": false,
+   "source": "Official",
+   "id": "iita-graduate-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20IITA%20Graduate%20Internship%20Programme",
+   "host_country": "Nigeria",
+   "host_country_codes": [
+    "NG"
+   ],
+   "host_flag_svgs": [
+    "flags/ng.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "West Africa"
+  },
+  {
+   "name": "ILO Internship Programme",
+   "type": "Internship",
+   "country": "Switzerland and field offices",
+   "levels": "Master's; PhD; Recent graduates",
+   "funding": "Stipend",
+   "description": "Students in the last year of a graduate (master's or equivalent) or higher degree relevant to ILO work, or who completed such a programme in the preceding year.",
+   "window": "Internship Roster twice a year, normally April and October",
+   "deadline": "",
+   "url": "https://jobs.ilo.org/content/Internships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "ilo-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ILO%20Internship%20Programme",
+   "host_country": "Switzerland and field offices",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ILRI Internship Programme",
+   "type": "Research Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Master's",
+   "funding": "Stipend",
+   "description": "University students undertaking the internship as part of their academic curriculum and expected to resume studies afterwards.",
+   "window": "Rolling",
+   "deadline": "",
+   "url": "https://ilri.simplicant.com/jobs/30501-ilri-internship/detail",
+   "kenya": false,
+   "source": "Official",
+   "id": "ilri-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ILRI%20Internship%20Programme",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "IMF Fund Internship Program",
+   "type": "Internship",
+   "country": "United States",
+   "levels": "Master's; PhD",
+   "funding": "Paid",
+   "description": "Graduate students returning to academic studies after the internship; PhD students for economics and master's students for specialised internships, under age 32 at entry.",
+   "window": "Openings posted annually around December",
+   "deadline": "",
+   "url": "https://www.imf.org/en/about/careers/internship-program",
+   "kenya": false,
+   "source": "Official",
+   "id": "imf-fund-internship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20IMF%20Fund%20Internship%20Program",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Institut Pasteur Research Internships",
+   "type": "Research Internship",
+   "country": "France",
+   "levels": "Bachelor's; Master's",
+   "funding": "Varies",
+   "description": "Undergraduate and graduate students in life and health sciences seeking supervised laboratory internships, including via spontaneous applications to research units.",
+   "window": "Rolling (varies by laboratory/call)",
+   "deadline": "",
+   "url": "https://www.pasteur.fr/en/about-us/our-missions/education/training-programs/internships-and-research-immersion",
+   "kenya": false,
+   "source": "Official",
+   "id": "institut-pasteur-research-internships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Institut%20Pasteur%20Research%20Internships",
+   "host_country": "France",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ISTA Scientific Internship",
+   "type": "Research Internship",
+   "country": "Austria",
+   "levels": "Bachelor's; Master's; Recent graduates",
+   "funding": "Paid",
+   "description": "Students or recent bachelor's/master's graduates in natural sciences, computer science, mathematics or related fields, from any country.",
+   "window": "Rolling (apply at least 3 months before start)",
+   "deadline": "",
+   "url": "https://phd.ist.ac.at/scientific-internships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "ista-scientific-internship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ISTA%20Scientific%20Internship",
+   "host_country": "Austria",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "KAUST Visiting Student Research Program (VSRP)",
+   "type": "Research Internship",
+   "country": "Saudi Arabia",
+   "levels": "Bachelor's; Master's",
+   "funding": "Stipend",
+   "description": "Third-year-or-above bachelor's students and master's students in STEM, normally with GPA at least 3.5/4.0 or equivalent.",
+   "window": "Rolling (all year)",
+   "deadline": "",
+   "url": "https://admissions.kaust.edu.sa/study/internships",
+   "kenya": false,
+   "source": "Official",
+   "id": "kaust-visiting-student-research-program-vsrp",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KAUST%20Visiting%20Student%20Research%20Program%20%28VSRP%29",
+   "host_country": "Saudi Arabia",
+   "host_country_codes": [
+    "SA"
+   ],
+   "host_flag_svgs": [
+    "flags/sa.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "KEMRI Internship Program",
+   "type": "Research Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Diploma",
+   "funding": "Stipend",
+   "description": "Kenyan diploma and bachelor's degree holders below age 30 who have graduated and have not already undertaken a related internship/workplace-exposure programme.",
+   "window": "Annual call (cycle checked closed in December)",
+   "deadline": "",
+   "url": "https://www.kemri.go.ke/wp-content/uploads/2026/11/KEMRI-INTERNSHIP-ADVERTISEMENT-2026.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "kemri-internship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KEMRI%20Internship%20Program",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "KEMRI-Wellcome Postgraduate Diploma Research Internships",
+   "type": "Research Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Recent graduates",
+   "funding": "Stipend",
+   "description": "Recent graduates who completed undergraduate studies within the previous two years or will graduate before the programme starts.",
+   "window": "Annual call (cycle checked closed in December)",
+   "deadline": "",
+   "url": "https://jobs.kemri-wellcome.org/node/40515",
+   "kenya": false,
+   "source": "Official",
+   "id": "kemri-wellcome-postgraduate-diploma-research-internships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KEMRI-Wellcome%20Postgraduate%20Diploma%20Research%20Internships",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Kenya Public Service Internship Programme (PSIP)",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Diploma; Certificate",
+   "funding": "Stipend",
+   "description": "Unemployed Kenyan graduates from recognised institutions who have not benefited from a similar programme; precise degree/graduation-year rules vary by intake.",
+   "window": "Annual/periodic government calls (recent cycles advertised around August and November-December)",
+   "deadline": "",
+   "url": "https://www.gaa.go.ke/sites/default/files/2026-11/PSC%20Recruitment%20Of%20Interns%20For%20Government%20Ministries%2C%20State%20Departments%20And%20Agencies.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "kenya-public-service-internship-programme-psip",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Kenya%20Public%20Service%20Internship%20Programme%20%28PSIP%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Microsoft Research Internships",
+   "type": "Research Internship",
+   "country": "Multiple",
+   "levels": "PhD; Master's",
+   "funding": "Paid",
+   "description": "Students currently enrolled in a PhD programme in computer science, STEM or a relevant field for most research-intern roles (some master's roles).",
+   "window": "Rolling (mainly September-April)",
+   "deadline": "",
+   "url": "https://careers.microsoft.com/v2/global/en/phdinternship",
+   "kenya": false,
+   "source": "Official",
+   "id": "microsoft-research-internships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Microsoft%20Research%20Internships",
+   "host_country": "Multiple",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "NIMS Internship Program",
+   "type": "Research Internship",
+   "country": "Japan",
+   "levels": "Bachelor's; Master's; PhD",
+   "funding": "Stipend",
+   "description": "Currently enrolled undergraduate and graduate students who remain enrolled throughout, in materials-science-related research.",
+   "window": "December-January",
+   "deadline": "",
+   "url": "https://www.nims.go.jp/eng/hr-development/internship.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "nims-internship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20NIMS%20Internship%20Program",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "OECD Internship Programme",
+   "type": "Internship",
+   "country": "France",
+   "levels": "Bachelor's; Master's; PhD",
+   "funding": "Stipend",
+   "description": "Full-time students enrolled in a bachelor's, master's or PhD programme.",
+   "window": "Rolling (throughout the year)",
+   "deadline": "",
+   "url": "https://www.oecd.org/en/about/careers/internships.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "oecd-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20OECD%20Internship%20Programme",
+   "host_country": "France",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "PSI Summer Student Programme",
+   "type": "Research Internship",
+   "country": "Switzerland",
+   "levels": "Bachelor's; Master's",
+   "funding": "Stipend",
+   "description": "Students with at least three years of university study in physics, natural sciences, engineering, information technology or a related field.",
+   "window": "December-January",
+   "deadline": "",
+   "url": "https://www.psi.ch/en/summerstudents",
+   "kenya": false,
+   "source": "Official",
+   "id": "psi-summer-student-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20PSI%20Summer%20Student%20Programme",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "RIKEN IMS Internship Program",
+   "type": "Research Internship",
+   "country": "Japan",
+   "levels": "Master's; PhD",
+   "funding": "Stipend",
+   "description": "Master's, PhD or equivalent medical students enrolled at an academic institution during the internship.",
+   "window": "Annual call - check official page",
+   "deadline": "",
+   "url": "https://www.ims.riken.jp/english/jobs/internship.php",
+   "kenya": false,
+   "source": "Official",
+   "id": "riken-ims-internship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20RIKEN%20IMS%20Internship%20Program",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "RIKEN R-CCS International HPC Computational Science Internship",
+   "type": "Research Internship",
+   "country": "Japan",
+   "levels": "PhD",
+   "funding": "Stipend",
+   "description": "Doctoral students at universities outside Japan specialising in computational science who remain enrolled throughout (some teams may accept master's/undergraduate students).",
+   "window": "Two terms; deadlines around December and February",
+   "deadline": "",
+   "url": "https://www.r-ccs.riken.jp/en/outreach/schools/20270413-1223/index.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "riken-r-ccs-international-hpc-computational-science-internship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20RIKEN%20R-CCS%20International%20HPC%20Computational%20Science%20Internship",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Summer@EPFL",
+   "type": "Research Internship",
+   "country": "Switzerland",
+   "levels": "Bachelor's; Master's",
+   "funding": "Stipend",
+   "description": "Bachelor's and master's students from other institutions in computer science, computer engineering, telecommunications or electrical engineering.",
+   "window": "November-December (deadline around 1 December)",
+   "deadline": "",
+   "url": "https://summer.epfl.ch/",
+   "kenya": false,
+   "source": "Official",
+   "id": "summer-epfl",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Summer%40EPFL",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Taiwan International Internship Program (TIIP)",
+   "type": "Research Internship",
+   "country": "Taiwan",
+   "levels": "Bachelor's; Master's; Recent graduates",
+   "funding": "Stipend",
+   "description": "Overseas final-year undergraduate students, master's students and recent graduates seeking pre-doctoral research training at Academia Sinica or partner universities.",
+   "window": "December-January",
+   "deadline": "",
+   "url": "https://tigp.sinica.edu.tw/pages/3127",
+   "kenya": false,
+   "source": "Official",
+   "id": "taiwan-international-internship-program-tiip",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Taiwan%20International%20Internship%20Program%20%28TIIP%29",
+   "host_country": "Taiwan",
+   "host_country_codes": [
+    "TW"
+   ],
+   "host_flag_svgs": [
+    "flags/tw.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "The Sanger Prize",
+   "type": "Research Internship",
+   "country": "United Kingdom",
+   "levels": "Bachelor's",
+   "funding": "Stipend",
+   "description": "Undergraduate students who live and study in low- or middle-income countries.",
+   "window": "Check official page (2027 launch postponed to spring 2027)",
+   "deadline": "",
+   "url": "https://www.sanger.ac.uk/about/study/the-sanger-prize/",
+   "kenya": false,
+   "source": "Official",
+   "id": "the-sanger-prize",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20The%20Sanger%20Prize",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "UNDP Internship Programme",
+   "type": "Internship",
+   "country": "Multiple",
+   "levels": "Bachelor's; Master's; PhD",
+   "funding": "Varies",
+   "description": "Students and recent graduates applying to specific UNDP offices and assignments (final-year bachelor's, postgraduate, or starting within one year of graduation).",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://www.undp.org/eurasia/internship",
+   "kenya": false,
+   "source": "Official",
+   "id": "undp-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20UNDP%20Internship%20Programme",
+   "host_country": "Multiple",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "UNEP Internships (Nairobi)",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Master's; PhD",
+   "funding": "Unpaid",
+   "description": "Applicants enrolled in or having completed a graduate programme, or in/completed the final year of a bachelor's degree, under UN Secretariat internship rules.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://careers.un.org/jobSearchDescription/290593?language=en",
+   "kenya": false,
+   "source": "Official",
+   "id": "unep-internships-nairobi",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20UNEP%20Internships%20%28Nairobi%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "UNESCO Internship Programme",
+   "type": "Internship",
+   "country": "France and field offices/institutes",
+   "levels": "Bachelor's; Master's; PhD; Recent graduates",
+   "funding": "Unpaid",
+   "description": "Applicants aged 20+ in at least the third/final year of a bachelor's, in a higher degree, or recently graduated, subject to the precise call.",
+   "window": "Talent-pool calls (cycle checked closed in December)",
+   "deadline": "",
+   "url": "https://www.unesco.org/en/careers/other-opportunities",
+   "kenya": false,
+   "source": "Official",
+   "id": "unesco-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20UNESCO%20Internship%20Programme",
+   "host_country": "France and field offices/institutes",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "UNHCR Internship Programme",
+   "type": "Internship",
+   "country": "Switzerland and offices worldwide",
+   "levels": "Bachelor's; Master's; Recent graduates",
+   "funding": "Stipend",
+   "description": "University students with at least two years of undergraduate study and graduates who finished within the previous two years, subject to vacancy requirements.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://www.unhcr.org/us/get-involved/work-us/careers-unhcr/internships",
+   "kenya": false,
+   "source": "Official",
+   "id": "unhcr-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20UNHCR%20Internship%20Programme",
+   "host_country": "Switzerland and offices worldwide",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "UNICEF Internship Programme",
+   "type": "Internship",
+   "country": "Multiple",
+   "levels": "Bachelor's; Master's; PhD; Recent graduates",
+   "funding": "Stipend",
+   "description": "Applicants aged 18+ enrolled in an undergraduate, graduate or PhD programme or graduated within the previous two years.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://www.unicef.org/careers/frequently-asked-questions-internships",
+   "kenya": false,
+   "source": "Official",
+   "id": "unicef-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20UNICEF%20Internship%20Programme",
+   "host_country": "Multiple",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "UNIDO Internship Programme",
+   "type": "Internship",
+   "country": "Austria and field offices",
+   "levels": "Bachelor's; Master's; Recent graduates",
+   "funding": "Stipend",
+   "description": "Applicants aged 20+ enrolled in a university degree, beginning within one year of completing one, or sponsored through an academic/development programme.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://careers.unido.org/content/Internship/?locale=en_US",
+   "kenya": false,
+   "source": "Official",
+   "id": "unido-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20UNIDO%20Internship%20Programme",
+   "host_country": "Austria and field offices",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "United Nations Secretariat Internship Programme",
+   "type": "Internship",
+   "country": "Multiple (incl. Kenya)",
+   "levels": "Bachelor's; Master's; PhD",
+   "funding": "Unpaid",
+   "description": "Students enrolled in, or within one year after graduating from, a bachelor's, master's or PhD programme, with strong English or French.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://www.un.org/en/academic-impact/page/internships",
+   "kenya": false,
+   "source": "Official",
+   "id": "united-nations-secretariat-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20United%20Nations%20Secretariat%20Internship%20Programme",
+   "host_country": "Multiple (incl. Kenya)",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "University of Tokyo Research Internship Program (UTRIP)",
+   "type": "Research Internship",
+   "country": "Japan",
+   "levels": "Bachelor's",
+   "funding": "Stipend",
+   "description": "Bachelor's students at universities outside Japan who have completed at least one full year in natural sciences or a related field.",
+   "window": "November-December",
+   "deadline": "",
+   "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now",
+   "kenya": false,
+   "source": "Official",
+   "id": "university-of-tokyo-research-internship-program-utrip",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20University%20of%20Tokyo%20Research%20Internship%20Program%20%28UTRIP%29",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Vienna BioCenter Summer School",
+   "type": "Research Internship",
+   "country": "Austria",
+   "levels": "Bachelor's; Master's",
+   "funding": "Stipend",
+   "description": "Undergraduate and early master's students in life sciences or related computational fields with at least two years of university study.",
+   "window": "November-January",
+   "deadline": "",
+   "url": "https://training.vbc.ac.at/summer-school/",
+   "kenya": false,
+   "source": "Official",
+   "id": "vienna-biocenter-summer-school",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Vienna%20BioCenter%20Summer%20School",
+   "host_country": "Austria",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "WHO Internship Programme",
+   "type": "Internship",
+   "country": "Multiple",
+   "levels": "Bachelor's; Master's; PhD; Recent graduates",
+   "funding": "Stipend",
+   "description": "Students and recent graduates (age 20+, apply within 18 months of qualifying) applying to specific WHO departments, regional or country offices.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://www.who.int/careers/internship-programme",
+   "kenya": false,
+   "source": "Official",
+   "id": "who-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20WHO%20Internship%20Programme",
+   "host_country": "Multiple",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "World Bank Group Internship Programme (WBG Pioneers)",
+   "type": "Internship",
+   "country": "United States and country offices",
+   "levels": "Bachelor's; Master's; PhD",
+   "funding": "Varies",
+   "description": "Final-year undergraduates or current master's/PhD students who are citizens of a World Bank Group member country and fluent in English.",
+   "window": "Two annual cycles, approx. January-February and July-August",
+   "deadline": "",
+   "url": "https://www.worldbank.org/ext/en/careers/talent-programs/wbg-pioneers#tab-eligibility",
+   "kenya": false,
+   "source": "Official",
+   "id": "world-bank-group-internship-programme-wbg-pioneers",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20World%20Bank%20Group%20Internship%20Programme%20%28WBG%20Pioneers%29",
+   "host_country": "United States and country offices",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "World Food Programme Internship Programme",
+   "type": "Internship",
+   "country": "Italy and offices worldwide",
+   "levels": "Bachelor's; Master's; Recent graduates",
+   "funding": "Stipend",
+   "description": "Students enrolled at a recognised university who attended classes within the previous twelve months, or recent graduates meeting vacancy timing rules.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://www.wfp.org/careers/contract-types",
+   "kenya": false,
+   "source": "Official",
+   "id": "world-food-programme-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20World%20Food%20Programme%20Internship%20Programme",
+   "host_country": "Italy and offices worldwide",
+   "host_country_codes": [
+    "IT"
+   ],
+   "host_flag_svgs": [
+    "flags/it.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "WTO Internship Programme",
+   "type": "Internship",
+   "country": "Switzerland",
+   "levels": "Master's; PhD; Recent graduates",
+   "funding": "Stipend",
+   "description": "Postgraduate students and recent graduates with a master's or PhD from WTO member or observer/accession countries.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://www.wto.org/english/thewto_e/vacan_e/iypp_e.htm",
+   "kenya": false,
+   "source": "Official",
+   "id": "wto-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20WTO%20Internship%20Programme",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  }
+ ]
+}

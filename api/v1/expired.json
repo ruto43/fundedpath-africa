@@ -2,7 +2,7 @@
  "meta": {
   "name": "FundedPath Africa Opportunities API",
   "version": "1.1",
-  "updated_at": "2027-01-01T19:13:02+00:00",
+  "updated_at": "2027-01-01T19:21:05+00:00",
   "count": 0,
   "kenya_count": 16,
   "closing_soon_count": 15,
@@ -10,19 +10,19 @@
   "total_including_expired": 285,
   "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
   "endpoints": {
-   "v1_all": "/api/v1/opportunities.json",
-   "v1_kenya": "/api/v1/kenya.json",
-   "v1_closing_soon": "/api/v1/closing-soon.json",
-   "v1_scholarships": "/api/v1/scholarships.json",
-   "v1_fellowships": "/api/v1/fellowships.json",
-   "v1_internships": "/api/v1/internships.json",
-   "v1_expired": "/api/v1/expired.json",
-   "all": "/api/opportunities.json",
-   "legacy": "/data.json",
-   "meta": "/api/meta.json"
+   "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
+   "v1_kenya": "https://ruto43.github.io/fundedpath-africa/api/v1/kenya.json",
+   "v1_closing_soon": "https://ruto43.github.io/fundedpath-africa/api/v1/closing-soon.json",
+   "v1_scholarships": "https://ruto43.github.io/fundedpath-africa/api/v1/scholarships.json",
+   "v1_fellowships": "https://ruto43.github.io/fundedpath-africa/api/v1/fellowships.json",
+   "v1_internships": "https://ruto43.github.io/fundedpath-africa/api/v1/internships.json",
+   "v1_expired": "https://ruto43.github.io/fundedpath-africa/api/v1/expired.json",
+   "all": "https://ruto43.github.io/fundedpath-africa/api/opportunities.json",
+   "legacy": "https://ruto43.github.io/fundedpath-africa/data.json",
+   "meta": "https://ruto43.github.io/fundedpath-africa/api/meta.json"
   },
-  "docs": "/API.md",
-  "endpoint": "/api/v1/expired.json"
+  "docs": "https://ruto43.github.io/fundedpath-africa/API.md",
+  "endpoint": "https://ruto43.github.io/fundedpath-africa/api/v1/expired.json"
  },
  "data": []
 }

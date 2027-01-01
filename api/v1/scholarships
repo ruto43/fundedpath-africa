@@ -1,0 +1,4423 @@
+{
+ "meta": {
+  "name": "FundedPath Africa Opportunities API",
+  "version": "1.1",
+  "updated_at": "2027-01-01T19:21:05+00:00",
+  "count": 164,
+  "kenya_count": 16,
+  "closing_soon_count": 15,
+  "expired_count": 0,
+  "total_including_expired": 285,
+  "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
+  "endpoints": {
+   "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
+   "v1_kenya": "https://ruto43.github.io/fundedpath-africa/api/v1/kenya.json",
+   "v1_closing_soon": "https://ruto43.github.io/fundedpath-africa/api/v1/closing-soon.json",
+   "v1_scholarships": "https://ruto43.github.io/fundedpath-africa/api/v1/scholarships.json",
+   "v1_fellowships": "https://ruto43.github.io/fundedpath-africa/api/v1/fellowships.json",
+   "v1_internships": "https://ruto43.github.io/fundedpath-africa/api/v1/internships.json",
+   "v1_expired": "https://ruto43.github.io/fundedpath-africa/api/v1/expired.json",
+   "all": "https://ruto43.github.io/fundedpath-africa/api/opportunities.json",
+   "legacy": "https://ruto43.github.io/fundedpath-africa/data.json",
+   "meta": "https://ruto43.github.io/fundedpath-africa/api/meta.json"
+  },
+  "docs": "https://ruto43.github.io/fundedpath-africa/API.md",
+  "endpoint": "https://ruto43.github.io/fundedpath-africa/api/v1/scholarships.json"
+ },
+ "data": [
+  {
+   "name": "Strathmore University @iLabAfrica Research Scholar Programme 2027",
+   "type": "Scholarship",
+   "country": "Kenya",
+   "levels": "Master's (young graduates)",
+   "funding": "Full MSc tuition + KSh 15,000/month stipend + meal allowance",
+   "description": "Research scholar placement at @iLabAfrica, Strathmore University, Nairobi, combined with a full scholarship for an evening MSc in Information Systems Security or Data Science. For First Class or Upper Second Class honours graduates (or awaiting graduation) in Computer Science, IT, Business IT, Electrical Engineering or a related discipline. Obtain Strathmore postgraduate admission first — the admission letter is uploaded with the scholarship form. Daytime research work plus evening classes in Nairobi.",
+   "window": "Open now — closes 15 Jan 2027",
+   "deadline": "2027-01-15",
+   "url": "https://ilabafrica.strathmore.edu/research-scholarship/",
+   "kenya": true,
+   "source": "Strathmore University @iLabAfrica official page",
+   "id": "strathmore-university-ilabafrica-research-scholar-programme-2027",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Strathmore%20University%20%40iLabAfrica%20Research%20Scholar%20Programme%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "KAUST Fall 2027 Graduate Admission — Round 2 (MS / MS-PhD / PhD)",
+   "type": "Scholarship",
+   "country": "Saudi Arabia",
+   "levels": "Master's; PhD",
+   "funding": "KAUST Fellowship for admitted students: full tuition, stipend, housing and relocation",
+   "description": "Fall 2027 admission to King Abdullah University of Science and Technology (KAUST) for MS and PhD applicants. Round 2 closes 3 January 2027; Round 3 opens 4 January and closes 21 March 2027, so 3 January is not the final chance. KAUST states its dates are tentative and may change with application volume. Semester starts 29 August 2027. No separate scholarship form — funding is attached to admission. Check the official timeline before applying as dates are tentative.",
+   "window": "Round 2 closes 3 Jan 2027; Round 3: 4 Jan–21 Mar 2027",
+   "deadline": "2027-01-03",
+   "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+   "kenya": false,
+   "source": "KAUST Admissions official timeline",
+   "id": "kaust-fall-2027-graduate-admission-round-2-ms-ms-phd-phd",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KAUST%20Fall%202027%20Graduate%20Admission%20%E2%80%94%20Round%202%20%28MS%20/%20MS-PhD%20/%20PhD%29",
+   "host_country": "Saudi Arabia",
+   "host_country_codes": [
+    "SA"
+   ],
+   "host_flag_svgs": [
+    "flags/sa.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Duke Karsh International Scholars Program 2027",
+   "type": "Scholarship",
+   "country": "United States",
+   "levels": "Bachelor's (first-year)",
+   "funding": "Fully funded: tuition, room, board and mandatory fees, plus summer funding",
+   "description": "Merit-and-need scholarship for international first-year undergraduates at Duke University. There is no separate Karsh form: apply to Duke under Regular Decision by 4 January 2027 and request financial aid in the same application; financial aid applications are listed as due 1 February 2027. You must indicate interest in financial aid on the Duke application to be considered. Check Duke's pages for the current CSS Profile arrangements before the 1 Feb aid date.",
+   "window": "Regular Decision closes 4 Jan 2027",
+   "deadline": "2027-01-04",
+   "url": "https://admissions.duke.edu/apply/",
+   "kenya": false,
+   "source": "Duke Undergraduate Admissions official deadlines (2026–27 cycle)",
+   "id": "duke-karsh-international-scholars-program-2027",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Duke%20Karsh%20International%20Scholars%20Program%202027",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Queen Elizabeth Commonwealth Scholarships (QECS) 2027–28 Cycle 1",
+   "type": "Scholarship",
+   "country": "Commonwealth host countries",
+   "levels": "Master's",
+   "funding": "Fully funded: tuition, living allowance, return economy flights, arrival allowance",
+   "description": "Two-year master's degree at an ACU member university in a low- or middle-income Commonwealth country other than your own. Cycle 1 hosts include the Technical University of Kenya, Makerere University (Uganda), University of Eswatini, National University of Lesotho and The University of the West Indies (Jamaica). Minimum 2:1 or equivalent at undergraduate level. Two applications are required: the QECS application via myACU and a separate admission application to the chosen host university/course. Only listed courses are eligible.",
+   "window": "Open 26 Nov 2026 — closes 13 Jan 2027, 15:00 UTC (18:00 EAT)",
+   "deadline": "2027-01-13",
+   "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships",
+   "kenya": false,
+   "source": "Association of Commonwealth Universities (ACU) official page",
+   "id": "queen-elizabeth-commonwealth-scholarships-qecs-2027-28-cycle-1",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Queen%20Elizabeth%20Commonwealth%20Scholarships%20%28QECS%29%202027%E2%80%9328%20Cycle%201",
+   "host_country": "Commonwealth host countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "MEXT Teacher Training Scholarship Kenya 2027",
+   "type": "Scholarship",
+   "country": "Japan",
+   "levels": "Teachers 5+ years",
+   "funding": "Fully funded, ¥143,000/month + flights",
+   "description": "Via Embassy of Japan in Kenya. Documents reach Embassy by 22 Jan 2027 4:30pm EAT.",
+   "window": "Closes 22 Jan 2027",
+   "deadline": "2027-01-22",
+   "url": "https://www.ke.emb-japan.go.jp",
+   "kenya": true,
+   "source": "Embassy",
+   "id": "mext-teacher-training-scholarship-kenya-2027",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20MEXT%20Teacher%20Training%20Scholarship%20Kenya%202027",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ADB-Japan Scholarship Program",
+   "type": "Scholarship",
+   "country": "Asia-Pacific (host institutions)",
+   "levels": "Master's",
+   "funding": "Full tuition, subsistence and housing, books, medical insurance and travel",
+   "description": "Nationals of ADB borrowing member and Japanese ODA-eligible countries with a bachelor's degree and work experience.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/faq",
+   "kenya": false,
+   "source": "Official",
+   "id": "adb-japan-scholarship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ADB-Japan%20Scholarship%20Program",
+   "host_country": "Asia-Pacific (host institutions)",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "AERC Collaborative Programmes",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "African Economic Research Consortium scholarships for master's and PhD in economics across African universities.",
+   "window": "",
+   "deadline": "",
+   "url": "https://aercafrica.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "aerc-collaborative-programmes",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20AERC%20Collaborative%20Programmes",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Africa Oxford Initiative (AfOx)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Postdoc;Professional",
+   "funding": "Fully Funded",
+   "description": "Visiting fellowships and collaborative grants for researchers based at African institutions.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.afox.ox.ac.uk",
+   "kenya": false,
+   "source": "Official",
+   "id": "africa-oxford-initiative-afox",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Africa%20Oxford%20Initiative%20%28AfOx%29",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Africa Research Excellence Fund (AREF)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "Research development fellowships for early-career African health researchers to train with leading institutions.",
+   "window": "",
+   "deadline": "",
+   "url": "https://africaresearchexcellencefund.org.uk/",
+   "kenya": false,
+   "source": "Official AREF site (link corrected 1 Jan 2027)",
+   "id": "africa-research-excellence-fund-aref",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Africa%20Research%20Excellence%20Fund%20%28AREF%29",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "African Institute for Mathematical Sciences (AIMS)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Fully funded structured master's in mathematical sciences across AIMS centres in Africa.",
+   "window": "Usually Jan – Mar",
+   "deadline": "",
+   "url": "https://nexteinstein.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "african-institute-for-mathematical-sciences-aims",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20African%20Institute%20for%20Mathematical%20Sciences%20%28AIMS%29",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Aga Khan Foundation International Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Partial Funding",
+   "description": "50% grant / 50% loan for outstanding students from selected developing countries with no other means of funding.",
+   "window": "Usually Jan – Mar",
+   "deadline": "",
+   "url": "https://www.akdn.org/our-agencies/aga-khan-foundation/international-scholarship-programme",
+   "kenya": false,
+   "source": "Official",
+   "id": "aga-khan-foundation-international-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Aga%20Khan%20Foundation%20International%20Scholarship",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Aga Khan Foundation International Scholarship Programme",
+   "type": "Scholarship",
+   "country": "Multiple countries",
+   "levels": "Master's;PhD",
+   "funding": "Tuition and living expenses as half grant and half loan",
+   "description": "Outstanding students from selected countries with financial need and no other means of financing postgraduate study.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://akf.org/international-scholarship-programme/",
+   "kenya": false,
+   "source": "Official",
+   "id": "aga-khan-foundation-international-scholarship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Aga%20Khan%20Foundation%20International%20Scholarship%20Programme",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "American University Emerging Global Leader",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate",
+   "funding": "Fully Funded",
+   "description": "Undergraduate scholarship at American University, Washington DC, for international students with leadership potential.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.american.edu/admissions/international/",
+   "kenya": false,
+   "source": "Official",
+   "id": "american-university-emerging-global-leader",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20American%20University%20Emerging%20Global%20Leader",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Amsterdam Merit Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Funding Varies",
+   "description": "Merit scholarships for talented non-EU/EEA master's students at the University of Amsterdam.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.uva.nl/en/education/fees-and-funding/scholarships-and-loans/scholarships-and-loans.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "amsterdam-merit-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Amsterdam%20Merit%20Scholarship",
+   "host_country": "Netherlands",
+   "host_country_codes": [
+    "NL"
+   ],
+   "host_flag_svgs": [
+    "flags/nl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ANSO Scholarship for Young Talents",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Master's and PhD scholarships at UCAS, USTC and Chinese Academy of Sciences institutes for developing-country students.",
+   "window": "Usually Jan – Mar",
+   "deadline": "",
+   "url": "https://www.anso.org.cn",
+   "kenya": false,
+   "source": "Official",
+   "id": "anso-scholarship-for-young-talents",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ANSO%20Scholarship%20for%20Young%20Talents",
+   "host_country": "China",
+   "host_country_codes": [
+    "CN"
+   ],
+   "host_flag_svgs": [
+    "flags/cn.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ANU Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Australian National University's full catalogue of international scholarships.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.anu.edu.au/study/scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "anu-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ANU%20Scholarships",
+   "host_country": "Australia",
+   "host_country_codes": [
+    "AU"
+   ],
+   "host_flag_svgs": [
+    "flags/au.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ARES International Training Scholarships",
+   "type": "Scholarship",
+   "country": "Belgium",
+   "levels": "Bachelor's;Master's",
+   "funding": "Tuition, travel, insurance and living support for selected programmes",
+   "description": "Professionals from ARES partner countries applying to selected specialised programmes in Wallonia-Brussels.",
+   "window": "Aug-Sep annually",
+   "deadline": "",
+   "url": "https://www.ares-ac.be/en/cooperation-au-developpement/scholarships/masters-and-training-programmes-in-belgium",
+   "kenya": false,
+   "source": "Official",
+   "id": "ares-international-training-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ARES%20International%20Training%20Scholarships",
+   "host_country": "Belgium",
+   "host_country_codes": [
+    "BE"
+   ],
+   "host_flag_svgs": [
+    "flags/be.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ARES Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;Professional",
+   "funding": "Fully Funded",
+   "description": "French-speaking Belgium's development cooperation scholarships for master's and training courses.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.ares-ac.be/en/",
+   "kenya": false,
+   "source": "Official",
+   "id": "ares-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ARES%20Scholarships",
+   "host_country": "Belgium",
+   "host_country_codes": [
+    "BE"
+   ],
+   "host_flag_svgs": [
+    "flags/be.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Ashinaga Africa Initiative",
+   "type": "Scholarship",
+   "country": "Multiple countries",
+   "levels": "Bachelor's;Master's",
+   "funding": "Full financial support including tuition, accommodation and travel",
+   "description": "Sub-Saharan African students who have lost one or both parents and meet academic criteria.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.ashinaga.org/en/our-work/ashinaga-africa-initiative/",
+   "kenya": false,
+   "source": "Official",
+   "id": "ashinaga-africa-initiative",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Ashinaga%20Africa%20Initiative",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Australia Awards",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Australian government development scholarships, including Australia Awards – Africa, for postgraduate study and short courses.",
+   "window": "Region-specific",
+   "deadline": "",
+   "url": "https://www.dfat.gov.au/people-to-people/australia-awards",
+   "kenya": false,
+   "source": "Official",
+   "id": "australia-awards",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Australia%20Awards",
+   "host_country": "Australia",
+   "host_country_codes": [
+    "AU"
+   ],
+   "host_flag_svgs": [
+    "flags/au.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Australia Research Training Program (RTP) Scholarships",
+   "type": "Scholarship",
+   "country": "Australia",
+   "levels": "Master's;PhD",
+   "funding": "Tuition fee offset, living stipend and allowances, awarded by universities",
+   "description": "Domestic and overseas students undertaking a research doctorate or research master's at an eligible Australian provider.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.education.gov.au/research-block-grants/research-training-program",
+   "kenya": false,
+   "source": "Official",
+   "id": "australia-research-training-program-rtp-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Australia%20Research%20Training%20Program%20%28RTP%29%20Scholarships",
+   "host_country": "Australia",
+   "host_country_codes": [
+    "AU"
+   ],
+   "host_flag_svgs": [
+    "flags/au.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Beit Trust Postgraduate Scholarships",
+   "type": "Scholarship",
+   "country": "United Kingdom and South Africa",
+   "levels": "Master's",
+   "funding": "Full tuition, living allowance, flights and visa-related costs",
+   "description": "Nationals and permanent residents of Zambia, Zimbabwe or Malawi for postgraduate study in the UK or South Africa.",
+   "window": "Dec-Feb annually",
+   "deadline": "",
+   "url": "https://beittrust.org.uk/",
+   "kenya": false,
+   "source": "Official",
+   "id": "beit-trust-postgraduate-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Beit%20Trust%20Postgraduate%20Scholarships",
+   "host_country": "United Kingdom and South Africa",
+   "host_country_codes": [
+    "GB",
+    "ZA"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg",
+    "flags/za.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Southern Africa"
+  },
+  {
+   "name": "Bocconi International Awards",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's",
+   "funding": "Funding Varies",
+   "description": "Merit awards including full tuition waivers for international students at Bocconi University, Milan.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.unibocconi.eu",
+   "kenya": false,
+   "source": "Official",
+   "id": "bocconi-international-awards",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Bocconi%20International%20Awards",
+   "host_country": "Italy",
+   "host_country_codes": [
+    "IT"
+   ],
+   "host_flag_svgs": [
+    "flags/it.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Bolashak International Scholarship",
+   "type": "Scholarship",
+   "country": "Multiple countries (study abroad)",
+   "levels": "Bachelor's;Master's;PhD",
+   "funding": "Full study-abroad funding including tuition, living, insurance and travel",
+   "description": "Citizens of Kazakhstan meeting competitive selection requirements for study at leading foreign institutions.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://bolashak.gov.kz/en/pretendentu/pravila",
+   "kenya": false,
+   "source": "Official",
+   "id": "bolashak-international-scholarship",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Bolashak%20International%20Scholarship",
+   "host_country": "Multiple countries (study abroad)",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Brazil PEC-PG Graduate Scholarship",
+   "type": "Scholarship",
+   "country": "Brazil",
+   "levels": "Master's;PhD",
+   "funding": "Monthly stipend, tuition-free place, public health access and return aid subject to budget",
+   "description": "Citizens of countries with a cooperation agreement with Brazil applying to participating postgraduate programmes.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.gov.br/mre/en/subjects/culture-and-education/educational-themes/study-opportunities-for-international-applicants/pec-pg-graduate/selection-process-2",
+   "kenya": false,
+   "source": "Official",
+   "id": "brazil-pec-pg-graduate-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Brazil%20PEC-PG%20Graduate%20Scholarship",
+   "host_country": "Brazil",
+   "host_country_codes": [
+    "BR"
+   ],
+   "host_flag_svgs": [
+    "flags/br.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Brunei Darussalam Government Scholarship (BDGS)",
+   "type": "Scholarship",
+   "country": "Brunei",
+   "levels": "Diploma;Bachelor's;Master's",
+   "funding": "Tuition exemption, allowances, accommodation and airfare",
+   "description": "Foreign students studying in Brunei for the first time meeting age limits by level.",
+   "window": "Dec-Feb annually",
+   "deadline": "",
+   "url": "https://www.mfa.gov.bn:443/pages/ONLINE-BDGS.aspx",
+   "kenya": false,
+   "source": "Official",
+   "id": "brunei-darussalam-government-scholarship-bdgs",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Brunei%20Darussalam%20Government%20Scholarship%20%28BDGS%29",
+   "host_country": "Brunei",
+   "host_country_codes": [
+    "BN"
+   ],
+   "host_flag_svgs": [
+    "flags/bn.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Cambridge Trust Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Hundreds of full and part-cost awards for international students at Cambridge; one application covers most of them.",
+   "window": "With course application",
+   "deadline": "",
+   "url": "https://www.cambridgetrust.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "cambridge-trust-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Cambridge%20Trust%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "CampusBourses – Scholarship Directory",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Campus France's official search engine for French government, regional and institutional scholarships.",
+   "window": "",
+   "deadline": "",
+   "url": "https://campusbourses.campusfrance.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "campusbourses-scholarship-directory",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20CampusBourses%20%E2%80%93%20Scholarship%20Directory",
+   "host_country": "France",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Canada Graduate Research Scholarship - Doctoral (CGRS D)",
+   "type": "Scholarship",
+   "country": "Canada",
+   "levels": "PhD",
+   "funding": "CAD 40,000 per year for 36 months",
+   "description": "Doctoral students meeting study-duration limits; international applicants must be registered at an eligible Canadian institution.",
+   "window": "Sep-Oct annually",
+   "deadline": "",
+   "url": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-doctoral-program",
+   "kenya": false,
+   "source": "Official",
+   "id": "canada-graduate-research-scholarship-doctoral-cgrs-d",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Canada%20Graduate%20Research%20Scholarship%20-%20Doctoral%20%28CGRS%20D%29",
+   "host_country": "Canada",
+   "host_country_codes": [
+    "CA"
+   ],
+   "host_flag_svgs": [
+    "flags/ca.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Canon Collins RMTF Scholarships",
+   "type": "Scholarship",
+   "country": "South Africa",
+   "levels": "Master's;PhD",
+   "funding": "Partial-to-substantial funding package depending on circumstances",
+   "description": "Nationals and refugees from listed southern African countries studying in specified social-justice-related fields in South Africa.",
+   "window": "Aug annually",
+   "deadline": "",
+   "url": "https://canoncollins.org/scholarships/canon-collins-rmtf-scholarships-for-postgraduate-study/",
+   "kenya": false,
+   "source": "Official",
+   "id": "canon-collins-rmtf-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Canon%20Collins%20RMTF%20Scholarships",
+   "host_country": "South Africa",
+   "host_country_codes": [
+    "ZA"
+   ],
+   "host_flag_svgs": [
+    "flags/za.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Southern Africa"
+  },
+  {
+   "name": "Chevening Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "The UK government's global leadership award: a one-year master's at almost any UK university, with fees, monthly stipend, flights and visa covered. Two years' work experience required.",
+   "window": "Opens ~Aug · closes ~early Nov",
+   "deadline": "",
+   "url": "https://www.chevening.org/scholarships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "chevening-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Chevening%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Chinese Government Scholarship (CSC)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Covers tuition, accommodation, stipend and insurance at 280+ Chinese universities. Apply via embassy or directly through universities.",
+   "window": "Usually Jan – Apr",
+   "deadline": "",
+   "url": "https://www.campuschina.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "chinese-government-scholarship-csc",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Chinese%20Government%20Scholarship%20%28CSC%29",
+   "host_country": "China",
+   "host_country_codes": [
+    "CN"
+   ],
+   "host_flag_svgs": [
+    "flags/cn.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Clarendon Fund (Oxford)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "About 140 new full scholarships every year at Oxford; you are considered automatically if you apply by the December/January deadline.",
+   "window": "Dec / Jan",
+   "deadline": "",
+   "url": "https://www.ox.ac.uk/clarendon",
+   "kenya": false,
+   "source": "Official",
+   "id": "clarendon-fund-oxford",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Clarendon%20Fund%20%28Oxford%29",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Clarendon Scholarships (University of Oxford)",
+   "type": "Scholarship",
+   "country": "United Kingdom",
+   "levels": "Master's;PhD",
+   "funding": "Full course fees plus living grant for full-time scholars",
+   "description": "Graduate applicants to Oxford with outstanding academic merit, with no nationality restriction.",
+   "window": "Dec-Jan annually",
+   "deadline": "",
+   "url": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/applicants",
+   "kenya": false,
+   "source": "Official",
+   "id": "clarendon-scholarships-university-of-oxford",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Clarendon%20Scholarships%20%28University%20of%20Oxford%29",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Commonwealth Distance Learning Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Study a UK master's online from home; tuition is fully covered.",
+   "window": "",
+   "deadline": "",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "commonwealth-distance-learning-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Commonwealth%20Distance%20Learning%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Commonwealth Master's & PhD Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "UK-government funded awards for citizens of low-and middle-income Commonwealth countries, nominated through national agencies, universities or NGOs.",
+   "window": "Usually Sep – Oct",
+   "deadline": "",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "commonwealth-master-s-phd-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Commonwealth%20Master%27s%20%26%20PhD%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Commonwealth Master's Scholarships",
+   "type": "Scholarship",
+   "country": "United Kingdom",
+   "levels": "Master's",
+   "funding": "Fully funded: tuition, airfare and stipend",
+   "description": "Citizens or permanent residents of eligible low- and middle-income Commonwealth countries applying for full-time taught master's study, via a nominator.",
+   "window": "Sep-Oct annually",
+   "deadline": "",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "commonwealth-master-s-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Commonwealth%20Master%27s%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Commonwealth PhD Scholarships",
+   "type": "Scholarship",
+   "country": "United Kingdom",
+   "levels": "PhD",
+   "funding": "Fully funded doctoral study",
+   "description": "Applicants from eligible least-developed and vulnerable Commonwealth countries for full-time doctoral study in the UK.",
+   "window": "Sep-Oct annually",
+   "deadline": "",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships-results/",
+   "kenya": false,
+   "source": "Official",
+   "id": "commonwealth-phd-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Commonwealth%20PhD%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Commonwealth Shared Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Co-funded by UK universities for students from least-developed Commonwealth countries who could not otherwise study in the UK.",
+   "window": "Usually Oct – Dec",
+   "deadline": "",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "commonwealth-shared-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Commonwealth%20Shared%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Czech Government Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Czech government scholarships for students from developing countries, including Czech-taught programmes after language training.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.studyin.cz",
+   "kenya": false,
+   "source": "Official",
+   "id": "czech-government-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Czech%20Government%20Scholarships",
+   "host_country": "Czech Republic",
+   "host_country_codes": [
+    "CZ"
+   ],
+   "host_flag_svgs": [
+    "flags/cz.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Czech Government Scholarships (Developing Countries)",
+   "type": "Scholarship",
+   "country": "Czech Republic",
+   "levels": "Master's;PhD",
+   "funding": "Fully funded study at Czech public universities for the standard programme length",
+   "description": "Citizens of the listed eligible developing and specific third countries only.",
+   "window": "Aug-Sep annually",
+   "deadline": "",
+   "url": "https://msmt.gov.cz/en/scholarships/government-scholarships-developing-countries",
+   "kenya": false,
+   "source": "Official",
+   "id": "czech-government-scholarships-developing-countries",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Czech%20Government%20Scholarships%20%28Developing%20Countries%29",
+   "host_country": "Czech Republic",
+   "host_country_codes": [
+    "CZ"
+   ],
+   "host_flag_svgs": [
+    "flags/cz.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "DAAD Scholarships (incl. EPOS)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "Germany's academic exchange service. Use the database to filter by country and level; EPOS covers development-related master's and PhD courses.",
+   "window": "Programme-specific",
+   "deadline": "",
+   "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "kenya": false,
+   "source": "Official",
+   "id": "daad-scholarships-incl-epos",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20DAAD%20Scholarships%20%28incl.%20EPOS%29",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Deutschlandstipendium",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's",
+   "funding": "Partial Funding",
+   "description": "€300 per month for high-achieving students at participating German universities, regardless of nationality.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.deutschlandstipendium.de",
+   "kenya": false,
+   "source": "Official",
+   "id": "deutschlandstipendium",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Deutschlandstipendium",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Eiffel Excellence Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Stipend / Allowance",
+   "description": "French government award with monthly allowance, travel and insurance. Applications are submitted by the French institution, not the student.",
+   "window": "Via institution ~early Jan",
+   "deadline": "",
+   "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "kenya": false,
+   "source": "Official",
+   "id": "eiffel-excellence-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Eiffel%20Excellence%20Scholarship",
+   "host_country": "France",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Erasmus Mundus Joint Master's",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Study one master's in two or more European countries. The EU catalogue lists 200+ programmes, each awarding its own full scholarships.",
+   "window": "Mostly Oct – Feb",
+   "deadline": "",
+   "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "kenya": false,
+   "source": "Official",
+   "id": "erasmus-mundus-joint-master-s",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Erasmus%20Mundus%20Joint%20Master%27s",
+   "host_country": "European Union",
+   "host_country_codes": [
+    "EU"
+   ],
+   "host_flag_svgs": [
+    "flags/eu.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Erasmus+ International Credit Mobility",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Stipend / Allowance",
+   "description": "Funded exchange semesters in Europe through partnerships between your home university and European universities.",
+   "window": "Via your university",
+   "deadline": "",
+   "url": "https://erasmus-plus.ec.europa.eu",
+   "kenya": false,
+   "source": "Official",
+   "id": "erasmus-international-credit-mobility",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Erasmus%2B%20International%20Credit%20Mobility",
+   "host_country": "European Union",
+   "host_country_codes": [
+    "EU"
+   ],
+   "host_flag_svgs": [
+    "flags/eu.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP)",
+   "type": "Scholarship",
+   "country": "Switzerland",
+   "levels": "Master's",
+   "funding": "Tuition waiver plus semester living and study grant",
+   "description": "Excellent master's applicants to ETH Zurich, normally with a top bachelor's result.",
+   "window": "Nov annually",
+   "deadline": "",
+   "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "eth-zurich-excellence-scholarship-opportunity-programme-esop",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ETH%20Zurich%20Excellence%20Scholarship%20%26%20Opportunity%20Programme%20%28ESOP%29",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ETH Zurich Excellence Scholarship (ESOP)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Living and study costs plus tuition waiver for outstanding master's students at ETH Zurich.",
+   "window": "Nov – Dec",
+   "deadline": "",
+   "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "eth-zurich-excellence-scholarship-esop",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ETH%20Zurich%20Excellence%20Scholarship%20%28ESOP%29",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "EURAXESS – Researchers in Motion",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Funding Varies",
+   "description": "The EU's free portal listing thousands of funded PhD, postdoc and research jobs across Europe.",
+   "window": "",
+   "deadline": "",
+   "url": "https://euraxess.ec.europa.eu",
+   "kenya": false,
+   "source": "Official",
+   "id": "euraxess-researchers-in-motion",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20EURAXESS%20%E2%80%93%20Researchers%20in%20Motion",
+   "host_country": "European Union",
+   "host_country_codes": [
+    "EU"
+   ],
+   "host_flag_svgs": [
+    "flags/eu.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Fogarty International Center (NIH)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "US NIH research training programmes and fellowships for global health researchers from LMICs.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.fic.nih.gov/Programs",
+   "kenya": false,
+   "source": "Official",
+   "id": "fogarty-international-center-nih",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Fogarty%20International%20Center%20%28NIH%29",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "France Excellence Eiffel Scholarship",
+   "type": "Scholarship",
+   "country": "France",
+   "levels": "Master's;PhD",
+   "funding": "Monthly allowance and services; tuition not covered by Eiffel itself",
+   "description": "Foreign students nominated and submitted by a French higher-education institution.",
+   "window": "Oct-Jan annually",
+   "deadline": "",
+   "url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+   "kenya": false,
+   "source": "Official",
+   "id": "france-excellence-eiffel-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20France%20Excellence%20Eiffel%20Scholarship",
+   "host_country": "France",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Friedrich Ebert Foundation Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Stipend / Allowance",
+   "description": "Scholarships for international students in Germany with social and political engagement.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.fes.de/en/",
+   "kenya": false,
+   "source": "Official",
+   "id": "friedrich-ebert-foundation-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Friedrich%20Ebert%20Foundation%20Scholarships",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Fulbright Foreign Student Program",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "The flagship US exchange: graduate study or research in the United States, administered through the US embassy or Fulbright commission in your country.",
+   "window": "Varies by country",
+   "deadline": "",
+   "url": "https://foreign.fulbrightonline.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "fulbright-foreign-student-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Fulbright%20Foreign%20Student%20Program",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Fully funded US PhDs (assistantships)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Most US research PhDs are funded via teaching or research assistantships that waive tuition and pay a stipend. Apply directly to departments.",
+   "window": "Mostly Dec – Jan",
+   "deadline": "",
+   "url": "https://educationusa.state.gov",
+   "kenya": false,
+   "source": "Official",
+   "id": "fully-funded-us-phds-assistantships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Fully%20funded%20US%20PhDs%20%28assistantships%29",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Gates Cambridge Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Full-cost scholarships for outstanding applicants from outside the UK to study any subject at the University of Cambridge.",
+   "window": "Oct / early Dec",
+   "deadline": "",
+   "url": "https://www.gatescambridge.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "gates-cambridge-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Gates%20Cambridge%20Scholarship",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Gates Foundation – Grand Challenges",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Postdoc;Professional",
+   "funding": "Funding Varies",
+   "description": "Open calls funding innovative global health and development research ideas, including by early-career researchers.",
+   "window": "",
+   "deadline": "",
+   "url": "https://gcgh.grandchallenges.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "gates-foundation-grand-challenges",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Gates%20Foundation%20%E2%80%93%20Grand%20Challenges",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Geneva Graduate Institute Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Need-and merit-based funding at Geneva's Graduate Institute of International and Development Studies.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.graduateinstitute.ch",
+   "kenya": false,
+   "source": "Official",
+   "id": "geneva-graduate-institute-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Geneva%20Graduate%20Institute%20Scholarships",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Global Korea Scholarship (GKS)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Korean government award with a year of Korean language training, full tuition, stipend and flights.",
+   "window": "Graduate track ~Feb – Mar",
+   "deadline": "",
+   "url": "https://www.studyinkorea.go.kr/en/",
+   "kenya": false,
+   "source": "Official",
+   "id": "global-korea-scholarship-gks",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Global%20Korea%20Scholarship%20%28GKS%29",
+   "host_country": "South Korea",
+   "host_country_codes": [
+    "KR"
+   ],
+   "host_flag_svgs": [
+    "flags/kr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Government of Ireland International Education Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Partial Funding",
+   "description": "€10,000 stipend and full fee waiver for one year of study at an Irish higher education institution.",
+   "window": "Usually Feb – Mar",
+   "deadline": "",
+   "url": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "kenya": false,
+   "source": "Official",
+   "id": "government-of-ireland-international-education-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Government%20of%20Ireland%20International%20Education%20Scholarships",
+   "host_country": "Ireland",
+   "host_country_codes": [
+    "IE"
+   ],
+   "host_flag_svgs": [
+    "flags/ie.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Government of Ireland International Education Scholarships (GOI-IES)",
+   "type": "Scholarship",
+   "country": "Ireland",
+   "levels": "Master's;PhD",
+   "funding": "One year full fee waiver plus EUR 10,000 stipend",
+   "description": "Applicants domiciled outside the EU/EEA, Switzerland and UK who hold an offer from an eligible Irish institution.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "government-of-ireland-international-education-scholarships-goi-ies",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Government%20of%20Ireland%20International%20Education%20Scholarships%20%28GOI-IES%29",
+   "host_country": "Ireland",
+   "host_country_codes": [
+    "IE"
+   ],
+   "host_flag_svgs": [
+    "flags/ie.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "GREAT Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Partial Funding",
+   "description": "British Council and UK universities offer £10,000 towards tuition for one-year master's courses, for listed countries.",
+   "window": "",
+   "deadline": "",
+   "url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "great-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20GREAT%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Hamad Bin Khalifa University (HBKU)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Generous funding packages for graduate students at Qatar Foundation's research university.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.hbku.edu.qa",
+   "kenya": false,
+   "source": "Official",
+   "id": "hamad-bin-khalifa-university-hbku",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Hamad%20Bin%20Khalifa%20University%20%28HBKU%29",
+   "host_country": "Qatar",
+   "host_country_codes": [
+    "QA"
+   ],
+   "host_flag_svgs": [
+    "flags/qa.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Heinrich Böll Foundation Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Stipend / Allowance",
+   "description": "For international students already admitted to German universities who share the foundation's green and democratic values.",
+   "window": "Mar & Sep",
+   "deadline": "",
+   "url": "https://www.boell.de/en/scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "heinrich-b-ll-foundation-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Heinrich%20B%C3%B6ll%20Foundation%20Scholarships",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+   "type": "Scholarship",
+   "country": "Hong Kong",
+   "levels": "PhD",
+   "funding": "Annual stipend and conference/research travel allowance for up to three years",
+   "description": "New full-time PhD applicants to UGC-funded Hong Kong universities, irrespective of origin.",
+   "window": "Sep-Dec annually",
+   "deadline": "",
+   "url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "hong-kong-phd-fellowship-scheme-hkpfs",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Hong%20Kong%20PhD%20Fellowship%20Scheme%20%28HKPFS%29",
+   "host_country": "Hong Kong",
+   "host_country_codes": [
+    "HK"
+   ],
+   "host_flag_svgs": [
+    "flags/hk.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ICCR Scholarships",
+   "type": "Scholarship",
+   "country": "India",
+   "levels": "Bachelor's;Master's;PhD",
+   "funding": "Generally tuition, living/hostel support and airfare depending on scheme",
+   "description": "International students applying through the ICCR A2A portal and Indian missions.",
+   "window": "Feb-Apr annually",
+   "deadline": "",
+   "url": "https://a2ascholarships.iccr.gov.in/home/notificationList/51",
+   "kenya": false,
+   "source": "Official",
+   "id": "iccr-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ICCR%20Scholarships",
+   "host_country": "India",
+   "host_country_codes": [
+    "IN"
+   ],
+   "host_flag_svgs": [
+    "flags/in.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ICCR Scholarships (India)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Indian Council for Cultural Relations awards, including the Africa Scholarship Scheme, for study in India.",
+   "window": "Usually Feb – Apr",
+   "deadline": "",
+   "url": "https://a2ascholarships.iccr.gov.in",
+   "kenya": false,
+   "source": "Official",
+   "id": "iccr-scholarships-india",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ICCR%20Scholarships%20%28India%29",
+   "host_country": "India",
+   "host_country_codes": [
+    "IN"
+   ],
+   "host_flag_svgs": [
+    "flags/in.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ICTP Programmes (Trieste, Italy)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "Abdus Salam International Centre for Theoretical Physics: postgraduate diplomas, PhD and postdoctoral fellowships for developing-country scientists.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.ictp.it",
+   "kenya": false,
+   "source": "Official",
+   "id": "ictp-programmes-trieste-italy",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ICTP%20Programmes%20%28Trieste%2C%20Italy%29",
+   "host_country": "Italy",
+   "host_country_codes": [
+    "IT"
+   ],
+   "host_flag_svgs": [
+    "flags/it.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "IDRC Research Awards",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Canada's International Development Research Centre funds researchers and graduate students working on development challenges.",
+   "window": "",
+   "deadline": "",
+   "url": "https://idrc-crdi.ca/en/funding",
+   "kenya": false,
+   "source": "Official",
+   "id": "idrc-research-awards",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20IDRC%20Research%20Awards",
+   "host_country": "Canada",
+   "host_country_codes": [
+    "CA"
+   ],
+   "host_flag_svgs": [
+    "flags/ca.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Imperial College President's PhD Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Fully funded PhD awards across all Imperial departments for top applicants of any nationality.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "imperial-college-president-s-phd-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Imperial%20College%20President%27s%20PhD%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Indonesia KNB Scholarship",
+   "type": "Scholarship",
+   "country": "Indonesia",
+   "levels": "Bachelor's;Master's;PhD",
+   "funding": "Tuition, living and research allowances and settlement support",
+   "description": "Citizens of developing countries and countries with diplomatic relations with Indonesia, with an Indonesian embassy recommendation.",
+   "window": "Feb-Mar annually",
+   "deadline": "",
+   "url": "https://knb.kemendikbudristek.net/",
+   "kenya": false,
+   "source": "Official",
+   "id": "indonesia-knb-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Indonesia%20KNB%20Scholarship",
+   "host_country": "Indonesia",
+   "host_country_codes": [
+    "ID"
+   ],
+   "host_flag_svgs": [
+    "flags/id.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Institut Pasteur International PhD Programme",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Funded doctoral positions in infectious diseases, microbiology and global health research in Paris.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.pasteur.fr/en",
+   "kenya": false,
+   "source": "Official",
+   "id": "institut-pasteur-international-phd-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Institut%20Pasteur%20International%20PhD%20Programme",
+   "host_country": "France",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Institute of Tropical Medicine Antwerp",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Scholarships for the Master of Public Health and tropical medicine courses — ideal for NTD and epidemiology careers.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.itg.be/en",
+   "kenya": false,
+   "source": "Official",
+   "id": "institute-of-tropical-medicine-antwerp",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Institute%20of%20Tropical%20Medicine%20Antwerp",
+   "host_country": "Belgium",
+   "host_country_codes": [
+    "BE"
+   ],
+   "host_flag_svgs": [
+    "flags/be.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Intra-Africa Academic Mobility Scheme",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "EU-funded mobility for students and staff between African universities in partnership networks.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.eacea.ec.europa.eu",
+   "kenya": false,
+   "source": "Official",
+   "id": "intra-africa-academic-mobility-scheme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Intra-Africa%20Academic%20Mobility%20Scheme",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Invest Your Talent in Italy",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Master's in engineering, economics and management at Italian universities, with an internship in an Italian company.",
+   "window": "",
+   "deadline": "",
+   "url": "https://investyourtalentinitaly.esteri.it",
+   "kenya": false,
+   "source": "Official",
+   "id": "invest-your-talent-in-italy",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Invest%20Your%20Talent%20in%20Italy",
+   "host_country": "Italy",
+   "host_country_codes": [
+    "IT"
+   ],
+   "host_flag_svgs": [
+    "flags/it.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Islamic Development Bank (IsDB) Scholarship Programmes",
+   "type": "Scholarship",
+   "country": "Multiple countries",
+   "levels": "Bachelor's;Master's;PhD",
+   "funding": "Benefits vary by scheme and may include tuition, living allowance, insurance and travel",
+   "description": "Eligibility depends on scheme, covering least-developed member countries, Muslim communities in non-member countries, or member-country researchers.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.isdb.org/scholarships/frequently-asked-questions-faqs-0",
+   "kenya": false,
+   "source": "Official",
+   "id": "islamic-development-bank-isdb-scholarship-programmes",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Islamic%20Development%20Bank%20%28IsDB%29%20Scholarship%20Programmes",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Islamic Development Bank Scholarship Programme",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Scholarships for students from IsDB member countries and Muslim communities in non-member countries.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.isdb.org/scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "islamic-development-bank-scholarship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Islamic%20Development%20Bank%20Scholarship%20Programme",
+   "host_country": "Saudi Arabia",
+   "host_country_codes": [
+    "SA"
+   ],
+   "host_flag_svgs": [
+    "flags/sa.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Italian Government (MAECI) Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Stipend / Allowance",
+   "description": "Ministry of Foreign Affairs grants for foreign students at Italian universities and arts institutions.",
+   "window": "Usually May – Jun",
+   "deadline": "",
+   "url": "https://studyinitaly.esteri.it",
+   "kenya": false,
+   "source": "Official",
+   "id": "italian-government-maeci-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Italian%20Government%20%28MAECI%29%20Scholarships",
+   "host_country": "Italy",
+   "host_country_codes": [
+    "IT"
+   ],
+   "host_flag_svgs": [
+    "flags/it.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "JASSO Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's",
+   "funding": "Partial Funding",
+   "description": "Monthly support for privately financed international students and short-term exchange students in Japan.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.jasso.go.jp/en/",
+   "kenya": false,
+   "source": "Official",
+   "id": "jasso-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20JASSO%20Scholarships",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "JICA Africa Programmes (ABE Initiative)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;Professional",
+   "funding": "Fully Funded",
+   "description": "Master's study and internships in Japan for young African professionals through Japan's development agency.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.jica.go.jp/english/",
+   "kenya": false,
+   "source": "Official",
+   "id": "jica-africa-programmes-abe-initiative",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20JICA%20Africa%20Programmes%20%28ABE%20Initiative%29",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Joint Japan/World Bank Graduate Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "For development professionals pursuing master's degrees at partner universities in the US, Europe, Japan and Africa.",
+   "window": "Usually Feb – Mar",
+   "deadline": "",
+   "url": "https://www.worldbank.org/en/programs/scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "joint-japan-world-bank-graduate-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Joint%20Japan/World%20Bank%20Graduate%20Scholarship",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP)",
+   "type": "Scholarship",
+   "country": "Multiple countries",
+   "levels": "Master's",
+   "funding": "Tuition, monthly living stipend, airfare, insurance and travel allowance",
+   "description": "Mid-career professionals from eligible developing countries admitted to participating development-related master's programmes.",
+   "window": "Jan-Feb and Mar-May annually",
+   "deadline": "",
+   "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+   "kenya": false,
+   "source": "Official",
+   "id": "joint-japan-world-bank-graduate-scholarship-program-jj-wbgsp",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Joint%20Japan/World%20Bank%20Graduate%20Scholarship%20Program%20%28JJ/WBGSP%29",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "KAAD Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Stipend / Allowance",
+   "description": "Catholic Academic Exchange Service awards for graduates from Africa, Asia, Latin America and the Middle East.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.kaad.de/en/",
+   "kenya": false,
+   "source": "Official",
+   "id": "kaad-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KAAD%20Scholarships",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "KAIST International Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Tuition and stipends for international students at Korea's leading science and technology university.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.kaist.ac.kr/en/",
+   "kenya": false,
+   "source": "Official",
+   "id": "kaist-international-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KAIST%20International%20Scholarships",
+   "host_country": "South Korea",
+   "host_country_codes": [
+    "KR"
+   ],
+   "host_flag_svgs": [
+    "flags/kr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Khalifa University Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Fully funded graduate research scholarships with stipend in Abu Dhabi.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.ku.ac.ae",
+   "kenya": false,
+   "source": "Official",
+   "id": "khalifa-university-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Khalifa%20University%20Scholarships",
+   "host_country": "United Arab Emirates",
+   "host_country_codes": [
+    "AE"
+   ],
+   "host_flag_svgs": [
+    "flags/ae.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Knight-Hennessy Scholars",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Up to three years of fully funded graduate study in any Stanford programme, plus leadership development.",
+   "window": "Usually Oct",
+   "deadline": "",
+   "url": "https://knight-hennessy.stanford.edu",
+   "kenya": false,
+   "source": "Official",
+   "id": "knight-hennessy-scholars",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Knight-Hennessy%20Scholars",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "KOICA Scholarship Programme",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Korea's development agency funds public officials from partner countries for master's study in Korea.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.koica.go.kr",
+   "kenya": false,
+   "source": "Official",
+   "id": "koica-scholarship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KOICA%20Scholarship%20Programme",
+   "host_country": "South Korea",
+   "host_country_codes": [
+    "KR"
+   ],
+   "host_flag_svgs": [
+    "flags/kr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Konrad-Adenauer-Stiftung Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Stipend / Allowance",
+   "description": "Funding for highly qualified international graduates studying in Germany, with a strong civic-engagement component.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/foreign-students",
+   "kenya": false,
+   "source": "Official",
+   "id": "konrad-adenauer-stiftung-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Konrad-Adenauer-Stiftung%20Scholarships",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "L'Oréal–UNESCO For Women in Science",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Stipend / Allowance",
+   "description": "Regional fellowships including the Sub-Saharan Africa Young Talents Programme for female doctoral and postdoctoral scientists.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.forwomeninscience.com",
+   "kenya": false,
+   "source": "Official",
+   "id": "l-or-al-unesco-for-women-in-science",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20L%27Or%C3%A9al%E2%80%93UNESCO%20For%20Women%20in%20Science",
+   "host_country": "France",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Leiden University Excellence Scholarship (LExS)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Partial Funding",
+   "description": "Tuition reductions of €10,000 up to the full fee for outstanding non-EEA master's students.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.universiteitleiden.nl/en/scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "leiden-university-excellence-scholarship-lexs",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Leiden%20University%20Excellence%20Scholarship%20%28LExS%29",
+   "host_country": "Netherlands",
+   "host_country_codes": [
+    "NL"
+   ],
+   "host_flag_svgs": [
+    "flags/nl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Lester B. Pearson International Scholarships (University of Toronto)",
+   "type": "Scholarship",
+   "country": "Canada",
+   "levels": "Bachelor's",
+   "funding": "Tuition, books, incidental fees and full residence support for four years",
+   "description": "International students in their final year of secondary school or recent graduates nominated by their school.",
+   "window": "Oct-Nov annually",
+   "deadline": "",
+   "url": "https://future.utoronto.ca/pearson-scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "lester-b-pearson-international-scholarships-university-of-toronto",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Lester%20B.%20Pearson%20International%20Scholarships%20%28University%20of%20Toronto%29",
+   "host_country": "Canada",
+   "host_country_codes": [
+    "CA"
+   ],
+   "host_flag_svgs": [
+    "flags/ca.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Lester B. Pearson Scholarship (U of Toronto)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate",
+   "funding": "Fully Funded",
+   "description": "Covers tuition, books, residence and incidentals for four years. Requires nomination by your secondary school.",
+   "window": "Nomination ~Nov",
+   "deadline": "",
+   "url": "https://future.utoronto.ca/pearson-scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "lester-b-pearson-scholarship-u-of-toronto",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Lester%20B.%20Pearson%20Scholarship%20%28U%20of%20Toronto%29",
+   "host_country": "Canada",
+   "host_country_codes": [
+    "CA"
+   ],
+   "host_flag_svgs": [
+    "flags/ca.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "LSHTM Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Public health and tropical medicine scholarships at the London School of Hygiene & Tropical Medicine.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.lshtm.ac.uk/study/fees-and-funding/funding-scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "lshtm-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20LSHTM%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Lund University Global Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's",
+   "funding": "Partial Funding",
+   "description": "Covers 25–100% of tuition for top non-EU students at Lund, Sweden.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.lunduniversity.lu.se",
+   "kenya": false,
+   "source": "Official",
+   "id": "lund-university-global-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Lund%20University%20Global%20Scholarship",
+   "host_country": "Sweden",
+   "host_country_codes": [
+    "SE"
+   ],
+   "host_flag_svgs": [
+    "flags/se.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Malaysia International Scholarship (MIS)",
+   "type": "Scholarship",
+   "country": "Malaysia",
+   "levels": "Master's;PhD",
+   "funding": "Tuition paid to the institution plus monthly living allowance",
+   "description": "Citizens of listed recipient countries meeting age, academic and English criteria.",
+   "window": "Mar-Apr annually",
+   "deadline": "",
+   "url": "https://biasiswa.mohe.gov.my/INTER/index.php",
+   "kenya": false,
+   "source": "Official",
+   "id": "malaysia-international-scholarship-mis",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Malaysia%20International%20Scholarship%20%28MIS%29",
+   "host_country": "Malaysia",
+   "host_country_codes": [
+    "MY"
+   ],
+   "host_flag_svgs": [
+    "flags/my.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Manaaki New Zealand Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "New Zealand government development scholarships for eligible countries, covering fees, living and travel.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.nzscholarships.govt.nz",
+   "kenya": false,
+   "source": "Official",
+   "id": "manaaki-new-zealand-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Manaaki%20New%20Zealand%20Scholarships",
+   "host_country": "New Zealand",
+   "host_country_codes": [
+    "NZ"
+   ],
+   "host_flag_svgs": [
+    "flags/nz.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Marie Skłodowska-Curie Actions (MSCA)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "EU-funded doctoral network positions and postdoctoral fellowships open to researchers of any nationality.",
+   "window": "Postdoc call ~Sep",
+   "deadline": "",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu",
+   "kenya": false,
+   "source": "Official",
+   "id": "marie-sk-odowska-curie-actions-msca",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Marie%20Sk%C5%82odowska-Curie%20Actions%20%28MSCA%29",
+   "host_country": "European Union",
+   "host_country_codes": [
+    "EU"
+   ],
+   "host_flag_svgs": [
+    "flags/eu.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Mastercard Foundation Scholars Program",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's",
+   "funding": "Fully Funded",
+   "description": "Comprehensive scholarships for young Africans at partner universities in Africa and worldwide, with mentoring and give-back commitments.",
+   "window": "Per partner university",
+   "deadline": "",
+   "url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+   "kenya": false,
+   "source": "Official",
+   "id": "mastercard-foundation-scholars-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Mastercard%20Foundation%20Scholars%20Program",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Max Planck IMPRS PhD Programmes",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "International Max Planck Research Schools offer paid doctoral positions in sciences and humanities.",
+   "window": "School-specific",
+   "deadline": "",
+   "url": "https://www.mpg.de/en/imprs",
+   "kenya": false,
+   "source": "Official",
+   "id": "max-planck-imprs-phd-programmes",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Max%20Planck%20IMPRS%20PhD%20Programmes",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "MBZUAI Graduate Funding",
+   "type": "Scholarship",
+   "country": "United Arab Emirates",
+   "levels": "Master's;PhD",
+   "funding": "Tuition waiver, monthly stipend, annual airfare, insurance and visa support",
+   "description": "STEM graduates meeting GPA and programme requirements for AI-related research programmes.",
+   "window": "Sep-Dec annually",
+   "deadline": "",
+   "url": "https://mbzuai.ac.ae/study-artificial-intelligence",
+   "kenya": false,
+   "source": "Official",
+   "id": "mbzuai-graduate-funding",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20MBZUAI%20Graduate%20Funding",
+   "host_country": "United Arab Emirates",
+   "host_country_codes": [
+    "AE"
+   ],
+   "host_flag_svgs": [
+    "flags/ae.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "McCall MacBain Scholarships (McGill University)",
+   "type": "Scholarship",
+   "country": "Canada",
+   "levels": "Master's",
+   "funding": "Tuition and fees, monthly living stipend, relocation grant and summer funding options",
+   "description": "Canadian and international applicants meeting recency/age criteria for their first bachelor's degree and admitted to an eligible McGill programme.",
+   "window": "Jun-Sep annually",
+   "deadline": "",
+   "url": "https://www.mcgill.ca/gradapplicants/funding/external/mccall-macbain-scholarship",
+   "kenya": false,
+   "source": "Official",
+   "id": "mccall-macbain-scholarships-mcgill-university",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20McCall%20MacBain%20Scholarships%20%28McGill%20University%29",
+   "host_country": "Canada",
+   "host_country_codes": [
+    "CA"
+   ],
+   "host_flag_svgs": [
+    "flags/ca.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Melbourne Graduate Research Scholarships",
+   "type": "Scholarship",
+   "country": "Australia",
+   "levels": "Master's;PhD",
+   "funding": "100% fee remission plus living allowance and relocation grant",
+   "description": "High-achieving domestic and international students enrolling in a graduate research degree at the University of Melbourne.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships#new_tab",
+   "kenya": false,
+   "source": "Official",
+   "id": "melbourne-graduate-research-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Melbourne%20Graduate%20Research%20Scholarships",
+   "host_country": "Australia",
+   "host_country_codes": [
+    "AU"
+   ],
+   "host_flag_svgs": [
+    "flags/au.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Melbourne Research Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Fee offset and living allowance for graduate researchers at the University of Melbourne.",
+   "window": "",
+   "deadline": "",
+   "url": "https://scholarships.unimelb.edu.au",
+   "kenya": false,
+   "source": "Official",
+   "id": "melbourne-research-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Melbourne%20Research%20Scholarship",
+   "host_country": "Australia",
+   "host_country_codes": [
+    "AU"
+   ],
+   "host_flag_svgs": [
+    "flags/au.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Mexican Government Excellence Scholarships for Foreigners (AMEXCID)",
+   "type": "Scholarship",
+   "country": "Mexico",
+   "levels": "Master's",
+   "funding": "Monthly stipend, tuition as set by host institution, health insurance and travel benefits",
+   "description": "Foreign nationals from eligible countries with host-institution acceptance and required Spanish proficiency.",
+   "window": "May-Jun annually",
+   "deadline": "",
+   "url": "https://sigca.sre.gob.mx",
+   "kenya": false,
+   "source": "Official",
+   "id": "mexican-government-excellence-scholarships-for-foreigners-amexcid",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Mexican%20Government%20Excellence%20Scholarships%20for%20Foreigners%20%28AMEXCID%29",
+   "host_country": "Mexico",
+   "host_country_codes": [
+    "MX"
+   ],
+   "host_flag_svgs": [
+    "flags/mx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Mexican Government Scholarships (AMEXCID)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD;Postdoc",
+   "funding": "Stipend / Allowance",
+   "description": "Mexico's agency for international cooperation offers scholarships for foreigners at Mexican institutions.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.gob.mx/amexcid",
+   "kenya": false,
+   "source": "Official",
+   "id": "mexican-government-scholarships-amexcid",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Mexican%20Government%20Scholarships%20%28AMEXCID%29",
+   "host_country": "Mexico",
+   "host_country_codes": [
+    "MX"
+   ],
+   "host_flag_svgs": [
+    "flags/mx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "MEXT Japanese Government Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Japan's government scholarship covering tuition, monthly allowance and airfare, mostly via recommendation from the Japanese embassy.",
+   "window": "Embassy round ~Apr – Jun",
+   "deadline": "",
+   "url": "https://www.studyinjapan.go.jp/en/",
+   "kenya": false,
+   "source": "Official",
+   "id": "mext-japanese-government-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20MEXT%20Japanese%20Government%20Scholarship",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "National Research Foundation (South Africa)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD;Postdoc",
+   "funding": "Funding Varies",
+   "description": "Postgraduate and postdoctoral funding calls for research at South African institutions, some open to non-citizens.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.nrf.ac.za",
+   "kenya": false,
+   "source": "Official",
+   "id": "national-research-foundation-south-africa",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20National%20Research%20Foundation%20%28South%20Africa%29",
+   "host_country": "South Africa",
+   "host_country_codes": [
+    "ZA"
+   ],
+   "host_flag_svgs": [
+    "flags/za.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Southern Africa"
+  },
+  {
+   "name": "NAWA – Ignacy Łukasiewicz Scholarship (Poland)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Polish government master's scholarships for students from developing countries in engineering, technical and agricultural sciences.",
+   "window": "",
+   "deadline": "",
+   "url": "https://nawa.gov.pl/en",
+   "kenya": false,
+   "source": "Official",
+   "id": "nawa-ignacy-ukasiewicz-scholarship-poland",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20NAWA%20%E2%80%93%20Ignacy%20%C5%81ukasiewicz%20Scholarship%20%28Poland%29",
+   "host_country": "Poland",
+   "host_country_codes": [
+    "PL"
+   ],
+   "host_flag_svgs": [
+    "flags/pl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "NL Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's",
+   "funding": "Partial Funding",
+   "description": "€5,000 in the first year for non-EEA students at participating Dutch universities.",
+   "window": "Feb – May",
+   "deadline": "",
+   "url": "https://www.studyinnl.org/finances/nl-scholarship",
+   "kenya": false,
+   "source": "Official",
+   "id": "nl-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20NL%20Scholarship",
+   "host_country": "Netherlands",
+   "host_country_codes": [
+    "NL"
+   ],
+   "host_flag_svgs": [
+    "flags/nl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "NUS Research Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Tuition plus monthly stipend for research graduate students at the National University of Singapore.",
+   "window": "",
+   "deadline": "",
+   "url": "https://nus.edu.sg",
+   "kenya": false,
+   "source": "Official",
+   "id": "nus-research-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20NUS%20Research%20Scholarship",
+   "host_country": "Singapore",
+   "host_country_codes": [
+    "SG"
+   ],
+   "host_flag_svgs": [
+    "flags/sg.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "OAS Academic Scholarship Program",
+   "type": "Scholarship",
+   "country": "OAS Member States",
+   "levels": "Bachelor's;Master's;PhD",
+   "funding": "Partial complementary award capped per academic year",
+   "description": "Citizens or permanent residents of OAS Member States studying outside their sponsoring country.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.oas.org/en/scholarships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "oas-academic-scholarship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20OAS%20Academic%20Scholarship%20Program",
+   "host_country": "OAS Member States",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Obama Foundation Scholars",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;Professional",
+   "funding": "Fully Funded",
+   "description": "One-year master's programmes at Columbia or University of Chicago for emerging leaders with a track record of public service.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.obama.org/programs/leaders/",
+   "kenya": false,
+   "source": "Official",
+   "id": "obama-foundation-scholars",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Obama%20Foundation%20Scholars",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Okinawa Institute of Science & Technology (OIST)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Fully funded five-year PhD with stipend, housing support and travel in an English-language research institute.",
+   "window": "Usually Dec",
+   "deadline": "",
+   "url": "https://www.oist.jp",
+   "kenya": false,
+   "source": "Official",
+   "id": "okinawa-institute-of-science-technology-oist",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Okinawa%20Institute%20of%20Science%20%26%20Technology%20%28OIST%29",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "OPEC Fund Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Covers tuition, living expenses, housing and travel for a master's anywhere in the world for applicants from developing countries.",
+   "window": "Usually Feb – Apr",
+   "deadline": "",
+   "url": "https://opecfund.org/scholarship",
+   "kenya": false,
+   "source": "Official",
+   "id": "opec-fund-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20OPEC%20Fund%20Scholarship",
+   "host_country": "Austria",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Open Doors: Russian Scholarship Project",
+   "type": "Scholarship",
+   "country": "Russia",
+   "levels": "Bachelor's;Master's;PhD",
+   "funding": "Tuition-free study within the Russian Government education quota",
+   "description": "Foreign citizens and stateless persons meeting the track age and education rules.",
+   "window": "Aug-Nov annually",
+   "deadline": "",
+   "url": "https://od.globaluni.ru/",
+   "kenya": false,
+   "source": "Official",
+   "id": "open-doors-russian-scholarship-project",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Open%20Doors%3A%20Russian%20Scholarship%20Project",
+   "host_country": "Russia",
+   "host_country_codes": [
+    "RU"
+   ],
+   "host_flag_svgs": [
+    "flags/ru.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Oxford-Pershing Square Graduate Scholarships",
+   "type": "Scholarship",
+   "country": "United Kingdom",
+   "levels": "Master's",
+   "funding": "Fees for both degrees plus living grant",
+   "description": "New applicants to Oxford's 1+1 MBA programme combining a master's with the MBA.",
+   "window": "Dec-Jan annually",
+   "deadline": "",
+   "url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/oxford-pershing-square-graduate-scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "oxford-pershing-square-graduate-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Oxford-Pershing%20Square%20Graduate%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Pan African University (African Union)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "African Union scholarships at five PAU institutes across Africa, covering tuition, stipend and travel.",
+   "window": "",
+   "deadline": "",
+   "url": "https://pau-au.africa",
+   "kenya": false,
+   "source": "Official",
+   "id": "pan-african-university-african-union",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Pan%20African%20University%20%28African%20Union%29",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Pan African University Scholarships",
+   "type": "Scholarship",
+   "country": "Multiple African countries",
+   "levels": "Master's;PhD",
+   "funding": "Full tuition and living expenses; medical insurance from stipend",
+   "description": "African nationals meeting age and academic criteria for PAU institute programmes.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://pau-au.africa/admissions/scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "pan-african-university-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Pan%20African%20University%20Scholarships",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "PASET – Regional Scholarship & Innovation Fund (RSIF)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "scholarships in applied sciences, engineering and technology at African host universities with sandwich placements abroad.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.rsif-paset.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "paset-regional-scholarship-innovation-fund-rsif",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20PASET%20%E2%80%93%20Regional%20Scholarship%20%26%20Innovation%20Fund%20%28RSIF%29",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "PEC-PG Brazil (CAPES)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Brazilian graduate scholarships for students from countries with cooperation agreements, including African nations.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.gov.br/capes/pt-br",
+   "kenya": false,
+   "source": "Official",
+   "id": "pec-pg-brazil-capes",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20PEC-PG%20Brazil%20%28CAPES%29",
+   "host_country": "Brazil",
+   "host_country_codes": [
+    "BR"
+   ],
+   "host_flag_svgs": [
+    "flags/br.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Radboud Scholarship Programme",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Partial Funding",
+   "description": "Partial tuition plus visa and insurance costs for non-EEA students in English-taught master's programmes.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.ru.nl/en",
+   "kenya": false,
+   "source": "Official",
+   "id": "radboud-scholarship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Radboud%20Scholarship%20Programme",
+   "host_country": "Netherlands",
+   "host_country_codes": [
+    "NL"
+   ],
+   "host_flag_svgs": [
+    "flags/nl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Reach Oxford Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate",
+   "funding": "Fully Funded",
+   "description": "Undergraduate scholarship at Oxford for students from low-income countries who cannot study at home.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support",
+   "kenya": false,
+   "source": "Official",
+   "id": "reach-oxford-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Reach%20Oxford%20Scholarship",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Research Training Program (RTP)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Australian government research scholarships awarded by universities, covering fees and living costs for research degrees.",
+   "window": "University-specific",
+   "deadline": "",
+   "url": "https://www.education.gov.au/research-block-grants/research-training-program",
+   "kenya": false,
+   "source": "Official",
+   "id": "research-training-program-rtp",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Research%20Training%20Program%20%28RTP%29",
+   "host_country": "Australia",
+   "host_country_codes": [
+    "AU"
+   ],
+   "host_flag_svgs": [
+    "flags/au.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Rhodes Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "The world's oldest international graduate award, for study at Oxford. Constituencies include West Africa, Kenya, Southern & East Africa and Global.",
+   "window": "Constituency-specific",
+   "deadline": "",
+   "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "rhodes-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Rhodes%20Scholarship",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Romania MFA Government Scholarships",
+   "type": "Scholarship",
+   "country": "Romania",
+   "levels": "Bachelor's;Master's;PhD",
+   "funding": "Tuition and preparatory year, monthly stipend and dormitory support subject to availability",
+   "description": "Citizens of non-EU countries, with exceptions, applying through the Romanian MFA scheme.",
+   "window": "Feb-Mar annually",
+   "deadline": "",
+   "url": "https://studyinromania.gov.ro/mfa_2026-2027",
+   "kenya": false,
+   "source": "Official",
+   "id": "romania-mfa-government-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Romania%20MFA%20Government%20Scholarships",
+   "host_country": "Romania",
+   "host_country_codes": [
+    "RO"
+   ],
+   "host_flag_svgs": [
+    "flags/ro.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Romanian Government Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Tuition-free study plus monthly stipend for non-EU citizens at Romanian state universities.",
+   "window": "Usually Jan – Mar",
+   "deadline": "",
+   "url": "https://www.studyinromania.gov.ro",
+   "kenya": false,
+   "source": "Official",
+   "id": "romanian-government-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Romanian%20Government%20Scholarships",
+   "host_country": "Romania",
+   "host_country_codes": [
+    "RO"
+   ],
+   "host_flag_svgs": [
+    "flags/ro.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "RUFORUM Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Agriculture and rural development scholarships through a network of 170+ African universities.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.ruforum.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "ruforum-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20RUFORUM%20Scholarships",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Schlumberger Foundation Faculty for the Future",
+   "type": "Scholarship",
+   "country": "Multiple countries",
+   "levels": "PhD",
+   "funding": "Grant based on actual expenses up to a cap, covering tuition/bench fees and living/travel-related costs",
+   "description": "Women citizens of eligible low- and middle-income countries preparing for STEM PhD research outside their home country.",
+   "window": "Sep-Nov annually",
+   "deadline": "",
+   "url": "https://www.facultyforthefuture.com/applications/",
+   "kenya": false,
+   "source": "Official",
+   "id": "schlumberger-foundation-faculty-for-the-future",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Schlumberger%20Foundation%20Faculty%20for%20the%20Future",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Schwarzman Scholars",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "A fully funded one-year master's in Global Affairs at Tsinghua University, Beijing, for future global leaders.",
+   "window": "Usually Sep",
+   "deadline": "",
+   "url": "https://www.schwarzmanscholars.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "schwarzman-scholars",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Schwarzman%20Scholars",
+   "host_country": "China",
+   "host_country_codes": [
+    "CN"
+   ],
+   "host_flag_svgs": [
+    "flags/cn.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Science for Africa Foundation",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Funding Varies",
+   "description": "Pan-African funder running programmes and calls for African researchers in health and development.",
+   "window": "",
+   "deadline": "",
+   "url": "https://scienceforafrica.foundation",
+   "kenya": false,
+   "source": "Official",
+   "id": "science-for-africa-foundation",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Science%20for%20Africa%20Foundation",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Seoul National University Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Global scholarships, including the SNU Global Scholarship, for international degree students.",
+   "window": "",
+   "deadline": "",
+   "url": "https://en.snu.ac.kr",
+   "kenya": false,
+   "source": "Official",
+   "id": "seoul-national-university-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Seoul%20National%20University%20Scholarships",
+   "host_country": "South Korea",
+   "host_country_codes": [
+    "KR"
+   ],
+   "host_flag_svgs": [
+    "flags/kr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Singapore International Graduate Award (SINGA)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Four-year PhD in science and engineering at NUS, NTU, SUTD or A*STAR research institutes.",
+   "window": "Jun & Dec",
+   "deadline": "",
+   "url": "https://www.a-star.edu.sg/Scholarships/for-graduate-studies/singapore-international-graduate-award-singa",
+   "kenya": false,
+   "source": "Official",
+   "id": "singapore-international-graduate-award-singa",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Singapore%20International%20Graduate%20Award%20%28SINGA%29",
+   "host_country": "Singapore",
+   "host_country_codes": [
+    "SG"
+   ],
+   "host_flag_svgs": [
+    "flags/sg.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Slovak National Scholarship Programme",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD;Postdoc",
+   "funding": "Stipend / Allowance",
+   "description": "Monthly stipends for international students, PhD candidates and researchers at Slovak institutions.",
+   "window": "Apr & Oct",
+   "deadline": "",
+   "url": "https://www.scholarships.sk",
+   "kenya": false,
+   "source": "Official",
+   "id": "slovak-national-scholarship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Slovak%20National%20Scholarship%20Programme",
+   "host_country": "Slovakia",
+   "host_country_codes": [
+    "SK"
+   ],
+   "host_flag_svgs": [
+    "flags/sk.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Stefan Banach NAWA Programme",
+   "type": "Scholarship",
+   "country": "Poland",
+   "levels": "Master's",
+   "funding": "Tuition exemption at public universities, monthly stipend and travel allowance",
+   "description": "Citizens of listed developing and Polish Aid countries applying for master's study in Poland.",
+   "window": "Apr-Jun annually",
+   "deadline": "",
+   "url": "https://nawa.gov.pl/en/students/foreign-students/the-banach-scholarship-programme/landing",
+   "kenya": false,
+   "source": "Official",
+   "id": "stefan-banach-nawa-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Stefan%20Banach%20NAWA%20Programme",
+   "host_country": "Poland",
+   "host_country_codes": [
+    "PL"
+   ],
+   "host_flag_svgs": [
+    "flags/pl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Stipendium Hungaricum",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Tuition-free study in Hungary with monthly stipend, housing support and insurance for nationals of partner countries (incl. many African states).",
+   "window": "Usually Nov – mid-Jan",
+   "deadline": "",
+   "url": "https://stipendiumhungaricum.hu",
+   "kenya": false,
+   "source": "Official",
+   "id": "stipendium-hungaricum",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Stipendium%20Hungaricum",
+   "host_country": "Hungary",
+   "host_country_codes": [
+    "HU"
+   ],
+   "host_flag_svgs": [
+    "flags/hu.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Study in Finland Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's",
+   "funding": "Funding Varies",
+   "description": "All Finnish universities offer fee waivers and scholarships for non-EU students; this portal links them.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.studyinfinland.fi/scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "study-in-finland-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Study%20in%20Finland%20Scholarships",
+   "host_country": "Finland",
+   "host_country_codes": [
+    "FI"
+   ],
+   "host_flag_svgs": [
+    "flags/fi.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Study in Saudi – Government Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Saudi government scholarships for international students at Saudi universities.",
+   "window": "",
+   "deadline": "",
+   "url": "https://studyinsaudi.moe.gov.sa",
+   "kenya": false,
+   "source": "Official",
+   "id": "study-in-saudi-government-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Study%20in%20Saudi%20%E2%80%93%20Government%20Scholarships",
+   "host_country": "Saudi Arabia",
+   "host_country_codes": [
+    "SA"
+   ],
+   "host_flag_svgs": [
+    "flags/sa.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Swedish Institute Scholarship for Global Professionals 2027",
+   "type": "Scholarship",
+   "country": "Sweden",
+   "levels": "Master's (citizens of 34 eligible countries, incl. Kenya)",
+   "funding": "Fully funded: full tuition + SEK 12,000/month + SEK 15,000 travel grant",
+   "description": "Fully funded master's studies in Sweden for professionals with leadership experience; Kenya is one of the 34 eligible countries. Kenyan applicants need at least 3,000 hours of work experience before February 2027 (maximum three employers) plus demonstrated leadership. Step 1: apply to eligible master's programmes through University Admissions by 15 January 2027. Step 2: the SI scholarship portal is open 8–24 February 2027 and closes 14:59 CET (16:59 EAT) on 24 February. Eligible fields: Governance, Public Health, Entrepreneurship and Innovation, and STEM.",
+   "window": "Programmes by 15 Jan 2027; scholarship portal 8–24 Feb 2027",
+   "deadline": "2027-02-24",
+   "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "kenya": false,
+   "source": "Swedish Institute official scholarship page",
+   "id": "swedish-institute-scholarships-for-global-professionals",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Swedish%20Institute%20Scholarship%20for%20Global%20Professionals%202027",
+   "host_country": "Sweden",
+   "host_country_codes": [
+    "SE"
+   ],
+   "host_flag_svgs": [
+    "flags/se.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Swiss Government Excellence Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "Research scholarships at Swiss universities for researchers from 180+ countries. Apply through the Swiss embassy.",
+   "window": "Country-specific, ~Aug – Dec",
+   "deadline": "",
+   "url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "swiss-government-excellence-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Swiss%20Government%20Excellence%20Scholarships",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Taiwan ICDF Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Development scholarships at Taiwanese universities for students from partner countries.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.icdf.org.tw",
+   "kenya": false,
+   "source": "Official",
+   "id": "taiwan-icdf-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Taiwan%20ICDF%20Scholarships",
+   "host_country": "Taiwan",
+   "host_country_codes": [
+    "TW"
+   ],
+   "host_flag_svgs": [
+    "flags/tw.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Taiwan Scholarship (MOE)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Taiwan government scholarships for international degree students, applied through Taiwan offices abroad.",
+   "window": "Usually Feb – Mar",
+   "deadline": "",
+   "url": "https://taiwanscholarship.moe.gov.tw",
+   "kenya": false,
+   "source": "Official",
+   "id": "taiwan-scholarship-moe",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Taiwan%20Scholarship%20%28MOE%29",
+   "host_country": "Taiwan",
+   "host_country_codes": [
+    "TW"
+   ],
+   "host_flag_svgs": [
+    "flags/tw.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "TaiwanICDF International Higher Education Scholarship",
+   "type": "Scholarship",
+   "country": "Taiwan",
+   "levels": "Bachelor's;Master's;PhD",
+   "funding": "Tuition and fees, housing, insurance, airfare and monthly allowance",
+   "description": "Citizens of listed beneficiary countries applying to selected English-taught programmes in Taiwan.",
+   "window": "Dec-Mar annually",
+   "deadline": "",
+   "url": "https://www.icdf.org.tw/wSite/DownloadFile?type=attach&file=f1796733757690.pdf&realname=2027+TaiwanICDF+Scholarship+Application+Guidebook_v2.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "taiwanicdf-international-higher-education-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20TaiwanICDF%20International%20Higher%20Education%20Scholarship",
+   "host_country": "Taiwan",
+   "host_country_codes": [
+    "TW"
+   ],
+   "host_flag_svgs": [
+    "flags/tw.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Trudeau Foundation Doctoral Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Generous doctoral scholarships with leadership training for PhD candidates in social sciences and humanities in Canada.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.trudeaufoundation.ca",
+   "kenya": false,
+   "source": "Official",
+   "id": "trudeau-foundation-doctoral-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Trudeau%20Foundation%20Doctoral%20Scholarships",
+   "host_country": "Canada",
+   "host_country_codes": [
+    "CA"
+   ],
+   "host_flag_svgs": [
+    "flags/ca.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Türkiye Bursları",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Turkish government scholarship with tuition, monthly stipend, accommodation, flights and a one-year Turkish language course.",
+   "window": "Usually Jan – Feb",
+   "deadline": "",
+   "url": "https://www.turkiyeburslari.gov.tr",
+   "kenya": false,
+   "source": "Official",
+   "id": "t-rkiye-burslar",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20T%C3%BCrkiye%20Burslar%C4%B1",
+   "host_country": "Türkiye",
+   "host_country_codes": [
+    "TR"
+   ],
+   "host_flag_svgs": [
+    "flags/tr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Türkiye Scholarships (Türkiye Bursları)",
+   "type": "Scholarship",
+   "country": "Türkiye",
+   "levels": "Bachelor's;Master's;PhD",
+   "funding": "Tuition, stipend, accommodation, insurance, Turkish language course, flights and university placement",
+   "description": "International students from all countries meeting age and academic criteria; Turkish citizens are excluded.",
+   "window": "Jan-Feb annually",
+   "deadline": "",
+   "url": "https://turkiyeburslari.gov.tr/news/turkiye-scholarships-2026-applications-121",
+   "kenya": false,
+   "source": "Official",
+   "id": "t-rkiye-scholarships-t-rkiye-burslar",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20T%C3%BCrkiye%20Scholarships%20%28T%C3%BCrkiye%20Burslar%C4%B1%29",
+   "host_country": "Türkiye",
+   "host_country_codes": [
+    "TR"
+   ],
+   "host_flag_svgs": [
+    "flags/tr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "UBC International Scholars",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate",
+   "funding": "Fully Funded",
+   "description": "Need-based and merit awards for international undergraduates at the University of British Columbia.",
+   "window": "",
+   "deadline": "",
+   "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/",
+   "kenya": false,
+   "source": "Official",
+   "id": "ubc-international-scholars",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20UBC%20International%20Scholars",
+   "host_country": "Canada",
+   "host_country_codes": [
+    "CA"
+   ],
+   "host_flag_svgs": [
+    "flags/ca.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "University of Auckland Doctoral Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Tuition and stipend for high-achieving doctoral candidates at New Zealand's largest university.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "university-of-auckland-doctoral-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20University%20of%20Auckland%20Doctoral%20Scholarships",
+   "host_country": "New Zealand",
+   "host_country_codes": [
+    "NZ"
+   ],
+   "host_flag_svgs": [
+    "flags/nz.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "University of Edinburgh Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Searchable database of Edinburgh awards, including Mastercard Foundation and Global Research scholarships.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.ed.ac.uk/student-funding",
+   "kenya": false,
+   "source": "Official",
+   "id": "university-of-edinburgh-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20University%20of%20Edinburgh%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "University of Padova Excellence Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's",
+   "funding": "Fully Funded",
+   "description": "Tuition waivers and living allowances for top international students at Padova.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.unipd.it/en",
+   "kenya": false,
+   "source": "Official",
+   "id": "university-of-padova-excellence-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20University%20of%20Padova%20Excellence%20Scholarships",
+   "host_country": "Italy",
+   "host_country_codes": [
+    "IT"
+   ],
+   "host_flag_svgs": [
+    "flags/it.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "University of Queensland Research Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Living stipend and tuition for higher-degree research students at UQ.",
+   "window": "",
+   "deadline": "",
+   "url": "https://scholarships.uq.edu.au",
+   "kenya": false,
+   "source": "Official",
+   "id": "university-of-queensland-research-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20University%20of%20Queensland%20Research%20Scholarships",
+   "host_country": "Australia",
+   "host_country_codes": [
+    "AU"
+   ],
+   "host_flag_svgs": [
+    "flags/au.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "University of Sydney Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's;PhD",
+   "funding": "Funding Varies",
+   "description": "Search tool for research and coursework scholarships at the University of Sydney.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.sydney.edu.au/scholarships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "university-of-sydney-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20University%20of%20Sydney%20Scholarships",
+   "host_country": "Australia",
+   "host_country_codes": [
+    "AU"
+   ],
+   "host_flag_svgs": [
+    "flags/au.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "University of Westminster Full International Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Full fee waiver, accommodation, living costs and flights for master's students from developing countries.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.westminster.ac.uk/study/fees-and-funding/scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "university-of-westminster-full-international-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20University%20of%20Westminster%20Full%20International%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Université Paris-Saclay International Master's Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Stipend / Allowance",
+   "description": "Excellence scholarships for international master's students at one of Europe's leading research universities.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.universite-paris-saclay.fr/en",
+   "kenya": false,
+   "source": "Official",
+   "id": "universit-paris-saclay-international-master-s-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Universit%C3%A9%20Paris-Saclay%20International%20Master%27s%20Scholarships",
+   "host_country": "France",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Uppsala University Global Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Partial Funding",
+   "description": "Tuition fee scholarships for highly qualified non-EU master's students at Uppsala.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.uu.se/en",
+   "kenya": false,
+   "source": "Official",
+   "id": "uppsala-university-global-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Uppsala%20University%20Global%20Scholarships",
+   "host_country": "Sweden",
+   "host_country_codes": [
+    "SE"
+   ],
+   "host_flag_svgs": [
+    "flags/se.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Utrecht Excellence Scholarship",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Funding Varies",
+   "description": "Covers tuition, and sometimes living costs, for top international master's students at Utrecht University.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.uu.nl/en",
+   "kenya": false,
+   "source": "Official",
+   "id": "utrecht-excellence-scholarship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Utrecht%20Excellence%20Scholarship",
+   "host_country": "Netherlands",
+   "host_country_codes": [
+    "NL"
+   ],
+   "host_flag_svgs": [
+    "flags/nl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "VLIR-UOS ICP Connect Scholarships",
+   "type": "Scholarship",
+   "country": "Belgium",
+   "levels": "Bachelor's;Master's",
+   "funding": "Tuition, travel, insurance and living allowance for selected programmes",
+   "description": "Nationals and residents of listed partner countries applying to selected English-taught programmes in Flanders.",
+   "window": "Nov-Feb annually",
+   "deadline": "",
+   "url": "https://www.vliruos.be/get-funded/master-science-nutrition-and-food-systems",
+   "kenya": false,
+   "source": "Official",
+   "id": "vlir-uos-icp-connect-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20VLIR-UOS%20ICP%20Connect%20Scholarships",
+   "host_country": "Belgium",
+   "host_country_codes": [
+    "BE"
+   ],
+   "host_flag_svgs": [
+    "flags/be.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "VLIR-UOS Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's;Professional",
+   "funding": "Fully Funded",
+   "description": "Flemish development scholarships for master's and training programmes in Belgium for nationals of eligible countries.",
+   "window": "Usually Feb",
+   "deadline": "",
+   "url": "https://www.vliruos.be/en/scholarships",
+   "kenya": false,
+   "source": "Official",
+   "id": "vlir-uos-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20VLIR-UOS%20Scholarships",
+   "host_country": "Belgium",
+   "host_country_codes": [
+    "BE"
+   ],
+   "host_flag_svgs": [
+    "flags/be.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Wageningen University Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Funding Varies",
+   "description": "Funding including the Anne van den Ban Fund for students from developing countries in agriculture, food and environment.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.wur.nl/en",
+   "kenya": false,
+   "source": "Official",
+   "id": "wageningen-university-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Wageningen%20University%20Scholarships",
+   "host_country": "Netherlands",
+   "host_country_codes": [
+    "NL"
+   ],
+   "host_flag_svgs": [
+    "flags/nl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Weidenfeld-Hoffmann Scholarships",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Oxford graduate scholarships with leadership training for students from developing and emerging economies.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.weidenfeld-hoffmann.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "weidenfeld-hoffmann-scholarships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Weidenfeld-Hoffmann%20Scholarships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Wellcome Funding Schemes",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "Fellowships and awards in health research, including Early-Career Awards open to researchers in low-and middle-income countries.",
+   "window": "",
+   "deadline": "",
+   "url": "https://wellcome.org/grant-funding",
+   "kenya": false,
+   "source": "Official",
+   "id": "wellcome-funding-schemes",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Wellcome%20Funding%20Schemes",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "WHO/TDR Postgraduate Training Scheme",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Master's in implementation research and infectious diseases of poverty — perfect for NTD and public health careers.",
+   "window": "",
+   "deadline": "",
+   "url": "https://tdr.who.int",
+   "kenya": false,
+   "source": "Official",
+   "id": "who-tdr-postgraduate-training-scheme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20WHO/TDR%20Postgraduate%20Training%20Scheme",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Yenching Academy of Peking University",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Fully funded master's in China Studies at Peking University for intellectually curious future leaders.",
+   "window": "Usually Dec",
+   "deadline": "",
+   "url": "https://yenchingacademy.pku.edu.cn",
+   "kenya": false,
+   "source": "Official",
+   "id": "yenching-academy-of-peking-university",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Yenching%20Academy%20of%20Peking%20University",
+   "host_country": "China",
+   "host_country_codes": [
+    "CN"
+   ],
+   "host_flag_svgs": [
+    "flags/cn.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Yenching Academy Scholarship (Peking University)",
+   "type": "Scholarship",
+   "country": "China",
+   "levels": "Master's",
+   "funding": "Tuition, accommodation, stipend, insurance and travel support",
+   "description": "International graduates meeting academic and English requirements for the Master in China Studies.",
+   "window": "Sep-Nov annually",
+   "deadline": "",
+   "url": "https://apply.yca.pku.edu.cn/detail?category=AppInstr&id=889796481144336005",
+   "kenya": false,
+   "source": "Official",
+   "id": "yenching-academy-scholarship-peking-university",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Yenching%20Academy%20Scholarship%20%28Peking%20University%29",
+   "host_country": "China",
+   "host_country_codes": [
+    "CN"
+   ],
+   "host_flag_svgs": [
+    "flags/cn.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Émile Boutmy Scholarship (Sciences Po)",
+   "type": "Scholarship",
+   "country": "",
+   "levels": "Undergraduate;Master's",
+   "funding": "Partial Funding",
+   "description": "Merit awards for high-achieving non-EU students admitted to Sciences Po undergraduate or master's programmes.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.sciencespo.fr/en/",
+   "kenya": false,
+   "source": "Official",
+   "id": "mile-boutmy-scholarship-sciences-po",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20%C3%89mile%20Boutmy%20Scholarship%20%28Sciences%20Po%29",
+   "host_country": "France",
+   "host_country_codes": [
+    "FR"
+   ],
+   "host_flag_svgs": [
+    "flags/fr.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Europubhealth+ Erasmus Mundus Joint Master 2027–2029",
+   "type": "Scholarship",
+   "country": "Europe (8 partner universities)",
+   "levels": "Master's (Public Health)",
+   "funding": "Erasmus Mundus scholarship: fees covered + up to €1,400/month for scholars",
+   "description": "Two-year Europubhealth+ Public Health master's across eight European partner universities; choose two different countries for the two years, neither your country of residence at enrolment. The Erasmus Mundus scholarship round closes 8 January 2027 at 13:00 CET (15:00 EAT); self-funded applications close 24 March 2027 with no scholarship. A language proficiency test result is mandatory for eligibility, so book it early. Apply in English on the eMundus portal.",
+   "window": "Open now — scholarship round closes 8 Jan 2027, 13:00 CET",
+   "deadline": "2027-01-08",
+   "url": "https://www.europubhealth.org/application-procedure/",
+   "kenya": false,
+   "source": "Europubhealth+ official application procedure page",
+   "id": "europubhealth-erasmus-mundus-joint-master-2027-2029",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Europubhealth%2B%20Erasmus%20Mundus%20Joint%20Master%202027%E2%80%932029",
+   "host_country": "Europe (8 partner universities)",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  }
+ ]
+}

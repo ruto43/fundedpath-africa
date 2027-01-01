@@ -1,0 +1,450 @@
+{
+ "meta": {
+  "name": "FundedPath Africa Opportunities API",
+  "version": "1.1",
+  "updated_at": "2027-01-01T19:21:05+00:00",
+  "count": 15,
+  "kenya_count": 16,
+  "closing_soon_count": 15,
+  "expired_count": 0,
+  "total_including_expired": 285,
+  "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
+  "endpoints": {
+   "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
+   "v1_kenya": "https://ruto43.github.io/fundedpath-africa/api/v1/kenya.json",
+   "v1_closing_soon": "https://ruto43.github.io/fundedpath-africa/api/v1/closing-soon.json",
+   "v1_scholarships": "https://ruto43.github.io/fundedpath-africa/api/v1/scholarships.json",
+   "v1_fellowships": "https://ruto43.github.io/fundedpath-africa/api/v1/fellowships.json",
+   "v1_internships": "https://ruto43.github.io/fundedpath-africa/api/v1/internships.json",
+   "v1_expired": "https://ruto43.github.io/fundedpath-africa/api/v1/expired.json",
+   "all": "https://ruto43.github.io/fundedpath-africa/api/opportunities.json",
+   "legacy": "https://ruto43.github.io/fundedpath-africa/data.json",
+   "meta": "https://ruto43.github.io/fundedpath-africa/api/meta.json"
+  },
+  "docs": "https://ruto43.github.io/fundedpath-africa/API.md",
+  "endpoint": "https://ruto43.github.io/fundedpath-africa/api/v1/closing-soon.json"
+ },
+ "data": [
+  {
+   "name": "KAUST Fall 2027 Graduate Admission — Round 2 (MS / MS-PhD / PhD)",
+   "type": "Scholarship",
+   "country": "Saudi Arabia",
+   "levels": "Master's; PhD",
+   "funding": "KAUST Fellowship for admitted students: full tuition, stipend, housing and relocation",
+   "description": "Fall 2027 admission to King Abdullah University of Science and Technology (KAUST) for MS and PhD applicants. Round 2 closes 3 January 2027; Round 3 opens 4 January and closes 21 March 2027, so 3 January is not the final chance. KAUST states its dates are tentative and may change with application volume. Semester starts 29 August 2027. No separate scholarship form — funding is attached to admission. Check the official timeline before applying as dates are tentative.",
+   "window": "Round 2 closes 3 Jan 2027; Round 3: 4 Jan–21 Mar 2027",
+   "deadline": "2027-01-03",
+   "url": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+   "kenya": false,
+   "source": "KAUST Admissions official timeline",
+   "id": "kaust-fall-2027-graduate-admission-round-2-ms-ms-phd-phd",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KAUST%20Fall%202027%20Graduate%20Admission%20%E2%80%94%20Round%202%20%28MS%20/%20MS-PhD%20/%20PhD%29",
+   "host_country": "Saudi Arabia",
+   "host_country_codes": [
+    "SA"
+   ],
+   "host_flag_svgs": [
+    "flags/sa.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Duke Karsh International Scholars Program 2027",
+   "type": "Scholarship",
+   "country": "United States",
+   "levels": "Bachelor's (first-year)",
+   "funding": "Fully funded: tuition, room, board and mandatory fees, plus summer funding",
+   "description": "Merit-and-need scholarship for international first-year undergraduates at Duke University. There is no separate Karsh form: apply to Duke under Regular Decision by 4 January 2027 and request financial aid in the same application; financial aid applications are listed as due 1 February 2027. You must indicate interest in financial aid on the Duke application to be considered. Check Duke's pages for the current CSS Profile arrangements before the 1 Feb aid date.",
+   "window": "Regular Decision closes 4 Jan 2027",
+   "deadline": "2027-01-04",
+   "url": "https://admissions.duke.edu/apply/",
+   "kenya": false,
+   "source": "Duke Undergraduate Admissions official deadlines (2026–27 cycle)",
+   "id": "duke-karsh-international-scholars-program-2027",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Duke%20Karsh%20International%20Scholars%20Program%202027",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "OpenAI Foundation Fellowship 2027",
+   "type": "Fellowship",
+   "country": "Multiple, incl. Kenya",
+   "levels": "Software engineers with 2+ years relevant experience",
+   "funding": "Two-year paid full-time role at a host nonprofit; salary set by host",
+   "description": "Selective two-year paid fellowship placing software engineers with applied AI skills inside leading nonprofits. Potential placements span 20 countries including Kenya, Ghana, Nigeria, South Africa, Egypt, Rwanda, Senegal, Uganda, Zambia, Malawi, Morocco and Mozambique. Fellows are employed by the host nonprofit, with OpenAI technical mentorship and API credits. Host organisations do not sponsor Fellowship visas — you need work authorisation in the placement country. Late applications are not accepted.",
+   "window": "Open 3 Dec 2026 — closes 6 Jan 2027, 11:59pm Pacific",
+   "deadline": "2027-01-06",
+   "url": "https://fellowship.sites.openaifoundation.org/apply",
+   "kenya": true,
+   "source": "OpenAI Foundation Fellowship official apply page",
+   "id": "openai-foundation-fellowship-2027",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20OpenAI%20Foundation%20Fellowship%202027",
+   "host_country": "Multiple, incl. Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Standard Media Group Industrial Attachment — January 2027 Intake",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Degree/diploma students in year 3 or 4",
+   "funding": "Attachment — pay not stated in notice",
+   "description": "Industrial attachment at Standard Group for students in any degree or diploma programme who are in their third or fourth year and computer literate. Email a CV, cover letter and institution attachment letter to internship@standardmedia.co.ke with the subject line Attachment Application. Apply by email to internship@standardmedia.co.ke, subject Attachment Application. Do not pay anyone to apply.",
+   "window": "Open now — closes 8 Jan 2027",
+   "deadline": "2027-01-08",
+   "url": "https://www.tuko.co.ke/business-economy/economy/650849-standard-media-group-announces-january-2027-industrial-attachment-diploma-degree-students/",
+   "kenya": true,
+   "source": "Standard Group Facebook notice, 24 Dec 2026, reported by Tuko",
+   "id": "standard-media-group-industrial-attachment-january-2027-intake",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Standard%20Media%20Group%20Industrial%20Attachment%20%E2%80%94%20January%202027%20Intake",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "CEMA Internship Program 2027",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Recent graduates",
+   "funding": "6 months, 10 places",
+   "description": "University of Nairobi CEMA: Software/AI, Data Science & Modelling, Epidemiology & Statistics, Health Economics. Eligible to work in Kenya.",
+   "window": "Closes 8 Jan 2027",
+   "deadline": "2027-01-08",
+   "url": "https://cema-africa.uonbi.ac.ke",
+   "kenya": true,
+   "source": "Official",
+   "id": "cema-internship-program-2027",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20CEMA%20Internship%20Program%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Europubhealth+ Erasmus Mundus Joint Master 2027–2029",
+   "type": "Scholarship",
+   "country": "Europe (8 partner universities)",
+   "levels": "Master's (Public Health)",
+   "funding": "Erasmus Mundus scholarship: fees covered + up to €1,400/month for scholars",
+   "description": "Two-year Europubhealth+ Public Health master's across eight European partner universities; choose two different countries for the two years, neither your country of residence at enrolment. The Erasmus Mundus scholarship round closes 8 January 2027 at 13:00 CET (15:00 EAT); self-funded applications close 24 March 2027 with no scholarship. A language proficiency test result is mandatory for eligibility, so book it early. Apply in English on the eMundus portal.",
+   "window": "Open now — scholarship round closes 8 Jan 2027, 13:00 CET",
+   "deadline": "2027-01-08",
+   "url": "https://www.europubhealth.org/application-procedure/",
+   "kenya": false,
+   "source": "Europubhealth+ official application procedure page",
+   "id": "europubhealth-erasmus-mundus-joint-master-2027-2029",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Europubhealth%2B%20Erasmus%20Mundus%20Joint%20Master%202027%E2%80%932029",
+   "host_country": "Europe (8 partner universities)",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Vienna BioCenter Talents for Future",
+   "type": "Research Internship",
+   "country": "Austria",
+   "levels": "Undergraduate",
+   "funding": "~€820/month + accommodation/travel",
+   "description": "Kenya eligible. 1 Jun-31 Aug 2027.",
+   "window": "Closes 11 Jan 2027",
+   "deadline": "2027-01-11",
+   "url": "https://training.vbc.ac.at/summer-school/talents-for-future/",
+   "kenya": true,
+   "source": "Official",
+   "id": "vienna-biocenter-talents-for-future",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Vienna%20BioCenter%20Talents%20for%20Future",
+   "host_country": "Austria",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Queen Elizabeth Commonwealth Scholarships (QECS) 2027–28 Cycle 1",
+   "type": "Scholarship",
+   "country": "Commonwealth host countries",
+   "levels": "Master's",
+   "funding": "Fully funded: tuition, living allowance, return economy flights, arrival allowance",
+   "description": "Two-year master's degree at an ACU member university in a low- or middle-income Commonwealth country other than your own. Cycle 1 hosts include the Technical University of Kenya, Makerere University (Uganda), University of Eswatini, National University of Lesotho and The University of the West Indies (Jamaica). Minimum 2:1 or equivalent at undergraduate level. Two applications are required: the QECS application via myACU and a separate admission application to the chosen host university/course. Only listed courses are eligible.",
+   "window": "Open 26 Nov 2026 — closes 13 Jan 2027, 15:00 UTC (18:00 EAT)",
+   "deadline": "2027-01-13",
+   "url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships",
+   "kenya": false,
+   "source": "Association of Commonwealth Universities (ACU) official page",
+   "id": "queen-elizabeth-commonwealth-scholarships-qecs-2027-28-cycle-1",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Queen%20Elizabeth%20Commonwealth%20Scholarships%20%28QECS%29%202027%E2%80%9328%20Cycle%201",
+   "host_country": "Commonwealth host countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Communications Authority of Kenya Student Attachment 2027",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Ongoing university students",
+   "funding": "Attachment — stipend not stated in advert",
+   "description": "Three-month student attachment in 17 functional areas for the January–March 2027 and April–June 2027 periods. Applicants must be ongoing students at a recognised university. Attach a one-page CV, copy of National ID, cover letter naming the department, and an institution letter confirming enrolment and supporting the attachment. Apply only through the official Google Form in the CA advert. Only shortlisted candidates are contacted; canvassing or missing documents means automatic disqualification.",
+   "window": "Open now — closes 15 Jan 2027, 5:00pm EAT",
+   "deadline": "2027-01-15",
+   "url": "https://forms.gle/Bd4fZvJLN9JWXcor8",
+   "kenya": true,
+   "source": "Communications Authority of Kenya advert, 29 Dec 2026",
+   "id": "communications-authority-of-kenya-student-attachment-2027",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Communications%20Authority%20of%20Kenya%20Student%20Attachment%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Strathmore University @iLabAfrica Research Scholar Programme 2027",
+   "type": "Scholarship",
+   "country": "Kenya",
+   "levels": "Master's (young graduates)",
+   "funding": "Full MSc tuition + KSh 15,000/month stipend + meal allowance",
+   "description": "Research scholar placement at @iLabAfrica, Strathmore University, Nairobi, combined with a full scholarship for an evening MSc in Information Systems Security or Data Science. For First Class or Upper Second Class honours graduates (or awaiting graduation) in Computer Science, IT, Business IT, Electrical Engineering or a related discipline. Obtain Strathmore postgraduate admission first — the admission letter is uploaded with the scholarship form. Daytime research work plus evening classes in Nairobi.",
+   "window": "Open now — closes 15 Jan 2027",
+   "deadline": "2027-01-15",
+   "url": "https://ilabafrica.strathmore.edu/research-scholarship/",
+   "kenya": true,
+   "source": "Strathmore University @iLabAfrica official page",
+   "id": "strathmore-university-ilabafrica-research-scholar-programme-2027",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Strathmore%20University%20%40iLabAfrica%20Research%20Scholar%20Programme%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "NHC Industrial Attachment Jan-Mar 2027",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Continuing students",
+   "funding": "61 places, unpaid attachment",
+   "description": "National Housing Corporation attachment. Apply hr@nhckenya.go.ke",
+   "window": "Closes 15 Jan 2027",
+   "deadline": "2027-01-15",
+   "url": "https://www.nhckenya.go.ke",
+   "kenya": true,
+   "source": "Official",
+   "id": "nhc-industrial-attachment-jan-mar-2027",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20NHC%20Industrial%20Attachment%20Jan-Mar%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "AFRACA Digital Programme Internships 2027 (Nairobi / remote)",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Diploma holders / recent graduates (varies by role)",
+   "funding": "Monthly stipend (amount not stated); four months full-time from 1 Feb 2027",
+   "description": "AFRACA (African Rural and Agricultural Credit Association, Secretariat in Nairobi) is recruiting interns for its digital programme: Data Science and Business Analysis, Data Migration, Software Development (Architecture Track), Cybersecurity, Cloud and DevOps, UX Design, Digital Marketing and Social Media, and Digital Library and Cataloguing. Remote or hybrid for most roles; applicants outside Kenya may apply for remote placements. Email CV, cover letter, work samples/portfolio and diploma copy to afraca@africaonline.co.ke and alex.gabriel@afraca.org, subject Internship Application: [role]. Each role has its own notice on afraca.org — read the one you apply for.",
+   "window": "Open now — closes 18 Jan 2027",
+   "deadline": "2027-01-18",
+   "url": "https://www.afraca.org/news/internship-2027-data-science",
+   "kenya": true,
+   "source": "AFRACA official internship notices, 17 Dec 2026",
+   "id": "afraca-digital-programme-internships-2027-nairobi-remote",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20AFRACA%20Digital%20Programme%20Internships%202027%20%28Nairobi%20/%20remote%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "President's Fellowship — Chandaria Legacy Award Cohort 7 (2027)",
+   "type": "Fellowship",
+   "country": "Kenya",
+   "levels": "Young leaders aged 18–35 in Kenya",
+   "funding": "Leadership training, mentorship and Chandaria Award recognition; stipend not stated",
+   "description": "Cohort 7 of the President's Fellowship – Chandaria Legacy Award Programme, implemented by Global Peace Foundation Kenya with the Chandaria Foundation. Leadership, community service and entrepreneurship programme for young leaders from across Kenya's 47 counties. Apply through the link in the Global Peace Foundation Kenya LinkedIn post. Enquiries in the post: vochieng@globalpeace.org.",
+   "window": "Applications open 15 Dec 2026 — closes 20 Jan 2027",
+   "deadline": "2027-01-20",
+   "url": "https://www.linkedin.com/company/global-peace-foundation-kenya",
+   "kenya": true,
+   "source": "Global Peace Foundation Kenya LinkedIn call for nominations",
+   "id": "president-s-fellowship-chandaria-legacy-award-cohort-7-2027",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20President%27s%20Fellowship%20%E2%80%94%20Chandaria%20Legacy%20Award%20Cohort%207%20%282027%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "MEXT Teacher Training Scholarship Kenya 2027",
+   "type": "Scholarship",
+   "country": "Japan",
+   "levels": "Teachers 5+ years",
+   "funding": "Fully funded, ¥143,000/month + flights",
+   "description": "Via Embassy of Japan in Kenya. Documents reach Embassy by 22 Jan 2027 4:30pm EAT.",
+   "window": "Closes 22 Jan 2027",
+   "deadline": "2027-01-22",
+   "url": "https://www.ke.emb-japan.go.jp",
+   "kenya": true,
+   "source": "Embassy",
+   "id": "mext-teacher-training-scholarship-kenya-2027",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20MEXT%20Teacher%20Training%20Scholarship%20Kenya%202027",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Swedish Institute Scholarship for Global Professionals 2027",
+   "type": "Scholarship",
+   "country": "Sweden",
+   "levels": "Master's (citizens of 34 eligible countries, incl. Kenya)",
+   "funding": "Fully funded: full tuition + SEK 12,000/month + SEK 15,000 travel grant",
+   "description": "Fully funded master's studies in Sweden for professionals with leadership experience; Kenya is one of the 34 eligible countries. Kenyan applicants need at least 3,000 hours of work experience before February 2027 (maximum three employers) plus demonstrated leadership. Step 1: apply to eligible master's programmes through University Admissions by 15 January 2027. Step 2: the SI scholarship portal is open 8–24 February 2027 and closes 14:59 CET (16:59 EAT) on 24 February. Eligible fields: Governance, Public Health, Entrepreneurship and Innovation, and STEM.",
+   "window": "Programmes by 15 Jan 2027; scholarship portal 8–24 Feb 2027",
+   "deadline": "2027-02-24",
+   "url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "kenya": false,
+   "source": "Swedish Institute official scholarship page",
+   "id": "swedish-institute-scholarships-for-global-professionals",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Swedish%20Institute%20Scholarship%20for%20Global%20Professionals%202027",
+   "host_country": "Sweden",
+   "host_country_codes": [
+    "SE"
+   ],
+   "host_flag_svgs": [
+    "flags/se.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  }
+ ]
+}

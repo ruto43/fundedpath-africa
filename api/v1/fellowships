@@ -1,0 +1,1794 @@
+{
+ "meta": {
+  "name": "FundedPath Africa Opportunities API",
+  "version": "1.1",
+  "updated_at": "2027-01-01T19:21:05+00:00",
+  "count": 65,
+  "kenya_count": 16,
+  "closing_soon_count": 15,
+  "expired_count": 0,
+  "total_including_expired": 285,
+  "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
+  "endpoints": {
+   "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
+   "v1_kenya": "https://ruto43.github.io/fundedpath-africa/api/v1/kenya.json",
+   "v1_closing_soon": "https://ruto43.github.io/fundedpath-africa/api/v1/closing-soon.json",
+   "v1_scholarships": "https://ruto43.github.io/fundedpath-africa/api/v1/scholarships.json",
+   "v1_fellowships": "https://ruto43.github.io/fundedpath-africa/api/v1/fellowships.json",
+   "v1_internships": "https://ruto43.github.io/fundedpath-africa/api/v1/internships.json",
+   "v1_expired": "https://ruto43.github.io/fundedpath-africa/api/v1/expired.json",
+   "all": "https://ruto43.github.io/fundedpath-africa/api/opportunities.json",
+   "legacy": "https://ruto43.github.io/fundedpath-africa/data.json",
+   "meta": "https://ruto43.github.io/fundedpath-africa/api/meta.json"
+  },
+  "docs": "https://ruto43.github.io/fundedpath-africa/API.md",
+  "endpoint": "https://ruto43.github.io/fundedpath-africa/api/v1/fellowships.json"
+ },
+ "data": [
+  {
+   "name": "President's Fellowship — Chandaria Legacy Award Cohort 7 (2027)",
+   "type": "Fellowship",
+   "country": "Kenya",
+   "levels": "Young leaders aged 18–35 in Kenya",
+   "funding": "Leadership training, mentorship and Chandaria Award recognition; stipend not stated",
+   "description": "Cohort 7 of the President's Fellowship – Chandaria Legacy Award Programme, implemented by Global Peace Foundation Kenya with the Chandaria Foundation. Leadership, community service and entrepreneurship programme for young leaders from across Kenya's 47 counties. Apply through the link in the Global Peace Foundation Kenya LinkedIn post. Enquiries in the post: vochieng@globalpeace.org.",
+   "window": "Applications open 15 Dec 2026 — closes 20 Jan 2027",
+   "deadline": "2027-01-20",
+   "url": "https://www.linkedin.com/company/global-peace-foundation-kenya",
+   "kenya": true,
+   "source": "Global Peace Foundation Kenya LinkedIn call for nominations",
+   "id": "president-s-fellowship-chandaria-legacy-award-cohort-7-2027",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20President%27s%20Fellowship%20%E2%80%94%20Chandaria%20Legacy%20Award%20Cohort%207%20%282027%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "OpenAI Foundation Fellowship 2027",
+   "type": "Fellowship",
+   "country": "Multiple, incl. Kenya",
+   "levels": "Software engineers with 2+ years relevant experience",
+   "funding": "Two-year paid full-time role at a host nonprofit; salary set by host",
+   "description": "Selective two-year paid fellowship placing software engineers with applied AI skills inside leading nonprofits. Potential placements span 20 countries including Kenya, Ghana, Nigeria, South Africa, Egypt, Rwanda, Senegal, Uganda, Zambia, Malawi, Morocco and Mozambique. Fellows are employed by the host nonprofit, with OpenAI technical mentorship and API credits. Host organisations do not sponsor Fellowship visas — you need work authorisation in the placement country. Late applications are not accepted.",
+   "window": "Open 3 Dec 2026 — closes 6 Jan 2027, 11:59pm Pacific",
+   "deadline": "2027-01-06",
+   "url": "https://fellowship.sites.openaifoundation.org/apply",
+   "kenya": true,
+   "source": "OpenAI Foundation Fellowship official apply page",
+   "id": "openai-foundation-fellowship-2027",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20OpenAI%20Foundation%20Fellowship%202027",
+   "host_country": "Multiple, incl. Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "AAUW International Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Master's;PhD;Postdoc",
+   "funding": "Stipend / Allowance",
+   "description": "For women who are not US citizens to pursue full-time graduate or postdoctoral study in the United States.",
+   "window": "Usually Aug – Nov",
+   "deadline": "",
+   "url": "https://www.aauw.org/resources/programs/fellowships-grants/current-opportunities/international/",
+   "kenya": false,
+   "source": "Official",
+   "id": "aauw-international-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20AAUW%20International%20Fellowships",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Acumen East Africa Fellowship",
+   "type": "Fellowship",
+   "country": "Kenya;Uganda;Tanzania;Rwanda;Ethiopia;Burundi;South Sudan;Somalia",
+   "levels": "No degree required;Professional",
+   "funding": "Fully funded - programme expenses covered (no stipend/scholarship)",
+   "description": "Social entrepreneurs or senior decision-makers with at least 5 years' experience solving poverty in East Africa.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://fellowship.acumenacademy.org/east-africa",
+   "kenya": false,
+   "source": "Official",
+   "id": "acumen-east-africa-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Acumen%20East%20Africa%20Fellowship",
+   "host_country": "Kenya;Uganda;Tanzania;Rwanda;Ethiopia;Burundi;South Sudan;Somalia",
+   "host_country_codes": [
+    "KE",
+    "UG",
+    "TZ",
+    "RW",
+    "ET",
+    "BI",
+    "SS",
+    "SO"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg",
+    "flags/ug.svg",
+    "flags/tz.svg",
+    "flags/rw.svg",
+    "flags/et.svg",
+    "flags/bi.svg",
+    "flags/ss.svg",
+    "flags/so.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Archbishop Tutu Leadership Fellowship",
+   "type": "Fellowship",
+   "country": "South Africa",
+   "levels": "Professional;Early-career professional;Mid-career professional",
+   "funding": "Not stated - check official site",
+   "description": "African citizens aged 30-39 living in Africa or temporarily abroad who are nominated by another person.",
+   "window": "August-September (nominations)",
+   "deadline": "",
+   "url": "https://alinstitute.org/news/nominations-close-at-midnight-south-africa-time-on-sunday-21-september-for-the-class-of-2026",
+   "kenya": false,
+   "source": "Official",
+   "id": "archbishop-tutu-leadership-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Archbishop%20Tutu%20Leadership%20Fellowship",
+   "host_country": "South Africa",
+   "host_country_codes": [
+    "ZA"
+   ],
+   "host_flag_svgs": [
+    "flags/za.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Southern Africa"
+  },
+  {
+   "name": "AREF Research Development Fellowships",
+   "type": "Fellowship",
+   "country": "United Kingdom;Europe;Africa (placement varies)",
+   "levels": "PhD;Professional",
+   "funding": "Fully funded - up to £47,000 for 3-9 month placement (home salary not covered)",
+   "description": "Early-career postdoctoral scientists/clinicians who are nationals of and employed in Africa and work on human health challenges.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://africaresearchexcellencefund.org.uk/programmes/research-development-fellowships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "aref-research-development-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20AREF%20Research%20Development%20Fellowships",
+   "host_country": "United Kingdom;Europe;Africa (placement varies)",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Ashoka Fellowship",
+   "type": "Fellowship",
+   "country": "Multiple",
+   "levels": "Professional;Mid-career professional",
+   "funding": "Tailored stipend for up to three years if needed",
+   "description": "Leading social entrepreneurs with a new systems-changing idea in a country where Ashoka actively seeks nominations.",
+   "window": "Year-round nominations",
+   "deadline": "",
+   "url": "https://www.ashoka.org/en-ch/program/ashoka-fellowship",
+   "kenya": false,
+   "source": "Official",
+   "id": "ashoka-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Ashoka%20Fellowship",
+   "host_country": "Multiple",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Atlantic Fellows for Social and Economic Equity (AFSEE)",
+   "type": "Fellowship",
+   "country": "United Kingdom",
+   "levels": "Master's;Professional",
+   "funding": "Fully funded - tuition/stipend and travel for residential track; funded modules for non-residential track",
+   "description": "Social-change leaders worldwide with at least 7 years' experience challenging inequality; residential track also requires LSE MSc admission eligibility.",
+   "window": "October-January",
+   "deadline": "",
+   "url": "https://afsee.atlanticfellows.lse.ac.uk/apply",
+   "kenya": false,
+   "source": "Official",
+   "id": "atlantic-fellows-for-social-and-economic-equity-afsee",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Atlantic%20Fellows%20for%20Social%20and%20Economic%20Equity%20%28AFSEE%29",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "AWARD Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Professional",
+   "funding": "Funding Varies",
+   "description": "Career-development fellowships for African women in agricultural research and development.",
+   "window": "",
+   "deadline": "",
+   "url": "https://awardfellowships.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "award-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20AWARD%20Fellowships",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "British Academy Postdoctoral Fellowships",
+   "type": "Fellowship",
+   "country": "United Kingdom",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "3-year fellowship; 80% of salary/FEC costs plus limited research expenses",
+   "description": "Humanities/social-sciences researchers within about 3 years of viva who are British/EEA nationals or hold a UK doctorate.",
+   "window": "September (outline stage)",
+   "deadline": "",
+   "url": "https://www.thebritishacademy.ac.uk/documents/6243/PDF-Outline-Stage-Scheme-Guidance-Notes-2026-27.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "british-academy-postdoctoral-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20British%20Academy%20Postdoctoral%20Fellowships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Cambridge-Africa ALBORADA Research Fund",
+   "type": "Fellowship",
+   "country": "United Kingdom;Africa",
+   "levels": "PhD;Postdoctoral",
+   "funding": "Partial funding - seed grants typically £1,000-£25,000 depending on category",
+   "description": "Joint pairs of postdoctoral-level researchers, one at Cambridge/affiliated institute and one at an African university/research institute.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.cambridge-africa.cam.ac.uk/initiatives/the-alborada-research-fund",
+   "kenya": false,
+   "source": "Official",
+   "id": "cambridge-africa-alborada-research-fund",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Cambridge-Africa%20ALBORADA%20Research%20Fund",
+   "host_country": "United Kingdom;Africa",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Canada Postdoctoral Research Award (CPRA)",
+   "type": "Fellowship",
+   "country": "Canada",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "CAD 70000 per year for 24 months",
+   "description": "Researchers who hold or expect a doctorate/health professional degree completed within about 3 years and are not in a tenure-track/tenured post.",
+   "window": "September-October (deadline varies by agency)",
+   "deadline": "",
+   "url": "https://www.nserc-crsng.gc.ca/students-etudiants/pd-np/pdf-bp_eng.asp",
+   "kenya": false,
+   "source": "Official",
+   "id": "canada-postdoctoral-research-award-cpra",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Canada%20Postdoctoral%20Research%20Award%20%28CPRA%29",
+   "host_country": "Canada",
+   "host_country_codes": [
+    "CA"
+   ],
+   "host_flag_svgs": [
+    "flags/ca.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "CARTA PhD Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Consortium for Advanced Research Training in Africa: PhD fellowships in population and public health at African universities.",
+   "window": "",
+   "deadline": "",
+   "url": "https://cartafrica.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "carta-phd-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20CARTA%20PhD%20Fellowships",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Chatham House Academy Fellowships",
+   "type": "Fellowship",
+   "country": "United Kingdom",
+   "levels": "Bachelor's;Master's;PhD;Professional",
+   "funding": "Fully funded - monthly stipend for London living expenses",
+   "description": "Early- to mid-career leaders meeting the nationality criteria of a specific Academy fellowship stream and holding at least a bachelor's degree.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.chathamhouse.org/academy/fellowships",
+   "kenya": false,
+   "source": "Official",
+   "id": "chatham-house-academy-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Chatham%20House%20Academy%20Fellowships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Commonwealth Professional Fellowships",
+   "type": "Fellowship",
+   "country": "United Kingdom",
+   "levels": "Professional;Mid-career professional",
+   "funding": "Fully funded",
+   "description": "Citizens of eligible Commonwealth countries with at least five years of relevant professional experience.",
+   "window": "July-August",
+   "deadline": "",
+   "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-fellowships-information-for-candidates/",
+   "kenya": false,
+   "source": "Official",
+   "id": "commonwealth-professional-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Commonwealth%20Professional%20Fellowships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Dalai Lama Fellows",
+   "type": "Fellowship",
+   "country": "United States",
+   "levels": "Professional;Early-career professional",
+   "funding": "No project funding; curriculum and coaching provided",
+   "description": "Changemakers aged 20-36 worldwide engaged in or developing a social change project.",
+   "window": "October-November",
+   "deadline": "",
+   "url": "https://dalailamafellows.com/apply/",
+   "kenya": false,
+   "source": "Official",
+   "id": "dalai-lama-fellows",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Dalai%20Lama%20Fellows",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "DELTAS Africa II",
+   "type": "Fellowship",
+   "country": "Multiple African countries",
+   "levels": "Master's;PhD;Postdoctoral",
+   "funding": "Fully funded - consortium-funded training fellowships (amounts vary by consortium)",
+   "description": "African researchers recruited through DELTAS Africa II consortia in health and related sciences at master's, PhD or postdoctoral level.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://scienceforafrica.foundation/deltas-africa",
+   "kenya": false,
+   "source": "Official",
+   "id": "deltas-africa-ii",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20DELTAS%20Africa%20II",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "DFG Emmy Noether Programme",
+   "type": "Fellowship",
+   "country": "Germany",
+   "levels": "Postdoc;Early-career researcher;Principal Investigator",
+   "funding": "6 years (3+3) for group-leader position staff and project costs",
+   "description": "Highly qualified early-career researchers usually within 4 years of doctorate with about 2 years postdoctoral and substantial international experience.",
+   "window": "Rolling - applications at any time",
+   "deadline": "",
+   "url": "https://www.dfg.de/resource/blob/168076/50-02-en.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "dfg-emmy-noether-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20DFG%20Emmy%20Noether%20Programme",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "DFG Walter Benjamin Programme",
+   "type": "Fellowship",
+   "country": "Germany or abroad",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "Up to 2 years as a salaried postdoc position in Germany or fellowship abroad plus project-cost allowance",
+   "description": "Researchers in the early postdoctoral phase pursuing an independent project at a host institution in Germany or abroad.",
+   "window": "Rolling - applications at any time",
+   "deadline": "",
+   "url": "https://www.dfg.de/resource/blob/168116/221e22ebb26f5bc5f29e86da348463f5/50-10-en-data.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "dfg-walter-benjamin-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20DFG%20Walter%20Benjamin%20Programme",
+   "host_country": "Germany or abroad",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Echoing Green Fellowship",
+   "type": "Fellowship",
+   "country": "United States",
+   "levels": "Professional;Early-career professional",
+   "funding": "USD 100000 stipend over 18 months",
+   "description": "Founders of early-stage social ventures of any nationality working in any country.",
+   "window": "Year-round Talent Platform intake; fellowship by invitation",
+   "deadline": "",
+   "url": "https://echoinggreen.org/fellowship/talent-platform/",
+   "kenya": false,
+   "source": "Official",
+   "id": "echoing-green-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Echoing%20Green%20Fellowship",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Eisenhower Fellowships Global Program",
+   "type": "Fellowship",
+   "country": "United States",
+   "levels": "Professional;Mid-career professional",
+   "funding": "Fully funded",
+   "description": "International leaders typically aged 32-45 with a track record of leadership and English proficiency.",
+   "window": "April-May",
+   "deadline": "",
+   "url": "https://www.efworld.org/apply-now/",
+   "kenya": false,
+   "source": "Official",
+   "id": "eisenhower-fellowships-global-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Eisenhower%20Fellowships%20Global%20Program",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "EMBO Postdoctoral Fellowships",
+   "type": "Fellowship",
+   "country": "Multiple",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "Salary/employment contract or stipend by host country for 1-2 years plus travel/relocation support",
+   "description": "Life-sciences researchers with a doctorate by fellowship start (usually within 2 years of application) moving to a lab in a different country.",
+   "window": "Year-round applications; January and July evaluation cut-offs",
+   "deadline": "",
+   "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "embo-postdoctoral-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20EMBO%20Postdoctoral%20Fellowships",
+   "host_country": "Multiple",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "EPFL Excellence Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Stipend / Allowance",
+   "description": "Fellowships for top master's applicants at the École polytechnique fédérale de Lausanne.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.epfl.ch/education/master/",
+   "kenya": false,
+   "source": "Official",
+   "id": "epfl-excellence-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20EPFL%20Excellence%20Fellowships",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ERC Consolidator Grant",
+   "type": "Fellowship",
+   "country": "EU Member States and Associated Countries",
+   "levels": "Early-career researcher;Principal Investigator",
+   "funding": "Up to EUR 2 million over 5 years plus possible additional funding",
+   "description": "Researchers of any nationality with 5-15 years since PhD completion consolidating an independent research team/programme.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://erc.europa.eu/apply-grant/consolidator-grant",
+   "kenya": false,
+   "source": "Official",
+   "id": "erc-consolidator-grant",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ERC%20Consolidator%20Grant",
+   "host_country": "EU Member States and Associated Countries",
+   "host_country_codes": [
+    "EU"
+   ],
+   "host_flag_svgs": [
+    "flags/eu.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ERC Starting Grant",
+   "type": "Fellowship",
+   "country": "EU Member States and Associated Countries",
+   "levels": "Postdoc;Early-career researcher;Principal Investigator",
+   "funding": "Up to EUR 1.5 million over 5 years plus possible additional funding",
+   "description": "Researchers of any nationality with 0-10 years since PhD completion starting an independent team at an eligible host institution.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://erc.europa.eu/apply-grant/starting-grant?utm_medium=email&utm_source=Ungapped&utm_campaign=ITM-newsletter-14_2024",
+   "kenya": false,
+   "source": "Official",
+   "id": "erc-starting-grant",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ERC%20Starting%20Grant",
+   "host_country": "EU Member States and Associated Countries",
+   "host_country_codes": [
+    "EU"
+   ],
+   "host_flag_svgs": [
+    "flags/eu.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Fisher Family Summer Fellows Program (formerly Draper Hills)",
+   "type": "Fellowship",
+   "country": "United States",
+   "levels": "Professional;Mid-career professional",
+   "funding": "Partially funded",
+   "description": "Mid-career practitioners aged at least 28 working on democracy development or rule of law in countries in political transition.",
+   "window": "Typically closes in January",
+   "deadline": "",
+   "url": "https://cddrl.fsi.stanford.edu/summerfellows",
+   "kenya": false,
+   "source": "Official",
+   "id": "fisher-family-summer-fellows-program-formerly-draper-hills",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Fisher%20Family%20Summer%20Fellows%20Program%20%28formerly%20Draper%20Hills%29",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Global Health Corps Africa Leadership Accelerator Fellowship",
+   "type": "Fellowship",
+   "country": "Malawi;Rwanda;Uganda;Zambia",
+   "levels": "No degree required;Professional",
+   "funding": "Fully funded - programme, retreat travel, lodging and most meals covered (no stipend)",
+   "description": "Citizens of Malawi, Rwanda, Uganda or Zambia aged 21-35 employed full-time in a non-clinical public health role there.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://ghcorps.org/africa-leadership-accelerator-fellowship-faqs/",
+   "kenya": false,
+   "source": "Official",
+   "id": "global-health-corps-africa-leadership-accelerator-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Global%20Health%20Corps%20Africa%20Leadership%20Accelerator%20Fellowship",
+   "host_country": "Malawi;Rwanda;Uganda;Zambia",
+   "host_country_codes": [
+    "MW",
+    "RW",
+    "UG",
+    "ZM"
+   ],
+   "host_flag_svgs": [
+    "flags/mw.svg",
+    "flags/rw.svg",
+    "flags/ug.svg",
+    "flags/zm.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Global Health EDCTP3 Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "Career-development fellowships for sub-Saharan African researchers in infectious diseases and clinical research.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.global-health-edctp3.europa.eu",
+   "kenya": false,
+   "source": "Official",
+   "id": "global-health-edctp3-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Global%20Health%20EDCTP3%20Fellowships",
+   "host_country": "European Union",
+   "host_country_codes": [
+    "EU"
+   ],
+   "host_flag_svgs": [
+    "flags/eu.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "HFSP Postdoctoral Fellowships",
+   "type": "Fellowship",
+   "country": "Multiple",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "3-year living allowance by host country plus research/travel allowance",
+   "description": "PhD holders in life sciences (Long-Term) or non-biological disciplines moving into life sciences (Cross-Disciplinary) who change country and research topic.",
+   "window": "March-May Letter of Intent; September full proposal if invited",
+   "deadline": "",
+   "url": "https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships",
+   "kenya": false,
+   "source": "Official",
+   "id": "hfsp-postdoctoral-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20HFSP%20Postdoctoral%20Fellowships",
+   "host_country": "Multiple",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Hong Kong PhD Fellowship Scheme",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "PhD",
+   "funding": "Fully Funded",
+   "description": "Generous monthly stipend and travel allowance for PhD study at Hong Kong's universities.",
+   "window": "Usually Sep – Dec",
+   "deadline": "",
+   "url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "hong-kong-phd-fellowship-scheme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Hong%20Kong%20PhD%20Fellowship%20Scheme",
+   "host_country": "Hong Kong",
+   "host_country_codes": [
+    "HK"
+   ],
+   "host_flag_svgs": [
+    "flags/hk.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Hubert H. Humphrey Fellowship",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Professional",
+   "funding": "Fully Funded",
+   "description": "A 10-month non-degree programme for mid-career professionals, hosted at US universities with professional affiliations.",
+   "window": "Via US embassy",
+   "deadline": "",
+   "url": "https://www.humphreyfellowship.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "hubert-h-humphrey-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Hubert%20H.%20Humphrey%20Fellowship",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Hubert H. Humphrey Fellowship Program",
+   "type": "Fellowship",
+   "country": "United States",
+   "levels": "Professional;Mid-career professional",
+   "funding": "Fully funded",
+   "description": "Citizens of eligible countries with a bachelor's degree and at least five years of full-time professional experience.",
+   "window": "June-August (varies by country)",
+   "deadline": "",
+   "url": "https://www.humphreyfellowship.org/how-to-apply/",
+   "kenya": false,
+   "source": "Official",
+   "id": "hubert-h-humphrey-fellowship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Hubert%20H.%20Humphrey%20Fellowship%20Program",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Humboldt Research Fellowship",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Postdoc",
+   "funding": "Fully Funded",
+   "description": "6–24 months of research in Germany with a host of your choice; apply any time.",
+   "window": "Rolling",
+   "deadline": "",
+   "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+   "kenya": false,
+   "source": "Official",
+   "id": "humboldt-research-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Humboldt%20Research%20Fellowship",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "IAEA Marie Skłodowska-Curie Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Master's scholarships for women in nuclear-related fields, plus internship opportunities with the IAEA.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.iaea.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "iaea-marie-sk-odowska-curie-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20IAEA%20Marie%20Sk%C5%82odowska-Curie%20Fellowships",
+   "host_country": "Austria",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Ibrahim Leadership Fellowships (Mo Ibrahim Foundation)",
+   "type": "Fellowship",
+   "country": "Côte d'Ivoire;Ethiopia;Switzerland",
+   "levels": "Master's;Professional",
+   "funding": "Fully funded - 12-month placement and stipend (check host call for amount)",
+   "description": "African nationals under 40 (45 for women with children) with a master's degree and at least 7 years' relevant work experience.",
+   "window": "September-November",
+   "deadline": "",
+   "url": "https://mo.ibrahim.foundation/fellowships",
+   "kenya": false,
+   "source": "Official",
+   "id": "ibrahim-leadership-fellowships-mo-ibrahim-foundation",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Ibrahim%20Leadership%20Fellowships%20%28Mo%20Ibrahim%20Foundation%29",
+   "host_country": "Côte d'Ivoire;Ethiopia;Switzerland",
+   "host_country_codes": [
+    "CI",
+    "ET",
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ci.svg",
+    "flags/et.svg",
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "ICGEB Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "Pre-and postdoctoral fellowships in life sciences at ICGEB labs in Trieste, New Delhi and Cape Town.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.icgeb.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "icgeb-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ICGEB%20Fellowships",
+   "host_country": "Italy",
+   "host_country_codes": [
+    "IT"
+   ],
+   "host_flag_svgs": [
+    "flags/it.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "IHE Delft Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Fellowships for water, sanitation and environment master's at the UNESCO-affiliated IHE Delft Institute.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.un-ihe.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "ihe-delft-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20IHE%20Delft%20Fellowships",
+   "host_country": "Netherlands",
+   "host_country_codes": [
+    "NL"
+   ],
+   "host_flag_svgs": [
+    "flags/nl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Ireland Fellows Programme – Africa",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Master's",
+   "funding": "Fully Funded",
+   "description": "Irish Aid funded master's in Ireland for professionals from selected African countries.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.irishaidfellowships.ie",
+   "kenya": false,
+   "source": "Official",
+   "id": "ireland-fellows-programme-africa",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Ireland%20Fellows%20Programme%20%E2%80%93%20Africa",
+   "host_country": "Ireland",
+   "host_country_codes": [
+    "IE"
+   ],
+   "host_flag_svgs": [
+    "flags/ie.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "JSPS Postdoctoral Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Postdoc",
+   "funding": "Fully Funded",
+   "description": "Japan Society for the Promotion of Science fellowships for foreign researchers to work with Japanese hosts.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.jsps.go.jp/english/",
+   "kenya": false,
+   "source": "Official",
+   "id": "jsps-postdoctoral-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20JSPS%20Postdoctoral%20Fellowships",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "JSPS Postdoctoral Fellowships for Research in Japan",
+   "type": "Fellowship",
+   "country": "Japan",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "JPY 362000/month for 12-24 months (Standard) plus settling-in allowance airfare and insurance",
+   "description": "Non-Japanese early-career researchers with a doctorate (usually within 6 years) applying via a host researcher in Japan or a nominating authority.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.jsps.go.jp/english/e-fellow/application.html",
+   "kenya": false,
+   "source": "Official",
+   "id": "jsps-postdoctoral-fellowships-for-research-in-japan",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20JSPS%20Postdoctoral%20Fellowships%20for%20Research%20in%20Japan",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "KAUST Fellowship",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Master's;PhD",
+   "funding": "Fully Funded",
+   "description": "Every admitted student at King Abdullah University of Science and Technology receives full tuition, housing and a stipend.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.kaust.edu.sa/en/study",
+   "kenya": false,
+   "source": "Official",
+   "id": "kaust-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KAUST%20Fellowship",
+   "host_country": "Saudi Arabia",
+   "host_country_codes": [
+    "SA"
+   ],
+   "host_flag_svgs": [
+    "flags/sa.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "L'Oréal-UNESCO For Women in Science Young Talents Programmes",
+   "type": "Fellowship",
+   "country": "Multiple countries including Sub-Saharan Africa",
+   "levels": "PhD;Postdoctoral",
+   "funding": "Partial funding - research endowment varies by national/regional programme (Sub-Saharan Africa EUR 10,000 PhD / EUR 15,000 postdoctoral)",
+   "description": "Women PhD candidates and postdoctoral researchers in science meeting their national or regional programme criteria.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.fondationloreal.com/our-programs-women-science/national-and-regional-young-talents-programs",
+   "kenya": false,
+   "source": "Official",
+   "id": "l-or-al-unesco-for-women-in-science-young-talents-programmes",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20L%27Or%C3%A9al-UNESCO%20For%20Women%20in%20Science%20Young%20Talents%20Programmes",
+   "host_country": "Multiple countries including Sub-Saharan Africa",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Leverhulme Early Career Fellowships",
+   "type": "Fellowship",
+   "country": "United Kingdom",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "3 years; salary support (100% up to GBP 56000 year 1 then 50% up to GBP 28000 years 2-3) plus research expenses",
+   "description": "Doctoral researchers who have not held a full-time permanent academic post and hold a UK degree or qualifying UK academic position.",
+   "window": "February closing (host deadlines earlier)",
+   "deadline": "",
+   "url": "https://www.leverhulme.ac.uk/early-career-fellowships",
+   "kenya": false,
+   "source": "Official",
+   "id": "leverhulme-early-career-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Leverhulme%20Early%20Career%20Fellowships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Mandela Washington Fellowship (YALI)",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Professional",
+   "funding": "Fully Funded",
+   "description": "Leadership institutes at US universities for young African leaders aged 25–35. Confirm the current cycle before applying.",
+   "window": "",
+   "deadline": "",
+   "url": "https://www.mandelawashingtonfellowship.org",
+   "kenya": false,
+   "source": "Official",
+   "id": "mandela-washington-fellowship-yali",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Mandela%20Washington%20Fellowship%20%28YALI%29",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Mandela Washington Fellowship for Young African Leaders (YALI)",
+   "type": "Fellowship",
+   "country": "United States",
+   "levels": "Professional;Early-career professional",
+   "funding": "Fully funded",
+   "description": "Citizens and residents of sub-Saharan African countries aged 25-35 with leadership experience and English proficiency.",
+   "window": "September-October",
+   "deadline": "",
+   "url": "https://www.mandelawashingtonfellowship.org/",
+   "kenya": false,
+   "source": "Official",
+   "id": "mandela-washington-fellowship-for-young-african-leaders-yali",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Mandela%20Washington%20Fellowship%20for%20Young%20African%20Leaders%20%28YALI%29",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Mo Ibrahim Foundation Leadership Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Professional",
+   "funding": "Fully Funded",
+   "description": "One-year placements at the AfDB, UNECA or ITC for exceptional mid-career African professionals.",
+   "window": "",
+   "deadline": "",
+   "url": "https://mo.ibrahim.foundation/fellowships",
+   "kenya": false,
+   "source": "Official",
+   "id": "mo-ibrahim-foundation-leadership-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Mo%20Ibrahim%20Foundation%20Leadership%20Fellowships",
+   "host_country": "Multiple African countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "NWO Rubicon",
+   "type": "Fellowship",
+   "country": "Multiple (outside Netherlands)",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "Salary contribution travel and limited research costs for 12-24 months abroad",
+   "description": "Researchers who recently completed (within about 1 year) or are about to complete a PhD at an eligible Dutch research organisation.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.nwo.nl/en/calls/rubicon-2027-1",
+   "kenya": false,
+   "source": "Official",
+   "id": "nwo-rubicon",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20NWO%20Rubicon",
+   "host_country": "Multiple (outside Netherlands)",
+   "host_country_codes": [
+    "NL"
+   ],
+   "host_flag_svgs": [
+    "flags/nl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "NWO Talent Programme Veni",
+   "type": "Fellowship",
+   "country": "Netherlands",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "Up to EUR 320000 over up to 3 years",
+   "description": "Researchers within about 3 years of PhD (any nationality) hosted by a recognised Dutch research organisation with an embedding guarantee.",
+   "window": "September pre-proposal; January full proposal if invited",
+   "deadline": "",
+   "url": "https://www.nwo.nl/en/calls/nwo-talent-programme-veni-science-2026",
+   "kenya": false,
+   "source": "Official",
+   "id": "nwo-talent-programme-veni",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20NWO%20Talent%20Programme%20Veni",
+   "host_country": "Netherlands",
+   "host_country_codes": [
+    "NL"
+   ],
+   "host_flag_svgs": [
+    "flags/nl.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Obama Leaders Africa",
+   "type": "Fellowship",
+   "country": "Multiple (virtual)",
+   "levels": "Professional;Early-career professional;Mid-career professional",
+   "funding": "Programme-funded (no tuition)",
+   "description": "Residents of Africa aged 24-45 with at least three years of relevant leadership experience.",
+   "window": "November-December",
+   "deadline": "",
+   "url": "https://obama.org/programs/leaders/africa/how-to-apply",
+   "kenya": false,
+   "source": "Official",
+   "id": "obama-leaders-africa",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Obama%20Leaders%20Africa",
+   "host_country": "Multiple (virtual)",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "ODI Fellowship Scheme",
+   "type": "Fellowship",
+   "country": "Multiple low- and middle-income countries",
+   "levels": "Master's;PhD",
+   "funding": "Fully funded - two-year government placement with salary supplement and housing allowance",
+   "description": "Candidates of all nationalities with a master's or PhD in economics, statistics or a related field willing to work two years in a partner country.",
+   "window": "March",
+   "deadline": "",
+   "url": "https://odi.org/en/fellowship-scheme/",
+   "kenya": false,
+   "source": "Official",
+   "id": "odi-fellowship-scheme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ODI%20Fellowship%20Scheme",
+   "host_country": "Multiple low- and middle-income countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Reagan-Fascell Democracy Fellowship",
+   "type": "Fellowship",
+   "country": "United States",
+   "levels": "Professional;Mid-career professional",
+   "funding": "Fully funded",
+   "description": "Experienced democracy practitioners and scholars from around the world with a democracy or human rights project.",
+   "window": "Typically closes in January",
+   "deadline": "",
+   "url": "https://www.ned.org/ned-opens-applications-for-2027-2028-democracy-fellowships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "reagan-fascell-democracy-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Reagan-Fascell%20Democracy%20Fellowship",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Rotary Peace Fellowships",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Master's;Professional",
+   "funding": "Fully Funded",
+   "description": "Master's or certificate in peace and development at Rotary Peace Centers, including Makerere University (Uganda).",
+   "window": "Usually Feb – May",
+   "deadline": "",
+   "url": "https://www.rotary.org/en/our-programs/peace-fellowships",
+   "kenya": false,
+   "source": "Official",
+   "id": "rotary-peace-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Rotary%20Peace%20Fellowships",
+   "host_country": "Multiple countries",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Royal Society Dorothy Hodgkin Fellowship",
+   "type": "Fellowship",
+   "country": "United Kingdom",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "Up to GBP 1907400 over 8 years with flexible working",
+   "description": "Early-career natural-sciences researchers (no more than 6 years since PhD) needing flexibility due to caring responsibilities or health condition.",
+   "window": "September-October",
+   "deadline": "",
+   "url": "https://royalsociety.org/grants/dorothy-hodgkin-fellowship/",
+   "kenya": false,
+   "source": "Official",
+   "id": "royal-society-dorothy-hodgkin-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Royal%20Society%20Dorothy%20Hodgkin%20Fellowship",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Royal Society Newton International Fellowships",
+   "type": "Fellowship",
+   "country": "United Kingdom",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "Up to GBP 280000 over 2 years for salary research expenses relocation and visa costs",
+   "description": "Early-career researchers based outside the UK with a PhD and no more than 5 years postdoctoral experience.",
+   "window": "January-March",
+   "deadline": "",
+   "url": "https://royalsociety.org/grants/newton-international/",
+   "kenya": false,
+   "source": "Official",
+   "id": "royal-society-newton-international-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Royal%20Society%20Newton%20International%20Fellowships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Royal Society University Research Fellowship",
+   "type": "Fellowship",
+   "country": "United Kingdom and Ireland",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "Up to GBP 1907400 over 8 years",
+   "description": "Outstanding natural-sciences researchers with 3-8 years research experience since PhD who can become research leaders.",
+   "window": "July-September",
+   "deadline": "",
+   "url": "https://royalsociety.org/grants/university-research/",
+   "kenya": false,
+   "source": "Official",
+   "id": "royal-society-university-research-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Royal%20Society%20University%20Research%20Fellowship",
+   "host_country": "United Kingdom and Ireland",
+   "host_country_codes": [
+    "GB",
+    "IE"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg",
+    "flags/ie.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Salzburg Global Fellowship",
+   "type": "Fellowship",
+   "country": "Austria",
+   "levels": "No degree required;Professional",
+   "funding": "Partial funding - limited scholarships may cover travel and programme fees",
+   "description": "Leaders/professionals selected for a Salzburg Global programme session, some open-call and some invite-only.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.salzburgglobal.org/fellowship",
+   "kenya": false,
+   "source": "Official",
+   "id": "salzburg-global-fellowship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Salzburg%20Global%20Fellowship",
+   "host_country": "Austria",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "SNSF Postdoc.Mobility",
+   "type": "Fellowship",
+   "country": "Multiple (abroad; return phase Switzerland)",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "Living-cost fellowship by destination for 12-24 months plus travel research funds and possible return grant",
+   "description": "Doctoral researchers intending an academic career in Switzerland who meet Swiss citizenship/permit or Swiss-degree/link requirements.",
+   "window": "February and August",
+   "deadline": "",
+   "url": "https://www.snf.ch/media/en/7ec22xUFqQOtJmE7/Reglement-PM-en.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "snsf-postdoc-mobility",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20SNSF%20Postdoc.Mobility",
+   "host_country": "Multiple (abroad; return phase Switzerland)",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "TED Fellows Program",
+   "type": "Fellowship",
+   "country": "United States",
+   "levels": "Professional;Early-career professional",
+   "funding": "Non-granting; programme support provided",
+   "description": "Innovators aged 18 or older with demonstrated impact who are nominated through the TED network.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://fellows.ted.com/program",
+   "kenya": false,
+   "source": "Official",
+   "id": "ted-fellows-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20TED%20Fellows%20Program",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Tony Elumelu Foundation Entrepreneurship Programme",
+   "type": "Fellowship",
+   "country": "Nigeria (online across Africa)",
+   "levels": "No degree required;Professional",
+   "funding": "Partial funding - US$5,000 seed capital plus training and mentoring",
+   "description": "Africans aged 18+ residing in Africa with a business idea or a business no older than five years to be established in Africa.",
+   "window": "January-March",
+   "deadline": "",
+   "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
+   "kenya": false,
+   "source": "Official",
+   "id": "tony-elumelu-foundation-entrepreneurship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Tony%20Elumelu%20Foundation%20Entrepreneurship%20Programme",
+   "host_country": "Nigeria (online across Africa)",
+   "host_country_codes": [
+    "NG"
+   ],
+   "host_flag_svgs": [
+    "flags/ng.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "West Africa"
+  },
+  {
+   "name": "TWAS Fellowships (incl. CAS-TWAS)",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "PhD;Postdoc",
+   "funding": "Fully Funded",
+   "description": "and postdoctoral fellowships in the Global South, including the CAS-TWAS President's Fellowship in China.",
+   "window": "",
+   "deadline": "",
+   "url": "https://twas.org/opportunities/fellowships",
+   "kenya": false,
+   "source": "Official",
+   "id": "twas-fellowships-incl-cas-twas",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20TWAS%20Fellowships%20%28incl.%20CAS-TWAS%29",
+   "host_country": "Italy",
+   "host_country_codes": [
+    "IT"
+   ],
+   "host_flag_svgs": [
+    "flags/it.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "TWAS-UNESCO Associateship Scheme",
+   "type": "Fellowship",
+   "country": "Multiple centres of excellence in the South",
+   "levels": "PhD",
+   "funding": "Partial funding - travel plus USD 300/month contribution toward local expenses",
+   "description": "Researchers from developing countries holding a PhD or equivalent and employed at a home institution, with a host-centre invitation.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://twas.org/opportunity/twas-unesco-associateship-scheme",
+   "kenya": false,
+   "source": "Official",
+   "id": "twas-unesco-associateship-scheme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20TWAS-UNESCO%20Associateship%20Scheme",
+   "host_country": "Multiple centres of excellence in the South",
+   "host_country_codes": [],
+   "host_flag_svgs": [
+    "flags/xx.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "UKRI Future Leaders Fellowships",
+   "type": "Fellowship",
+   "country": "United Kingdom",
+   "levels": "Postdoc;Early-career researcher",
+   "funding": "4 years funding (option to apply for up to 3 more); no set minimum/maximum in scheme overview",
+   "description": "Early-career researchers/innovators ready to lead their own programme at an eligible UK host organisation.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.ukri.org/apply-for-funding/our-fellowship-opportunities/future-leaders-fellowships/",
+   "kenya": false,
+   "source": "Official",
+   "id": "ukri-future-leaders-fellowships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20UKRI%20Future%20Leaders%20Fellowships",
+   "host_country": "United Kingdom",
+   "host_country_codes": [
+    "GB"
+   ],
+   "host_flag_svgs": [
+    "flags/gb.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "World Economic Forum Young Global Leaders",
+   "type": "Fellowship",
+   "country": "Switzerland",
+   "levels": "Professional;Mid-career professional",
+   "funding": "Not stated - check official site",
+   "description": "Accomplished leaders under 40 nominated through the Forum community or partner network.",
+   "window": "Check official site - varies by cycle/host",
+   "deadline": "",
+   "url": "https://www.younggloballeaders.org/2026-class",
+   "kenya": false,
+   "source": "Official",
+   "id": "world-economic-forum-young-global-leaders",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20World%20Economic%20Forum%20Young%20Global%20Leaders",
+   "host_country": "Switzerland",
+   "host_country_codes": [
+    "CH"
+   ],
+   "host_flag_svgs": [
+    "flags/ch.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "global",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Yale Maurice R. Greenberg World Fellows Program",
+   "type": "Fellowship",
+   "country": "United States",
+   "levels": "Professional;Mid-career professional",
+   "funding": "Fully funded",
+   "description": "Non-U.S. citizens five to twenty-five years into their careers with significant demonstrated accomplishments.",
+   "window": "Typically closes in December",
+   "deadline": "",
+   "url": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
+   "kenya": false,
+   "source": "Official",
+   "id": "yale-maurice-r-greenberg-world-fellows-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Yale%20Maurice%20R.%20Greenberg%20World%20Fellows%20Program",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "Yale World Fellows",
+   "type": "Fellowship",
+   "country": "",
+   "levels": "Professional",
+   "funding": "Fully Funded",
+   "description": "Four-month leadership fellowship at Yale for rising leaders across sectors and regions.",
+   "window": "",
+   "deadline": "",
+   "url": "https://worldfellows.yale.edu",
+   "kenya": false,
+   "source": "Official",
+   "id": "yale-world-fellows",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Yale%20World%20Fellows",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "unknown_check_official",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  }
+ ]
+}

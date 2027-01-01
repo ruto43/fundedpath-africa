@@ -1,0 +1,493 @@
+{
+ "meta": {
+  "name": "FundedPath Africa Opportunities API",
+  "version": "1.1",
+  "updated_at": "2027-01-01T19:21:05+00:00",
+  "count": 16,
+  "kenya_count": 16,
+  "closing_soon_count": 15,
+  "expired_count": 0,
+  "total_including_expired": 285,
+  "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
+  "endpoints": {
+   "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
+   "v1_kenya": "https://ruto43.github.io/fundedpath-africa/api/v1/kenya.json",
+   "v1_closing_soon": "https://ruto43.github.io/fundedpath-africa/api/v1/closing-soon.json",
+   "v1_scholarships": "https://ruto43.github.io/fundedpath-africa/api/v1/scholarships.json",
+   "v1_fellowships": "https://ruto43.github.io/fundedpath-africa/api/v1/fellowships.json",
+   "v1_internships": "https://ruto43.github.io/fundedpath-africa/api/v1/internships.json",
+   "v1_expired": "https://ruto43.github.io/fundedpath-africa/api/v1/expired.json",
+   "all": "https://ruto43.github.io/fundedpath-africa/api/opportunities.json",
+   "legacy": "https://ruto43.github.io/fundedpath-africa/data.json",
+   "meta": "https://ruto43.github.io/fundedpath-africa/api/meta.json"
+  },
+  "docs": "https://ruto43.github.io/fundedpath-africa/API.md",
+  "endpoint": "https://ruto43.github.io/fundedpath-africa/api/v1/kenya.json"
+ },
+ "data": [
+  {
+   "name": "Communications Authority of Kenya Student Attachment 2027",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Ongoing university students",
+   "funding": "Attachment — stipend not stated in advert",
+   "description": "Three-month student attachment in 17 functional areas for the January–March 2027 and April–June 2027 periods. Applicants must be ongoing students at a recognised university. Attach a one-page CV, copy of National ID, cover letter naming the department, and an institution letter confirming enrolment and supporting the attachment. Apply only through the official Google Form in the CA advert. Only shortlisted candidates are contacted; canvassing or missing documents means automatic disqualification.",
+   "window": "Open now — closes 15 Jan 2027, 5:00pm EAT",
+   "deadline": "2027-01-15",
+   "url": "https://forms.gle/Bd4fZvJLN9JWXcor8",
+   "kenya": true,
+   "source": "Communications Authority of Kenya advert, 29 Dec 2026",
+   "id": "communications-authority-of-kenya-student-attachment-2027",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Communications%20Authority%20of%20Kenya%20Student%20Attachment%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Standard Media Group Industrial Attachment — January 2027 Intake",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Degree/diploma students in year 3 or 4",
+   "funding": "Attachment — pay not stated in notice",
+   "description": "Industrial attachment at Standard Group for students in any degree or diploma programme who are in their third or fourth year and computer literate. Email a CV, cover letter and institution attachment letter to internship@standardmedia.co.ke with the subject line Attachment Application. Apply by email to internship@standardmedia.co.ke, subject Attachment Application. Do not pay anyone to apply.",
+   "window": "Open now — closes 8 Jan 2027",
+   "deadline": "2027-01-08",
+   "url": "https://www.tuko.co.ke/business-economy/economy/650849-standard-media-group-announces-january-2027-industrial-attachment-diploma-degree-students/",
+   "kenya": true,
+   "source": "Standard Group Facebook notice, 24 Dec 2026, reported by Tuko",
+   "id": "standard-media-group-industrial-attachment-january-2027-intake",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Standard%20Media%20Group%20Industrial%20Attachment%20%E2%80%94%20January%202027%20Intake",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Strathmore University @iLabAfrica Research Scholar Programme 2027",
+   "type": "Scholarship",
+   "country": "Kenya",
+   "levels": "Master's (young graduates)",
+   "funding": "Full MSc tuition + KSh 15,000/month stipend + meal allowance",
+   "description": "Research scholar placement at @iLabAfrica, Strathmore University, Nairobi, combined with a full scholarship for an evening MSc in Information Systems Security or Data Science. For First Class or Upper Second Class honours graduates (or awaiting graduation) in Computer Science, IT, Business IT, Electrical Engineering or a related discipline. Obtain Strathmore postgraduate admission first — the admission letter is uploaded with the scholarship form. Daytime research work plus evening classes in Nairobi.",
+   "window": "Open now — closes 15 Jan 2027",
+   "deadline": "2027-01-15",
+   "url": "https://ilabafrica.strathmore.edu/research-scholarship/",
+   "kenya": true,
+   "source": "Strathmore University @iLabAfrica official page",
+   "id": "strathmore-university-ilabafrica-research-scholar-programme-2027",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Strathmore%20University%20%40iLabAfrica%20Research%20Scholar%20Programme%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "President's Fellowship — Chandaria Legacy Award Cohort 7 (2027)",
+   "type": "Fellowship",
+   "country": "Kenya",
+   "levels": "Young leaders aged 18–35 in Kenya",
+   "funding": "Leadership training, mentorship and Chandaria Award recognition; stipend not stated",
+   "description": "Cohort 7 of the President's Fellowship – Chandaria Legacy Award Programme, implemented by Global Peace Foundation Kenya with the Chandaria Foundation. Leadership, community service and entrepreneurship programme for young leaders from across Kenya's 47 counties. Apply through the link in the Global Peace Foundation Kenya LinkedIn post. Enquiries in the post: vochieng@globalpeace.org.",
+   "window": "Applications open 15 Dec 2026 — closes 20 Jan 2027",
+   "deadline": "2027-01-20",
+   "url": "https://www.linkedin.com/company/global-peace-foundation-kenya",
+   "kenya": true,
+   "source": "Global Peace Foundation Kenya LinkedIn call for nominations",
+   "id": "president-s-fellowship-chandaria-legacy-award-cohort-7-2027",
+   "last_verified": "2026-12-31",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20President%27s%20Fellowship%20%E2%80%94%20Chandaria%20Legacy%20Award%20Cohort%207%20%282027%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "AFRACA Digital Programme Internships 2027 (Nairobi / remote)",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Diploma holders / recent graduates (varies by role)",
+   "funding": "Monthly stipend (amount not stated); four months full-time from 1 Feb 2027",
+   "description": "AFRACA (African Rural and Agricultural Credit Association, Secretariat in Nairobi) is recruiting interns for its digital programme: Data Science and Business Analysis, Data Migration, Software Development (Architecture Track), Cybersecurity, Cloud and DevOps, UX Design, Digital Marketing and Social Media, and Digital Library and Cataloguing. Remote or hybrid for most roles; applicants outside Kenya may apply for remote placements. Email CV, cover letter, work samples/portfolio and diploma copy to afraca@africaonline.co.ke and alex.gabriel@afraca.org, subject Internship Application: [role]. Each role has its own notice on afraca.org — read the one you apply for.",
+   "window": "Open now — closes 18 Jan 2027",
+   "deadline": "2027-01-18",
+   "url": "https://www.afraca.org/news/internship-2027-data-science",
+   "kenya": true,
+   "source": "AFRACA official internship notices, 17 Dec 2026",
+   "id": "afraca-digital-programme-internships-2027-nairobi-remote",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20AFRACA%20Digital%20Programme%20Internships%202027%20%28Nairobi%20/%20remote%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "OpenAI Foundation Fellowship 2027",
+   "type": "Fellowship",
+   "country": "Multiple, incl. Kenya",
+   "levels": "Software engineers with 2+ years relevant experience",
+   "funding": "Two-year paid full-time role at a host nonprofit; salary set by host",
+   "description": "Selective two-year paid fellowship placing software engineers with applied AI skills inside leading nonprofits. Potential placements span 20 countries including Kenya, Ghana, Nigeria, South Africa, Egypt, Rwanda, Senegal, Uganda, Zambia, Malawi, Morocco and Mozambique. Fellows are employed by the host nonprofit, with OpenAI technical mentorship and API credits. Host organisations do not sponsor Fellowship visas — you need work authorisation in the placement country. Late applications are not accepted.",
+   "window": "Open 3 Dec 2026 — closes 6 Jan 2027, 11:59pm Pacific",
+   "deadline": "2027-01-06",
+   "url": "https://fellowship.sites.openaifoundation.org/apply",
+   "kenya": true,
+   "source": "OpenAI Foundation Fellowship official apply page",
+   "id": "openai-foundation-fellowship-2027",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20OpenAI%20Foundation%20Fellowship%202027",
+   "host_country": "Multiple, incl. Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "CEMA Internship Program 2027",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Recent graduates",
+   "funding": "6 months, 10 places",
+   "description": "University of Nairobi CEMA: Software/AI, Data Science & Modelling, Epidemiology & Statistics, Health Economics. Eligible to work in Kenya.",
+   "window": "Closes 8 Jan 2027",
+   "deadline": "2027-01-08",
+   "url": "https://cema-africa.uonbi.ac.ke",
+   "kenya": true,
+   "source": "Official",
+   "id": "cema-internship-program-2027",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20CEMA%20Internship%20Program%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "MEXT Teacher Training Scholarship Kenya 2027",
+   "type": "Scholarship",
+   "country": "Japan",
+   "levels": "Teachers 5+ years",
+   "funding": "Fully funded, ¥143,000/month + flights",
+   "description": "Via Embassy of Japan in Kenya. Documents reach Embassy by 22 Jan 2027 4:30pm EAT.",
+   "window": "Closes 22 Jan 2027",
+   "deadline": "2027-01-22",
+   "url": "https://www.ke.emb-japan.go.jp",
+   "kenya": true,
+   "source": "Embassy",
+   "id": "mext-teacher-training-scholarship-kenya-2027",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20MEXT%20Teacher%20Training%20Scholarship%20Kenya%202027",
+   "host_country": "Japan",
+   "host_country_codes": [
+    "JP"
+   ],
+   "host_flag_svgs": [
+    "flags/jp.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "NHC Industrial Attachment Jan-Mar 2027",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Continuing students",
+   "funding": "61 places, unpaid attachment",
+   "description": "National Housing Corporation attachment. Apply hr@nhckenya.go.ke",
+   "window": "Closes 15 Jan 2027",
+   "deadline": "2027-01-15",
+   "url": "https://www.nhckenya.go.ke",
+   "kenya": true,
+   "source": "Official",
+   "id": "nhc-industrial-attachment-jan-mar-2027",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20NHC%20Industrial%20Attachment%20Jan-Mar%202027",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Vienna BioCenter Talents for Future",
+   "type": "Research Internship",
+   "country": "Austria",
+   "levels": "Undergraduate",
+   "funding": "~€820/month + accommodation/travel",
+   "description": "Kenya eligible. 1 Jun-31 Aug 2027.",
+   "window": "Closes 11 Jan 2027",
+   "deadline": "2027-01-11",
+   "url": "https://training.vbc.ac.at/summer-school/talents-for-future/",
+   "kenya": true,
+   "source": "Official",
+   "id": "vienna-biocenter-talents-for-future",
+   "last_verified": "2026-12-30",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Vienna%20BioCenter%20Talents%20for%20Future",
+   "host_country": "Austria",
+   "host_country_codes": [
+    "AT"
+   ],
+   "host_flag_svgs": [
+    "flags/at.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "CIFOR-ICRAF / World Agroforestry Internship",
+   "type": "Research Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's",
+   "funding": "Varies",
+   "description": "Undergraduate students interested in agroforestry research and development projects, from developing or developed countries.",
+   "window": "Rolling/application-based - check current intake",
+   "deadline": "",
+   "url": "https://worldagroforestry.org/cdu/learning-opportunity/individual/internship",
+   "kenya": false,
+   "source": "Official",
+   "id": "cifor-icraf-world-agroforestry-internship",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20CIFOR-ICRAF%20/%20World%20Agroforestry%20Internship",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "ILRI Internship Programme",
+   "type": "Research Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Master's",
+   "funding": "Stipend",
+   "description": "University students undertaking the internship as part of their academic curriculum and expected to resume studies afterwards.",
+   "window": "Rolling",
+   "deadline": "",
+   "url": "https://ilri.simplicant.com/jobs/30501-ilri-internship/detail",
+   "kenya": false,
+   "source": "Official",
+   "id": "ilri-internship-programme",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20ILRI%20Internship%20Programme",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "KEMRI Internship Program",
+   "type": "Research Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Diploma",
+   "funding": "Stipend",
+   "description": "Kenyan diploma and bachelor's degree holders below age 30 who have graduated and have not already undertaken a related internship/workplace-exposure programme.",
+   "window": "Annual call (cycle checked closed in December)",
+   "deadline": "",
+   "url": "https://www.kemri.go.ke/wp-content/uploads/2026/11/KEMRI-INTERNSHIP-ADVERTISEMENT-2026.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "kemri-internship-program",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KEMRI%20Internship%20Program",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "KEMRI-Wellcome Postgraduate Diploma Research Internships",
+   "type": "Research Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Recent graduates",
+   "funding": "Stipend",
+   "description": "Recent graduates who completed undergraduate studies within the previous two years or will graduate before the programme starts.",
+   "window": "Annual call (cycle checked closed in December)",
+   "deadline": "",
+   "url": "https://jobs.kemri-wellcome.org/node/40515",
+   "kenya": false,
+   "source": "Official",
+   "id": "kemri-wellcome-postgraduate-diploma-research-internships",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20KEMRI-Wellcome%20Postgraduate%20Diploma%20Research%20Internships",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Kenya Public Service Internship Programme (PSIP)",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Diploma; Certificate",
+   "funding": "Stipend",
+   "description": "Unemployed Kenyan graduates from recognised institutions who have not benefited from a similar programme; precise degree/graduation-year rules vary by intake.",
+   "window": "Annual/periodic government calls (recent cycles advertised around August and November-December)",
+   "deadline": "",
+   "url": "https://www.gaa.go.ke/sites/default/files/2026-11/PSC%20Recruitment%20Of%20Interns%20For%20Government%20Ministries%2C%20State%20Departments%20And%20Agencies.pdf",
+   "kenya": false,
+   "source": "Official",
+   "id": "kenya-public-service-internship-programme-psip",
+   "last_verified": "",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Kenya%20Public%20Service%20Internship%20Programme%20%28PSIP%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "UNEP Internships (Nairobi)",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Bachelor's; Master's; PhD",
+   "funding": "Unpaid",
+   "description": "Applicants enrolled in or having completed a graduate programme, or in/completed the final year of a bachelor's degree, under UN Secretariat internship rules.",
+   "window": "Rolling by vacancy",
+   "deadline": "",
+   "url": "https://careers.un.org/jobSearchDescription/290593?language=en",
+   "kenya": false,
+   "source": "Official",
+   "id": "unep-internships-nairobi",
+   "last_verified": "2027-01-01",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20UNEP%20Internships%20%28Nairobi%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  }
+ ]
+}
