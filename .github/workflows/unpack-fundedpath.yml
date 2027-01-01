@@ -11,8 +11,8 @@ jobs:
       - name: Unpack uploaded site zip
         run: |
           set -e
-          unzip -o fundedpath-push-ready.zip
-          rm fundedpath-push-ready.zip
+          unzip -o "fundedpath-push-ready (1).zip"
+          rm -f fundedpath-push-ready.zip "fundedpath-push-ready (1).zip"
           rm -rf .github/workflows/unpack-fundedpath.yml
           grep -R "country_flag" -n . --exclude-dir=.git | head -20
           ls -la
