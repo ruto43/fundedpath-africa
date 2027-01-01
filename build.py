@@ -90,7 +90,7 @@ home=f'''<section class="hero compactHero"><h1>Funded opportunities for African 
 <div class="chips homeChips" aria-label="Quick filters">{home_chips}</div><p><a class="btn" href="{REGISTER}" target="_blank" rel="noopener">📝 Register for opportunity alerts →</a></p></section>
 <section><h2>Browse</h2><div class="cats compact">{cat_html}</div></section>
 <section><div class="sectionHead"><h2>⏰ Closing soon</h2><a href="closing-soon.html">See all {len(closing)} →</a></div><div class="grid" id="grid" data-api-filter="closing" data-limit="6">{''.join(card(r,compact=True) for r in closing[:6])}</div><p id="empty" hidden>No closing-soon opportunities yet — <a href="opportunities.html">browse all</a>.</p></section>
-<section class="accelTeaser"><div><h2>📄 Free application templates</h2><p>CV, SOP, motivation letter and tracker — download and fill in.</p></div><a class="btn" href="templates.html">Get templates →</a></section>
+<section class="accelTeaser"><div><h2>📄 Free application templates</h2><p>CV, SOP, motivation letter and tracker in Word — download and fill in.</p></div><a class="btn" href="templates.html">Get templates →</a></section>
 <section class="notice slim"><p>🛡️ We never charge to apply. <a href="about.html">How we verify →</a></p></section>'''
 files={'index.html':page('Home','Funded scholarships, fellowships and internships for African students, with official links and deadlines.',home,active='Home'),
 'opportunities.html':listing('All Opportunities',f'Search {len(rows)} scholarships, fellowships and internships for African students.',rows,'Opportunities','Search and filter every opportunity. Official application links only.','all'),
@@ -100,15 +100,15 @@ files={'index.html':page('Home','Funded scholarships, fellowships and internship
 'fellowships.html':listing('Fellowships','Fellowships for African students and early-career researchers.',fel,'Fellowships','Research, leadership and professional fellowships.','Fellowship'),
 'internships.html':listing('Internships','Internships and research internships for African students.',intern,'Internships','Internships, attachments and research placements.','Internship'),
 
-'templates.html':page('Free Templates & Resources','Free downloadable CV, statement of purpose, motivation letter, supervisor email, referee request and opportunity tracker templates for scholarship applicants.',f'''<section class="hero small"><h1>📄 Free templates &amp; resources</h1><p>Download, fill in your own details, and tailor every document to the programme. Always follow the provider's own instructions and word limit first.</p><p><a class="btn" href="{REGISTER}" target="_blank" rel="noopener">📝 Register for opportunity alerts →</a></p></section>
-<section><div class="packs">{''.join(f'<article class="pack"><p class="kicker">{i} {k}</p><h3>{t}</h3><p>{d}</p><a class="btn" href="templates/{fn}" download>⬇ Download</a></article>' for i,k,t,d,fn in [
-('📄','CV','Academic CV template','Education, research, experience, leadership, skills and referees — newest first, no unexplained gaps.','cv-template.md'),
-('✍️','SOP','Statement of purpose template','Your question, preparation, evidence, why this programme, and where you are headed.','sop-template.md'),
-('💌','Motivation','Motivation letter template','Why this course, what you bring, why this institution — with your future plans.','motivation-letter-template.md'),
-('🧑‍🏫','Email','Supervisor outreach email','A short, respectful first email to a potential supervisor, with your CV attached.','supervisor-email-template.md'),
-('🤝','Referees','Referee request template','Ask early, with the deadline, programme link and your achievements in one message.','referee-request-template.md'),
-('🗓️','Tracker','Opportunity tracker (CSV)','Track deadlines, documents, referees and status for every application in a spreadsheet.','opportunity-tracker.csv'),
-('✅','Checklist','Document checklist','Passport, transcripts, English test, CV, letters — tick them off before you submit.','document-checklist.md')])}</div></section>
+'templates.html':page('Free Templates & Resources','Free downloadable CV, statement of purpose, motivation letter, supervisor email, referee request and opportunity tracker templates for scholarship applicants.',f'''<section class="hero small"><h1>📄 Free templates &amp; resources</h1><p>Download the Word document, fill in your own details, and tailor every document to the programme. Always follow the provider's own instructions and word limit first.</p><p><a class="btn" href="{REGISTER}" target="_blank" rel="noopener">📝 Register for opportunity alerts →</a></p></section>
+<section><div class="packs">{''.join(f'<article class="pack"><p class="kicker">{i} {k}</p><h3>{t}</h3><p>{d}</p><a class="btn" href="templates/{fn}" download>⬇ Download Word</a>{' <a class="btn alt" href="templates/opportunity-tracker.csv" download>⬇ CSV</a>' if fn=='opportunity-tracker.docx' else ''}</article>' for i,k,t,d,fn in [
+('📄','CV','Academic CV template','Education, research, experience, leadership, skills and referees — newest first, no unexplained gaps.','cv-template.docx'),
+('✍️','SOP','Statement of purpose template','Your question, preparation, evidence, why this programme, and where you are headed.','sop-template.docx'),
+('💌','Motivation','Motivation letter template','Why this course, what you bring, why this institution — with your future plans.','motivation-letter-template.docx'),
+('🧑‍🏫','Email','Supervisor outreach email','A short, respectful first email to a potential supervisor, with your CV attached.','supervisor-email-template.docx'),
+('🤝','Referees','Referee request template','Ask early, with the deadline, programme link and your achievements in one message.','referee-request-template.docx'),
+('🗓️','Tracker','Opportunity tracker (Word + CSV)','Track deadlines, documents, referees and status for every application — Word table or spreadsheet CSV.','opportunity-tracker.docx'),
+('✅','Checklist','Document checklist','Passport, transcripts, English test, CV, letters — tick them off before you submit.','document-checklist.docx')])}</div></section>
 <section class="prose"><h2>How to use them</h2><ol><li><strong>Read the official instructions first</strong> — word limits and required questions differ for every programme.</li><li><strong>Replace every [bracket]</strong> with your own facts and evidence. Delete guidance notes before submitting.</li><li><strong>Tailor each time:</strong> name the programme, its courses/labs and why they fit your goals. Never send one generic letter everywhere.</li><li><strong>Write in your own words</strong> and proofread carefully. Ask a lecturer or friend to read the final draft.</li></ol>
 <h2>Trusted sources these templates are based on</h2><ul>
 <li><a href="https://eures.europa.eu/looking-work-europass-helps-you-polish-your-cv-and-improve-your-skills-2024-03-01_en" target="_blank" rel="noopener">Europass / EURES (European Union)</a> — free official CV builder, newest experience first, clear simple language.</li>
@@ -366,7 +366,90 @@ Rule: apply at least 3 days before the deadline. Never pay unofficial agents or 
 """,
 'opportunity-tracker.csv':"Opportunity,Host country,Level,Funding,Deadline (date),Deadline timezone,Official link,Documents needed,Referee 1,Referee 2,English test,Status,Notes\nExample Scholarship,United Kingdom,Master's,Fully funded,2027-01-15,23:59 GMT,https://official.example,CV; SOP; transcripts,Dr A - asked 1 Dec,Dr B - confirmed,IELTS booked,Preparing,Replace this row with your first application\n",
 }
-for fn,content in TEMPLATES.items(): open(f'{SRC}/templates/{fn}','w').write(content)
+# --- Word (.docx) versions: dependency-free OOXML writer (navy/gold FundedPath styling) ---
+import zipfile as _zip
+from xml.sax.saxutils import escape as _xesc
+NAVY='0B1F4A';GOLD='F2B134';CREAM='FAF3E3';GREY='4B5563';LIGHT='F2F5FB'
+def _runs(text,size=22,color='1A1F2B',bold=False,italic=False):
+ out=[]
+ for i,part in enumerate(text.split('**')):
+  if not part: continue
+  b=bold or i%2==1
+  out.append(f'<w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/><w:sz w:val="{size}"/><w:color w:val="{color}"/>{"<w:b/>" if b else ""}{"<w:i/>" if italic else ""}</w:rPr><w:t xml:space="preserve">{_xesc(part)}</w:t></w:r>')
+ return ''.join(out)
+def _para(text='',size=22,color='1A1F2B',bold=False,italic=False,align=None,before=0,after=120,style=None,shading=None,border=None,indent=None,hanging=None,line=300):
+ pr=f'<w:pPr>{f"<w:pStyle w:val=\"{style}\"/>" if style else ""}<w:spacing w:before="{before}" w:after="{after}" w:line="{line}" w:lineRule="auto"/>'
+ if align: pr+=f'<w:jc w:val="{align}"/>'
+ if shading: pr+=f'<w:shd w:val="clear" w:fill="{shading}"/>'
+ if border: pr+='<w:pBdr>'+''.join(f'<w:{side} w:val="single" w:sz="{sz}" w:space="{sp}" w:color="{col}"/>' for side,sz,sp,col in border)+'</w:pBdr>'
+ if indent is not None: pr+=f'<w:ind w:left="{indent}"'+(f' w:hanging="{hanging}"' if hanging else '')+'/>'
+ return '<w:p>'+pr+'</w:pPr>'+_runs(text,size,color,bold,italic)+'</w:p>'
+def _cell(text,width,size=19,bold=False,color='1A1F2B',shading=None,align=None):
+ tc=f'<w:tc><w:tcPr><w:tcW w:w="{width}" w:type="dxa"/><w:vAlign w:val="center"/>'
+ if shading: tc+=f'<w:shd w:val="clear" w:fill="{shading}"/>'
+ tc+='<w:tcMar><w:top w:w="60" w:type="dxa"/><w:bottom w:w="60" w:type="dxa"/><w:left w:w="90" w:type="dxa"/><w:right w:w="90" w:type="dxa"/></w:tcMar></w:tcPr>'
+ return tc+_para(text,size=size,color=color,bold=bold,align=align,after=40,line=260)+'</w:tc>'
+def _table(headers,rows,widths,size=19):
+ borders='<w:tblBorders>'+''.join(f'<w:{s} w:val="single" w:sz="6" w:space="0" w:color="D8DEEA"/>' for s in ('top','left','bottom','right','insideH','insideV'))+'</w:tblBorders>'
+ t=f'<w:tbl><w:tblPr><w:tblW w:w="{sum(widths)}" w:type="dxa"/><w:tblLayout w:type="fixed"/>{borders}</w:tblPr><w:tblGrid>'+''.join(f'<w:gridCol w:w="{w}"/>' for w in widths)+'</w:tblGrid>'
+ t+='<w:tr><w:trPr><w:tblHeader/></w:trPr>'+''.join(_cell(h,w,size=size,bold=True,color='FFFFFF',shading=NAVY) for h,w in zip(headers,widths))+'</w:tr>'
+ for i,row in enumerate(rows):
+  t+='<w:tr>'+''.join(_cell(c,w,size=size,shading=LIGHT if i%2 else None) for c,w in zip(row,widths))+'</w:tr>'
+ return t+'</w:tbl>'
+def _docx(path,title,body,landscape=False):
+ styles='''<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/><w:sz w:val="22"/><w:color w:val="1A1F2B"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="120" w:line="300" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style><w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title"/><w:pPr><w:spacing w:after="80"/></w:pPr><w:rPr><w:b/><w:sz w:val="40"/><w:color w:val="0B1F4A"/></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:pPr><w:keepNext/><w:spacing w:before="300" w:after="100"/><w:outlineLvl w:val="0"/></w:pPr><w:rPr><w:b/><w:sz w:val="27"/><w:color w:val="0B1F4A"/></w:rPr></w:style></w:styles>'''
+ footer='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'+_para('Template from FundedPath Africa · ruto43.github.io/fundedpath-africa — delete this footer before submitting.',size=16,color=GREY,align='center',after=0)+'</w:ftr>'
+ pg='<w:pgSz w:w="16838" w:h="11906" w:orient="landscape"/>' if landscape else '<w:pgSz w:w="11906" w:h="16838"/>'
+ sect=f'<w:sectPr><w:footerReference w:type="default" r:id="rId2"/>{pg}<w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="567" w:footer="567"/></w:sectPr>'
+ doc=f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><w:body>{body}{sect}</w:body></w:document>'
+ ct='''<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/><Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/><Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/></Types>'''
+ rels='''<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/></Relationships>'''
+ drels='''<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/></Relationships>'''
+ core=f'<?xml version="1.0" encoding="UTF-8" standalone="yes"?><cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>{_xesc(title)}</dc:title><dc:creator>FundedPath Africa</dc:creator></cp:coreProperties>'
+ with _zip.ZipFile(path,'w',_zip.ZIP_DEFLATED) as z:
+  for name,data in [('[Content_Types].xml',ct),('_rels/.rels',rels),('word/document.xml',doc),('word/styles.xml',styles),('word/footer1.xml',footer),('word/_rels/document.xml.rels',drels),('docProps/core.xml',core)]:
+   info=_zip.ZipInfo(name,date_time=(2027,1,1,0,0,0));info.compress_type=_zip.ZIP_DEFLATED;z.writestr(info,data)
+def _md_docx(path,md):
+ lines=md.strip().split('\n');title=lines[0].lstrip('# ').strip();out=[];subtitle=True
+ if 'Document Checklist' in title:
+  out.append(_para(title,size=34,color=NAVY,bold=True,style='Title',border=[('bottom',18,6,GOLD)]))
+  items=[]
+  for ln in lines[1:]:
+   ln=ln.strip()
+   if ln.startswith('- [ ]'): items.append(ln[5:].strip())
+   elif ln.startswith('Deadline:'): out.append(_para(ln,size=21,color=GREY,after=180))
+   elif ln.startswith('Rule:'): pass
+  out.append(_table(['✓','Document','Notes / date done'],[['☐',i,''] for i in items],[620,6500,2518],size=20))
+  out.append(_para('Rule: apply at least 3 days before the deadline. Never pay unofficial agents or activation fees.',size=20,italic=True,before=220,shading=CREAM,border=[('left',18,10,GOLD)],indent=180))
+  return _docx(path,title,''.join(out))
+ for ln in lines:
+  s=ln.strip()
+  if not s: continue
+  if s=='---': continue
+  if s.startswith('# '): out.append(_para(s[2:],size=34,color=NAVY,bold=True,style='Title',align='center' if '[' in s else None,border=[('bottom',18,6,GOLD)],after=160))
+  elif s.startswith('## '): out.append(_para(s[3:],size=27,color=NAVY,bold=True,style='Heading1',border=[('bottom',10,4,GOLD)]));subtitle=False
+  elif s.startswith('- [ ]'): out.append(_para('☐  '+s[5:].strip(),indent=420,hanging=360,after=80))
+  elif s.startswith('- '): out.append(_para('•  '+s[2:],indent=420,hanging=240,after=80))
+  elif s.startswith('Subject:'): out.append(_para(s,bold=True,color=NAVY,shading=LIGHT,before=120,after=200,indent=160));subtitle=False
+  elif s.startswith(('Tips:','Rule:')): out.append(_para(s,size=20,italic=True,before=240,shading=CREAM,border=[('left',18,10,GOLD)],indent=180))
+  elif subtitle: out.append(_para(s,size=21,color=GREY,align='center',after=200));subtitle=False
+  else: out.append(_para(s))
+ _docx(path,title,''.join(out))
+def _tracker_docx(path,csv_text):
+ import csv as _csv,io as _io
+ rows=list(_csv.reader(_io.StringIO(csv_text)));headers,example=rows[0],rows[1]
+ widths=[1600,950,800,950,950,950,1450,1250,1000,1000,950,850,1300]
+ body=_para('Opportunity Tracker',size=34,color=NAVY,bold=True,style='Title',border=[('bottom',18,6,GOLD)])
+ body+=_para('One row per application. The first row is an example — replace it, then add your own. Sort by deadline and check weekly; apply at least 3 days before each deadline.',size=21,color=GREY,after=200)
+ body+=_table(headers,[example]+[['']*len(headers) for _ in range(12)],widths,size=17)
+ _docx(path,'Opportunity Tracker',body,landscape=True)
+for _stale in __import__('glob').glob(f'{SRC}/templates/*.md'): os.remove(_stale)
+for fn,content in TEMPLATES.items():
+ if fn.endswith('.csv'):
+  open(f'{SRC}/templates/{fn}','w').write(content)
+  _tracker_docx(f"{SRC}/templates/{fn[:-4]}.docx",content)
+ else:
+  _md_docx(f"{SRC}/templates/{fn[:-3]}.docx",content)
 
 urls=['','templates.html','opportunities.html','kenya.html','closing-soon.html','scholarships.html','fellowships.html','internships.html','about.html','contact.html','privacy.html']+[f"opportunity/{r['id']}.html" for r in rows]
 open(f'{SRC}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>https://ruto43.github.io/fundedpath-africa/{u}</loc></url>\n' for u in urls)+'</urlset>\n')
