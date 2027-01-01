@@ -34,7 +34,6 @@ try{const res=await fetch(url,{headers:{Accept:'application/json'}});if(!res.ok)
 const j=await res.json();const rows=Array.isArray(j)?j:j.data;const updated=j.meta?.updated_at?.slice(0,10)||'';
 if(renderAPI(rows,'live API',updated)){try{localStorage.setItem(KEY,JSON.stringify({rows,updated,at:Date.now()}))}catch(e){}return}}catch(e){}}
 const st=document.getElementById('apiStatus');if(st&&!st.textContent)st.textContent='· Showing saved list (offline)'}
-document.querySelectorAll('.regionChip').forEach(ch=>ch.onclick=()=>{const on=ch.classList.contains('on');document.querySelectorAll('.regionChip').forEach(c=>c.classList.remove('on'));let n=0;document.querySelectorAll('#grid .card').forEach(c=>{c.hidden=!on&&c.dataset.region!==ch.dataset.region;if(!c.hidden)n++});if(!on)ch.classList.add('on');const e=document.getElementById('empty');if(e)e.hidden=n>0;const note=document.getElementById('regionNote');if(note)note.firstChild.textContent=on?'Tap a region to filter closing-soon opportunities below. ':ch.dataset.region+': '+n+' closing soon. '});
 loadAPI();
 if('serviceWorker' in navigator){addEventListener('load',()=>{navigator.serviceWorker.register((location.pathname.includes('/opportunity/')?'../':'')+'sw.js').then(r=>r.update()).catch(()=>{});let swReloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(swReloaded)return;swReloaded=true;location.reload()})})}
 let deferredInstall;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;const b=document.getElementById('installBtn');if(b)b.hidden=false});
