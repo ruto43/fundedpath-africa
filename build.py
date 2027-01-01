@@ -13,7 +13,7 @@ write_flag_svgs(f'{SRC}/flags',[c for r in all_rows for c in r['host_country_cod
 assert len({r['id'] for r in rows})==len(rows)
 SITE='https://ruto43.github.io/fundedpath-africa/'
 SOC=[('Website',SITE,'🌐'),('WhatsApp Channel','https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D','💬'),('X','https://x.com/ruto46998','𝕏'),('Facebook','https://facebook.com/FundedPathAfrica','f'),('LinkedIn','https://www.linkedin.com/company/fundedpath-africa','in')]
-NAV=[('Home','index.html'),('Opportunities','opportunities.html'),('Kenya','kenya.html'),('Closing Soon','closing-soon.html'),('Accelerator','accelerator.html'),('About','about.html')]
+NAV=[('Home','index.html'),('Opportunities','opportunities.html'),('Kenya','kenya.html'),('Closing Soon','closing-soon.html'),('Templates','templates.html'),('About','about.html')]
 def e(x): return html.escape(str(x or ''),quote=True)
 def social(cls='social'):
  return '<div class="'+cls+'"><span>Visit us:</span>'+''.join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}"><b>{i}</b> {n}</a>' for n,u,i in SOC)+'</div>'
@@ -89,7 +89,7 @@ home=f'''<section class="hero compactHero"><h1>Funded opportunities for African 
 <div class="chips homeChips" aria-label="Quick filters">{home_chips}</div></section>
 <section><h2>Browse</h2><div class="cats compact">{cat_html}</div></section>
 <section><div class="sectionHead"><h2>⏰ Closing soon</h2><a href="closing-soon.html">See all {len(closing)} →</a></div><div class="grid" id="grid" data-api-filter="closing" data-limit="6">{''.join(card(r,compact=True) for r in closing[:6])}</div><p id="empty" hidden>No closing-soon opportunities yet — <a href="opportunities.html">browse all</a>.</p></section>
-<section class="accelTeaser"><div><h2>🚀 14-Day Scholarship Accelerator</h2><p>CV, SOP and interview help in two weeks.</p></div><a class="btn" href="accelerator.html">See how it works →</a></section>
+<section class="accelTeaser"><div><h2>📄 Free application templates</h2><p>CV, SOP, motivation letter and tracker — download and fill in.</p></div><a class="btn" href="templates.html">Get templates →</a></section>
 <section class="notice slim"><p>🛡️ We never charge to apply. <a href="about.html">How we verify →</a></p></section>'''
 files={'index.html':page('Home','Funded scholarships, fellowships and internships for African students, with official links and deadlines.',home,active='Home'),
 'opportunities.html':listing('All Opportunities',f'Search {len(rows)} scholarships, fellowships and internships for African students.',rows,'Opportunities','Search and filter every opportunity. Official application links only.','all'),
@@ -99,12 +99,22 @@ files={'index.html':page('Home','Funded scholarships, fellowships and internship
 'fellowships.html':listing('Fellowships','Fellowships for African students and early-career researchers.',fel,'Fellowships','Research, leadership and professional fellowships.','Fellowship'),
 'internships.html':listing('Internships','Internships and research internships for African students.',intern,'Internships','Internships, attachments and research placements.','Internship'),
 
-'accelerator.html':page('14-Day Scholarship Accelerator','Apply With Help: a 14-day FundedPath Africa accelerator for CV, SOP, supervisor outreach, recommendations, interviews and a personal action plan.',f"""<section class="hero"><p class="kicker">🚀 Apply With Help</p><h1>14-Day Scholarship Accelerator</h1><p>Two focused weeks to turn “I found a scholarship” into a complete, confident application — for Master's, PhD and working-professional applicants.</p><div class="actions center"><a class="btn" href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D" target="_blank" rel="noopener">💬 Join WhatsApp Channel</a><a class="btn alt" href="opportunities.html">Browse opportunities first</a></div><p class="meta light">Cohort dates and prices are announced on our WhatsApp, X, Facebook and LinkedIn. Browsing FundedPath and applying on official provider sites is always free.</p></section>
-<section><h2>What you will work on</h2><div class="cats">{''.join(f'<div class="catCard"><span>{i}</span><strong>{t}</strong><small>{d}</small></div>' for i,t,d in [('🎯','Find your fit','Match scholarships, assistantships and fellowships to your grades, field and country — even if your GPA is average.'),('📄','CV that reads well','Rebuild your academic CV around evidence: research, leadership, service and skills.'),('✍️','Statement of purpose','A clear structure for your story, goals and why this programme, in your own words.'),('🧑‍🏫','Supervisors & referees','Identify potential supervisors, draft respectful outreach, and request strong recommendation letters early.'),('🎤','Interview readiness','Practise common questions and learn to explain your plan calmly and briefly.'),('🗓️','Personal action plan','A dated checklist: target list, documents, deadlines and next steps after the cohort.')])}</div></section>
-<section class="prose"><h2>The 14 days, at a glance</h2><ol class="plan"><li><strong>Days 1–2 · Profile & shortlist:</strong> audit your profile and build a target list from verified opportunities.</li><li><strong>Days 3–5 · CV:</strong> template, examples and a guided rewrite.</li><li><strong>Days 6–8 · SOP:</strong> outline, draft and tighten your statement.</li><li><strong>Days 9–10 · Outreach:</strong> supervisor emails and recommendation requests.</li><li><strong>Days 11–12 · Interviews & documents:</strong> mock questions, transcripts, English tests and document checks.</li><li><strong>Days 13–14 · Submit-ready plan:</strong> final review, deadline calendar and your next 90 days.</li></ol><p>Live sessions are supported by recordings, templates and a community space on WhatsApp (with Telegram used for cohort resources where announced), so you can catch up around classes or work.</p></section>
-<section><h2>Choose your level of support</h2><div class="packs">{''.join(f'<article class="pack{" featured" if n=="Plus" else ""}"><p class="kicker">{i} {n}</p><h3>{h}</h3><ul>{ "".join(f"<li>{x}</li>" for x in items)}</ul><p class="meta">Price announced with each cohort.</p><a class="btn" href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D" target="_blank" rel="noopener">Register interest on WhatsApp</a></article>' for i,n,h,items in [('🥉','General','Learn with the cohort',['All 14 days of live sessions','Templates, checklists & recordings','Resource vault','WhatsApp community']),('🥈','Plus','Learn + one expert review',['Everything in General','One document review — CV or SOP','Written feedback you can act on']),('👑','Premium','Learn + full review & strategy',['Everything in Plus','CV review and SOP review','Short one-to-one strategy consultation','Priority questions in sessions'])])}</div></section>
-<section class="prose"><h2>Free templates to start today</h2><ul><li><strong>Opportunity tracker:</strong> name, host country, funding, deadline, documents, status.</li><li><strong>CV checklist:</strong> education, research, experience, leadership, skills, referees.</li><li><strong>SOP outline:</strong> hook → background → gap → programme fit → future impact.</li><li><strong>Supervisor email:</strong> who you are, shared research interest, one clear ask, CV attached.</li><li><strong>Referee request:</strong> deadline, programme link, your CV and three bullet achievements.</li></ul><p>Ask in the <a href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D">WhatsApp Channel</a> or message us on <a href="https://facebook.com/FundedPathAfrica">Facebook</a>, <a href="https://x.com/ruto46998">X</a> or <a href="https://www.linkedin.com/company/fundedpath-africa">LinkedIn</a> to get the starter pack and cohort updates.</p></section>
-<section class="notice"><h2>🛡️ Honest promise</h2><p>We help you prepare stronger applications; we cannot guarantee admission or funding, and no one should promise you that. Never pay an “application”, “processing” or “activation” fee to apply for a scholarship — official applications happen on the provider's own site, linked from every FundedPath listing.</p></section>""",active='Accelerator'),
+'templates.html':page('Free Templates & Resources','Free downloadable CV, statement of purpose, motivation letter, supervisor email, referee request and opportunity tracker templates for scholarship applicants.',f'''<section class="hero small"><h1>📄 Free templates &amp; resources</h1><p>Download, fill in your own details, and tailor every document to the programme. Always follow the provider's own instructions and word limit first.</p></section>
+<section><div class="packs">{''.join(f'<article class="pack"><p class="kicker">{i} {k}</p><h3>{t}</h3><p>{d}</p><a class="btn" href="templates/{fn}" download>⬇ Download</a></article>' for i,k,t,d,fn in [
+('📄','CV','Academic CV template','Education, research, experience, leadership, skills and referees — newest first, no unexplained gaps.','cv-template.md'),
+('✍️','SOP','Statement of purpose template','Your question, preparation, evidence, why this programme, and where you are headed.','sop-template.md'),
+('💌','Motivation','Motivation letter template','Why this course, what you bring, why this institution — with your future plans.','motivation-letter-template.md'),
+('🧑‍🏫','Email','Supervisor outreach email','A short, respectful first email to a potential supervisor, with your CV attached.','supervisor-email-template.md'),
+('🤝','Referees','Referee request template','Ask early, with the deadline, programme link and your achievements in one message.','referee-request-template.md'),
+('🗓️','Tracker','Opportunity tracker (CSV)','Track deadlines, documents, referees and status for every application in a spreadsheet.','opportunity-tracker.csv'),
+('✅','Checklist','Document checklist','Passport, transcripts, English test, CV, letters — tick them off before you submit.','document-checklist.md')])}</div></section>
+<section class="prose"><h2>How to use them</h2><ol><li><strong>Read the official instructions first</strong> — word limits and required questions differ for every programme.</li><li><strong>Replace every [bracket]</strong> with your own facts and evidence. Delete guidance notes before submitting.</li><li><strong>Tailor each time:</strong> name the programme, its courses/labs and why they fit your goals. Never send one generic letter everywhere.</li><li><strong>Write in your own words</strong> and proofread carefully. Ask a lecturer or friend to read the final draft.</li></ol>
+<h2>Trusted sources these templates are based on</h2><ul>
+<li><a href="https://eures.europa.eu/looking-work-europass-helps-you-polish-your-cv-and-improve-your-skills-2024-03-01_en" target="_blank" rel="noopener">Europass / EURES (European Union)</a> — free official CV builder, newest experience first, clear simple language.</li>
+<li><a href="https://gradschool.cornell.edu/inclusion/recruitment/prospective-students/writing-your-statement-of-purpose" target="_blank" rel="noopener">Cornell University Graduate School</a> — statement of purpose: interests, preparation, informed programme fit.</li>
+<li><a href="https://education.ec.europa.eu/news/essential-tips-for-writing-a-great-motivation-letter" target="_blank" rel="noopener">European Commission — Study in Europe</a> — motivation letter: why this course, your strengths, why this institution.</li>
+<li><a href="https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50076777" target="_blank" rel="noopener">DAAD scholarship database</a> — Europass CV in reverse chronological order, motivation letter with academic/professional/personal reasons.</li></ul>
+<p class="meta">Templates are original FundedPath Africa wording informed by the guides above — no text copied. Browsing and applying on official provider sites is always free; never pay an application or “activation” fee.</p></section>''',active='Templates'),
 'about.html':page('About / How We Verify','How FundedPath Africa verifies scholarships, fellowships and internships.',f'''<section class="hero small"><h1>About FundedPath Africa</h1><p>Helping African students find funded scholarships, fellowships and internships.</p></section><section class="prose"><h2>How we verify</h2><ul><li><strong>Official links:</strong> listings link to the provider, university, government or embassy page where we have identified it; report any link that lands elsewhere.</li><li><strong>Verification status:</strong> only listings with a last-verified date have been rechecked on that date; others are awaiting re-verification, so confirm details with the provider.</li><li><strong>Honest dates:</strong> exact deadlines only where the provider publishes them; typical windows are labelled unconfirmed.</li><li><strong>Last verified:</strong> dated listings show when we last checked the official page.</li><li><strong>No fees, ever:</strong> we never charge to apply and never host application forms.</li></ul><h2>Stay safe</h2><p>If anyone asks for an application, processing or “activation” fee, or payment via personal M-Pesa, it is not us and likely not the provider — stop and report it.</p></section>''',active='About'),
 'contact.html':page('Contact / Submit Opportunity','Contact FundedPath Africa or submit an opportunity.',f'''<section class="hero small"><h1>Contact / Submit an opportunity</h1><p>Found a scholarship, fellowship or internship we should list? Send the official link — we verify before publishing.</p></section><section class="prose"><p>Fastest: message us via our <a href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D">WhatsApp Channel</a>, <a href="https://facebook.com/FundedPathAfrica">Facebook</a>, <a href="https://x.com/ruto46998">X</a> or <a href="https://www.linkedin.com/company/fundedpath-africa">LinkedIn</a>.</p><p>Report a broken link from any opportunity page, or open an issue on <a href="https://github.com/ruto43/fundedpath-africa/issues">GitHub</a>.</p></section>''',active='Contact'),
 'offline.html':page('Offline','You are offline.',f'''<section class="hero"><h1>You are offline</h1><p>Reconnect to browse the latest opportunities.</p><p><a class="btn" href="index.html">Home</a></p></section>'''),
@@ -217,7 +227,147 @@ if('serviceWorker' in navigator){addEventListener('load',()=>{navigator.serviceW
 let deferredInstall;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;const b=document.getElementById('installBtn');if(b)b.hidden=false});
 const ib=document.getElementById('installBtn');if(ib)ib.onclick=async()=>{if(!deferredInstall)return;deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;ib.hidden=true};
 ''')
-urls=['','accelerator.html','opportunities.html','kenya.html','closing-soon.html','scholarships.html','fellowships.html','internships.html','about.html','contact.html','privacy.html']+[f"opportunity/{r['id']}.html" for r in rows]
+
+# --- Downloadable templates (original wording, based on Europass/Cornell/EC/DAAD guidance) ---
+os.makedirs(f'{SRC}/templates',exist_ok=True)
+TEMPLATES={
+'cv-template.md':"""# [YOUR FULL NAME]
+[City, Country] · [phone with country code] · [professional email] · [LinkedIn/portfolio if relevant]
+
+## Profile (2-3 lines)
+[Your field and level, e.g. final-year BSc Biochemistry student] with experience in [strongest skill/area]. Interested in [research/professional goal]. [One measurable achievement.]
+
+## Education (newest first)
+**[Degree, e.g. BSc Biochemistry with IT]** — [University, City, Country] · [Month Year] - [Month Year / present]
+- [Grade/class if strong] · Relevant courses: [3-5 courses]
+- Final-year project: [title] — [one line: question, method, result]
+
+**[Secondary school / diploma]** — [School, Country] · [Years] — [grade]
+
+## Research & practical experience (newest first, no unexplained gaps)
+**[Role]** — [Organisation, City] · [Month Year] - [Month Year]
+- [Verb + what you did + result/number, e.g. Extracted DNA from 60 samples for ...]
+- [Technique/tool you can defend in an interview]
+
+## Leadership & service
+- **[Role, Club/Organisation, Year]** — [what you organised/led, size of team or audience]
+
+## Skills
+- Laboratory/technical: [techniques]
+- Computing: [Python/Excel/SPSS... with honest level]
+- Languages: [Language — level, e.g. English C1 / IELTS 7.0, year]
+
+## Awards & memberships
+- [Award/fellowship, year] · [Professional society, year]
+
+## Referees
+[Name, Title, Department, University, email] · [Name, Title, Department, University, email]
+(Available on request is acceptable where the form allows it.)
+
+---
+Tips: keep to 2 pages unless asked otherwise; newest first; every bullet starts with a verb and shows evidence; tailor to each application; proofread. For European applications you can also build the official format free with Europass.
+""",
+'sop-template.md':"""# Statement of Purpose — [Programme name, University]
+[Your full name] · [proposed degree, e.g. MSc ...] · [intake year]
+
+## 1. Opening: your question (1 paragraph)
+[Start with the specific problem or question that drives you, and the moment/experience that made it real. State the programme and degree you are applying for.]
+
+## 2. Preparation (1-2 paragraphs)
+[Your degree, key courses, final-year project: question, your role, method, what you learned. Add lab/work experience and skills that prove readiness — evidence, not adjectives.]
+
+## 3. What you want to study (1 paragraph)
+[The area/questions you will focus on, in enough detail to show you understand the field and current directions.]
+
+## 4. Why this programme (1 paragraph — rewrite for every application)
+[Name specific courses, labs, faculty or facilities and how they fit your plan. Why here, not anywhere else?]
+
+## 5. Future goals & close (1 paragraph)
+[Short-term and long-term goals, how this degree is the bridge, and the contribution you hope to make. End with confidence.]
+
+---
+Tips: follow the programme word/page limit and prompt exactly (typically 500-1,000 words or 1-2 pages); academic focus; active voice; your own words; proofread; ask two people to read it. Guidance: Cornell Graduate School statement-of-purpose guide.
+""",
+'motivation-letter-template.md':"""# Motivation Letter — [Programme name]
+[Your name] · [email] · [date]
+To the Selection Committee, [Programme / University]
+
+Dear Committee,
+
+[Opening: one memorable, personal sentence about the problem you want to solve, then why you are applying to this course now.]
+
+[Why this course: what you hope to learn, the track/specialisation you choose and why, and how it connects to your background.]
+
+[What you bring: two or three experiences — project, work, volunteering — with evidence of skills and qualities that will benefit the cohort. Do not be shy about strengths; back them with facts.]
+
+[Why this institution/programme: name specific courses, universities, mobility path, labs or partners, and why a joint/international programme suits your goals.]
+
+[Future plans: concrete next step after graduating and the impact you aim for at home/in your field.]
+
+Thank you for considering my application. I would be honoured to join [programme] and contribute [specific contribution].
+
+Yours faithfully,
+[Full name]
+
+---
+Tips: answer why this course, what you bring, why this institution; tailor every letter; respect the word limit (often 500-1,000 words, sometimes one page); proofread. Guidance: European Commission motivation-letter tips; DAAD letter-of-motivation requirements.
+""",
+'supervisor-email-template.md':"""Subject: Prospective [MSc/PhD] student interested in [their research area] — [Your Name]
+
+Dear Professor [Surname],
+
+My name is [name], a [final-year BSc / MSc graduate] in [field] at [university, country]. I am applying for [programme/intake] and hope to work on [topic].
+
+I read your work on [specific paper/project] and was especially interested in [one specific point]. In my own [final-year project/role], I [method + result in one line], which connects to your group through [shared question/technique].
+
+Would you be open to supervising a student on [proposed direction], or advise me on applying to your group? I have attached my CV [and transcript] for your convenience.
+
+Thank you for your time.
+Kind regards,
+[Full name] · [university] · [email] · [LinkedIn if relevant]
+
+---
+Tips: one professor, one specific paper, one clear ask; keep under 200 words; attach CV as PDF named YourName-CV.pdf; send Tuesday-Thursday morning their time; follow up once after 10-14 days.
+""",
+'referee-request-template.md':"""Subject: Request for recommendation letter — [Programme], deadline [date]
+
+Dear Dr [Surname],
+
+I hope you are well. I am applying for [programme, university/country], closing [deadline, timezone]. You supervised/taught me in [course/project, year], so I would be grateful if you could write a recommendation letter for me.
+
+To make it easy, attached are: my CV, the programme link [official URL], and three points you may wish to mention: [achievement 1], [achievement 2], [achievement 3]. The letter should be submitted by [how: portal link/email] by [date — give at least 2-3 weeks].
+
+Please let me know if you are able to write a strong letter, or if you need anything else from me. Thank you very much for your support.
+
+Kind regards,
+[Full name] · [programme/department] · [phone]
+
+---
+Tips: ask early; always attach CV + official link + deadline; remind politely one week before; thank them afterwards and share the outcome.
+""",
+'document-checklist.md':"""# Scholarship Document Checklist — [Programme name]
+Deadline: [date, time, timezone] · Official link: [URL]
+
+- [ ] Passport (valid at least 6 months beyond start date) / national ID
+- [ ] Degree certificate or completion letter (certified translation if needed)
+- [ ] Full transcripts + grading scale explanation
+- [ ] Academic CV (2 pages, newest first)
+- [ ] Statement of purpose / motivation letter (within word limit, tailored)
+- [ ] Recommendation letters: [referee 1 asked date] · [referee 2 asked date]
+- [ ] English test certificate (IELTS/TOEFL/Duolingo as required) or medium-of-instruction letter
+- [ ] Research proposal (if required)
+- [ ] Supervisor acceptance email (if required)
+- [ ] Application form completed + fee paid only if official (keep receipt)
+- [ ] Copies saved: one folder per programme, files named YourName-Document.pdf
+- [ ] Submitted on official site on [date]; confirmation email saved
+
+Rule: apply at least 3 days before the deadline. Never pay unofficial agents or activation fees.
+""",
+'opportunity-tracker.csv':"Opportunity,Host country,Level,Funding,Deadline (date),Deadline timezone,Official link,Documents needed,Referee 1,Referee 2,English test,Status,Notes\nExample Scholarship,United Kingdom,Master's,Fully funded,2027-01-15,23:59 GMT,https://official.example,CV; SOP; transcripts,Dr A - asked 1 Dec,Dr B - confirmed,IELTS booked,Preparing,Replace this row with your first application\n",
+}
+for fn,content in TEMPLATES.items(): open(f'{SRC}/templates/{fn}','w').write(content)
+
+urls=['','templates.html','opportunities.html','kenya.html','closing-soon.html','scholarships.html','fellowships.html','internships.html','about.html','contact.html','privacy.html']+[f"opportunity/{r['id']}.html" for r in rows]
 open(f'{SRC}/sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>https://ruto43.github.io/fundedpath-africa/{u}</loc></url>\n' for u in urls)+'</urlset>\n')
 open(f'{SRC}/robots.txt','w').write('User-agent: *\nAllow: /\nSitemap: https://ruto43.github.io/fundedpath-africa/sitemap.xml\n')
 
