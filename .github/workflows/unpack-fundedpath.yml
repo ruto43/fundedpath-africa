@@ -1,4 +1,4 @@
-name: Unpack FundedPath fix
+name: Unpack Pan-African Earth redesign
 on:
   workflow_dispatch:
 permissions:
@@ -11,10 +11,12 @@ jobs:
       - name: Unpack uploaded site zip
         run: |
           set -e
-          unzip -o "fundedpath-push-ready (1).zip"
+          ls -la *.zip
+          unzip -o fundedpath-push-ready.zip
           rm -f fundedpath-push-ready.zip "fundedpath-push-ready (1).zip"
           rm -rf .github/workflows/unpack-fundedpath.yml
-          grep -R "country_flag" -n . --exclude-dir=.git | head -20
+          grep -R -i -n "earth" index.html | head -40 || true
+          grep -R -n "country_flag" . --exclude-dir=.git | head -20 || true
           ls -la
       - name: Commit unpacked site
         run: |
@@ -22,5 +24,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git status --short
-          git commit -m "Add country flags"
+          git commit -m "Pan-African Earth redesign"
           git push
