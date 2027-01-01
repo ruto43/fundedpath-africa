@@ -1,0 +1,15 @@
+{
+ "name": "FundedPath Africa Opportunities API",
+ "version": "1.0",
+ "updated_at": "2027-01-01T16:44:03+00:00",
+ "count": 285,
+ "kenya_count": 16,
+ "closing_soon_count": 15,
+ "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
+ "endpoints": {
+  "all": "/api/opportunities.json",
+  "legacy": "/data.json",
+  "meta": "/api/meta.json"
+ },
+ "docs": "/API.md"
+}
