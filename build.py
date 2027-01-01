@@ -78,7 +78,7 @@ os.makedirs(f'{SRC}/opportunity',exist_ok=True)
 kenya=[r for r in rows if r.get('kenya') or r.get('country')=='Kenya']
 closing=sorted([r for r in rows if r.get('deadline')],key=lambda r:r['deadline'])
 sch=[r for r in rows if r['type']=='Scholarship']; fel=[r for r in rows if r['type']=='Fellowship']; intern=[r for r in rows if 'Internship' in r['type']]
-cats=[('Opportunities','opportunities.html',rows,'🎓'),('Kenya Opportunities','kenya.html',kenya,'KE'),('Closing Soon','closing-soon.html',closing,'⏰'),('Scholarships','scholarships.html',sch,'🏆'),('Fellowships','fellowships.html',fel,'🤝'),('Internships','internships.html',intern,'💼')]
+cats=[('Opportunities','opportunities.html',rows,'🎓'),('Kenya','kenya.html',kenya,'KE'),('Closing Soon','closing-soon.html',closing,'⏰'),('Scholarships','scholarships.html',sch,'🏆'),('Fellowships','fellowships.html',fel,'🤝'),('Internships','internships.html',intern,'💼')]
 region_counts={name:sum(1 for r in rows if r['region']==name) for name in list(REGIONS)+['Global / beyond Africa']}
 home_chips=''.join(f'<a class="chip" href="opportunities.html?chip={k}">{label}</a>' for k,label in [('fully','Fully Funded'),('masters',"Master's"),('undergrad','Undergraduate'),('kenya','Kenya'),('closing7','Closing in 7 days')])
 ke_flag='<img class="flagIcon" src="flags/ke.svg" alt="Kenya flag" width="24" height="16">'
@@ -160,6 +160,19 @@ html,body{overflow-x:hidden}.grid{grid-template-columns:repeat(auto-fill,minmax(
 .accelTeaser{display:flex;align-items:center;justify-content:space-between;gap:1rem;background:linear-gradient(135deg,#0B1F4A,#14306B);color:#fff;border-radius:18px;padding:1rem 1.2rem;margin:1.4rem 0}.accelTeaser h2{margin:0;font-size:1.15rem}.accelTeaser p{margin:.2rem 0 0;color:#E6EDF9}.accelTeaser .btn{flex:0 0 auto}
 .notice.slim{padding:.8rem 1.1rem}.notice.slim p{margin:0}
 @media(max-width:640px){.hero.compactHero{padding:1.3rem .8rem 1.1rem}.accelTeaser{flex-direction:column;align-items:flex-start}}
+/* Browse pills: label + count always on one line, never wrap */
+.cats.compact{grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}
+.cats.compact a{flex-wrap:nowrap;overflow-wrap:normal;word-break:normal;padding:.65rem .85rem;gap:.45rem}
+.cats.compact span{flex:0 0 auto;display:inline-flex;align-items:center}
+.cats.compact strong{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;overflow-wrap:normal}
+.cats.compact small{flex:0 0 auto;white-space:nowrap;font-variant-numeric:tabular-nums;overflow-wrap:normal}
+@media(max-width:640px){.cats.compact{grid-template-columns:1fr 1fr;gap:.5rem}.cats.compact a{padding:.6rem .7rem;gap:.4rem}.cats.compact strong{font-size:.88rem}}
+@media(max-width:380px){.cats.compact a{padding:.55rem .6rem;gap:.35rem}.cats.compact strong{font-size:.8rem}.cats.compact small{font-size:.78rem}.cats.compact span{font-size:.95rem}}
+/* Floating Install/WhatsApp: compact, safe-area aware, end-of-page space reserved so they never cover footer/content */
+html{scroll-padding-bottom:5.5rem}
+footer{padding-bottom:calc(5.5rem + env(safe-area-inset-bottom,0px))}
+.waFloat,.installBtn{bottom:calc(1rem + env(safe-area-inset-bottom,0px));max-width:calc(50vw - 1.25rem);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2}
+@media(max-width:640px){.waFloat{right:.7rem}.installBtn{left:.7rem}.waFloat,.installBtn{bottom:calc(.7rem + env(safe-area-inset-bottom,0px));padding:.65rem .85rem;font-size:.92rem;max-width:calc(50vw - 1rem)}}
 ''')
 open(f'{SRC}/app.js','w').write('''
 const themeBtn=document.getElementById('theme');themeBtn.setAttribute('aria-pressed',document.documentElement.dataset.theme==='dark');themeBtn.onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.theme=t;themeBtn.setAttribute('aria-pressed',t==='dark')};
