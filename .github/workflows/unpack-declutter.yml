@@ -1,0 +1,48 @@
+name: Unpack decluttered homepage zip
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'fundedpath-push-ready.zip'
+      - '.github/workflows/unpack-declutter.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack zip into repository root
+        run: |
+          python3 - <<'PY'
+          import zipfile, pathlib, shutil
+          zpath='fundedpath-push-ready.zip'
+          out=pathlib.Path('/tmp/site')
+          if out.exists(): shutil.rmtree(out)
+          out.mkdir(parents=True)
+          with zipfile.ZipFile(zpath) as z:
+              print(chr(10).join(z.namelist()))
+              z.extractall(out)
+          entries=[p for p in out.iterdir() if p.name!='__MACOSX']
+          src=out
+          if len(entries)==1 and entries[0].is_dir() and (entries[0]/'index.html').exists():
+              src=entries[0]
+          print('Source:',src)
+          assert (src/'index.html').exists(), 'index.html not found in zip'
+          for p in src.rglob('*'):
+              rel=p.relative_to(src)
+              if rel.parts[0] in ('.github','fundedpath-push-ready.zip'): continue
+              dest=pathlib.Path('.')/rel
+              if p.is_dir(): dest.mkdir(parents=True,exist_ok=True)
+              else:
+                  dest.parent.mkdir(parents=True,exist_ok=True)
+                  shutil.copy2(p,dest)
+          PY
+          rm -f fundedpath-push-ready.zip .github/workflows/unpack-declutter.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo 'No changes'; else git commit -m 'Publish decluttered homepage from zip' && git push; fi
