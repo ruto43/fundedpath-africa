@@ -1,0 +1,27 @@
+name: Unpack Word templates zip
+on:
+  push:
+    branches: [main]
+    paths: ['fundedpath-push-ready.zip']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack Word templates and remove Markdown templates
+        run: |
+          set -e
+          unzip -l fundedpath-push-ready.zip
+          if unzip -Z1 fundedpath-push-ready.zip | grep -Eq '(^/|(^|/)\.\.(/|$))'; then echo 'Unsafe path in zip'; exit 1; fi
+          unzip -o fundedpath-push-ready.zip
+          rm -f fundedpath-push-ready.zip .github/workflows/unpack-word-templates-20270101-2213.yml
+          rm -f templates/*.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo 'No changes'; exit 0; fi
+          git commit -m 'Publish Word templates from zip, delete Markdown templates'
+          git push
