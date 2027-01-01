@@ -2,7 +2,7 @@
  "meta": {
   "name": "FundedPath Africa Opportunities API",
   "version": "1.1",
-  "updated_at": "2027-01-01T16:59:32+00:00",
+  "updated_at": "2027-01-01T17:15:00+00:00",
   "count": 65,
   "kenya_count": 16,
   "closing_soon_count": 15,
@@ -51,7 +51,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "OpenAI Foundation Fellowship 2027",
@@ -79,7 +80,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "AAUW International Fellowships",
@@ -105,7 +107,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Acumen East Africa Fellowship",
@@ -145,7 +148,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Archbishop Tutu Leadership Fellowship",
@@ -171,7 +175,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Southern Africa"
   },
   {
    "name": "AREF Research Development Fellowships",
@@ -197,7 +202,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Ashoka Fellowship",
@@ -221,7 +227,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Atlantic Fellows for Social and Economic Equity (AFSEE)",
@@ -247,7 +254,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "AWARD Fellowships",
@@ -275,7 +283,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "British Academy Postdoctoral Fellowships",
@@ -301,7 +310,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Cambridge-Africa ALBORADA Research Fund",
@@ -327,7 +337,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Canada Postdoctoral Research Award (CPRA)",
@@ -353,7 +364,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "CARTA PhD Fellowships",
@@ -377,7 +389,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Chatham House Academy Fellowships",
@@ -403,7 +416,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Commonwealth Professional Fellowships",
@@ -429,7 +443,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Dalai Lama Fellows",
@@ -455,7 +470,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "DELTAS Africa II",
@@ -479,7 +495,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "DFG Emmy Noether Programme",
@@ -505,7 +522,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "DFG Walter Benjamin Programme",
@@ -531,7 +549,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Echoing Green Fellowship",
@@ -557,7 +576,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Eisenhower Fellowships Global Program",
@@ -583,7 +603,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "EMBO Postdoctoral Fellowships",
@@ -607,7 +628,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "EPFL Excellence Fellowships",
@@ -633,7 +655,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ERC Consolidator Grant",
@@ -659,7 +682,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ERC Starting Grant",
@@ -685,7 +709,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Fisher Family Summer Fellows Program (formerly Draper Hills)",
@@ -711,7 +736,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Global Health Corps Africa Leadership Accelerator Fellowship",
@@ -743,7 +769,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Global Health EDCTP3 Fellowships",
@@ -769,7 +796,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "HFSP Postdoctoral Fellowships",
@@ -793,7 +821,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Hong Kong PhD Fellowship Scheme",
@@ -819,7 +848,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Hubert H. Humphrey Fellowship",
@@ -845,7 +875,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Hubert H. Humphrey Fellowship Program",
@@ -871,7 +902,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Humboldt Research Fellowship",
@@ -897,7 +929,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "IAEA Marie Skłodowska-Curie Fellowships",
@@ -923,7 +956,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Ibrahim Leadership Fellowships (Mo Ibrahim Foundation)",
@@ -953,7 +987,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "ICGEB Fellowships",
@@ -979,7 +1014,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "IHE Delft Fellowships",
@@ -1005,7 +1041,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Ireland Fellows Programme – Africa",
@@ -1031,7 +1068,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "JSPS Postdoctoral Fellowships",
@@ -1057,7 +1095,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "JSPS Postdoctoral Fellowships for Research in Japan",
@@ -1083,7 +1122,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "KAUST Fellowship",
@@ -1109,7 +1149,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "L'Oréal-UNESCO For Women in Science Young Talents Programmes",
@@ -1133,7 +1174,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Leverhulme Early Career Fellowships",
@@ -1159,7 +1201,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Mandela Washington Fellowship (YALI)",
@@ -1185,7 +1228,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Mandela Washington Fellowship for Young African Leaders (YALI)",
@@ -1211,7 +1255,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Mo Ibrahim Foundation Leadership Fellowships",
@@ -1235,7 +1280,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "NWO Rubicon",
@@ -1261,7 +1307,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "NWO Talent Programme Veni",
@@ -1287,7 +1334,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Obama Leaders Africa",
@@ -1311,7 +1359,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ODI Fellowship Scheme",
@@ -1335,7 +1384,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Reagan-Fascell Democracy Fellowship",
@@ -1361,7 +1411,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Rotary Peace Fellowships",
@@ -1385,7 +1436,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Royal Society Dorothy Hodgkin Fellowship",
@@ -1411,7 +1463,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Royal Society Newton International Fellowships",
@@ -1437,7 +1490,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Royal Society University Research Fellowship",
@@ -1465,7 +1519,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Salzburg Global Fellowship",
@@ -1491,7 +1546,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "SNSF Postdoc.Mobility",
@@ -1517,7 +1573,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "TED Fellows Program",
@@ -1543,7 +1600,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Tony Elumelu Foundation Entrepreneurship Programme",
@@ -1569,7 +1627,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "West Africa"
   },
   {
    "name": "TWAS Fellowships (incl. CAS-TWAS)",
@@ -1595,7 +1654,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "TWAS-UNESCO Associateship Scheme",
@@ -1619,7 +1679,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "UKRI Future Leaders Fellowships",
@@ -1645,7 +1706,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "World Economic Forum Young Global Leaders",
@@ -1671,7 +1733,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Yale Maurice R. Greenberg World Fellows Program",
@@ -1697,7 +1760,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Yale World Fellows",
@@ -1723,7 +1787,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   }
  ]
 }

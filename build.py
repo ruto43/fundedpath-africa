@@ -20,7 +20,7 @@ def page(title,desc,body,path='',active=''):
  return f'''<!doctype html><html lang="en"><head><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-G61LW30KW5"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-G61LW30KW5');</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)} | FundedPath Africa</title><meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)} | FundedPath Africa"><meta property="og:description" content="{e(desc)}"><meta property="og:image" content="https://fundedpath-africa.netlify.app/logo.webp"><meta property="og:type" content="website">
-<link rel="icon" href="{pre}logo.webp"><link rel="manifest" href="{pre}manifest.webmanifest"><meta name="theme-color" content="#0b1f4a"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="FundedPath"><link rel="apple-touch-icon" href="{pre}icons/icon-192.png"><link rel="stylesheet" href="{pre}style.css"><script>document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script></head>
+<link rel="icon" href="{pre}logo.webp"><link rel="manifest" href="{pre}manifest.webmanifest"><meta name="theme-color" content="#1E3A5F"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="FundedPath"><link rel="apple-touch-icon" href="{pre}icons/icon-192.png"><link rel="stylesheet" href="{pre}style.css"><script>document.documentElement.dataset.theme=localStorage.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script></head>
 <body><header><a class="brand" href="{pre}index.html"><img src="{pre}logo.webp" alt="FundedPath Africa logo"><span>FundedPath <em>Africa</em></span></a>
 <button id="theme" aria-label="Toggle dark light mode">◐</button><nav>{nav}</nav>{social()}</header>
 <main>{body}</main>
@@ -28,9 +28,21 @@ def page(title,desc,body,path='',active=''):
 <a class="waFloat" href="https://whatsapp.com/channel/0029VbEZO9Z11ulYZZAyGN1D" target="_blank" rel="noopener" aria-label="Join WhatsApp Channel">💬 Join WhatsApp</a><button id="installBtn" class="installBtn" hidden>⬇ Install app</button><script src="{pre}app.js"></script></body></html>'''
 def flaghtml(r,pre=''):
  return ''.join(f'<img class="flagIcon" src="{pre}{e(s)}" alt="{e(r["host_country"])} flag" width="24" height="16" loading="lazy">' for s in r['host_flag_svgs'][:4])
+REGIONS={'East Africa':{'KE','UG','TZ','RW','ET','BI','SS','SO','DJ','ER'},'West Africa':{'NG','GH','CI','SN','ML','BF','NE','BJ','TG','SL','LR','GN','GM','MR','CV','GW'},'Southern Africa':{'ZA','ZM','ZW','BW','NA','MZ','AO','MW','LS','SZ','MG','MU','SC','KM'},'North Africa':{'EG','MA','DZ','TN','LY','SD'},'Central Africa':{'CM','CD','CG','GA','TD','CF','GQ','ST'}}
+def region(r):
+ codes=set(r['host_country_codes'])
+ for name,cs in REGIONS.items():
+  if codes & cs: return name
+ return 'Global / beyond Africa'
+for r in all_rows: r['region']=region(r)
+def urgency(r):
+ if not r.get('deadline'): return ''
+ from datetime import date as _d
+ d=(_d.fromisoformat(r['deadline'])-_d.today()).days
+ return ' urgent' if d<=14 else ' soon' if d<=30 else ''
 def card(r,pre=''):
  dl=f'<span class="deadline" data-deadline="{e(r["deadline"])}">⏳ Closes {e(r["deadline"])}</span>' if r.get('deadline') else (f'<span>🗓 {e(r["window"])} <small>(typical window, unconfirmed)</small></span>' if r.get('window') else '<span>🗓 Check official site for dates</span>')
- return f'''<article class="card" data-search="{e((r['name']+' '+r['type']+' '+r['country']+' '+r['host_country']+' '+r['levels']+' '+r['funding']).lower())}" data-type="{e(r['type'])}" data-eligible="{e(' '.join(r['eligible_country_codes']))}" data-scope="{e(r['eligibility_scope'])}" data-deadline="{e(r.get('deadline',''))}">
+ return f'''<article class="card{urgency(r)}" data-region="{e(r['region'])}" data-search="{e((r['name']+' '+r['type']+' '+r['country']+' '+r['host_country']+' '+r['levels']+' '+r['funding']).lower())}" data-type="{e(r['type'])}" data-eligible="{e(' '.join(r['eligible_country_codes']))}" data-scope="{e(r['eligibility_scope'])}" data-deadline="{e(r.get('deadline',''))}">
 <span class="tag">{e(r['type'])}</span> <span class="tag flag" title="Offering / host country">{flaghtml(r,pre)} {e(r['host_country'])}</span>
 <h3><a href="{pre}opportunity/{e(r['id'])}.html">{e(r['name'])}</a></h3>
 <p>{e(r['description'][:180])}</p><p class="meta">{flaghtml(r,pre)} {e(r['host_country'])} · 🎓 {e(r['levels'])}<br>💰 {e(r['funding'])}<br>{dl}</p>
@@ -47,11 +59,13 @@ kenya=[r for r in rows if r.get('kenya') or r.get('country')=='Kenya']
 closing=sorted([r for r in rows if r.get('deadline')],key=lambda r:r['deadline'])
 sch=[r for r in rows if r['type']=='Scholarship']; fel=[r for r in rows if r['type']=='Fellowship']; intern=[r for r in rows if 'Internship' in r['type']]
 cats=[('Opportunities','opportunities.html',rows,'🎓'),('Kenya Opportunities','kenya.html',kenya,'KE'),('Closing Soon','closing-soon.html',closing,'⏰'),('Scholarships','scholarships.html',sch,'🏆'),('Fellowships','fellowships.html',fel,'🤝'),('Internships','internships.html',intern,'💼')]
-home=f'''<section class="hero"><img class="heroLogo" src="logo.webp" alt="FundedPath Africa"><h1>Funded scholarships, fellowships &amp; internships for African students</h1>
-<p>{len(rows)} opportunities with official application links. Dates and funding are shown as published by providers and checked where a last-verified date is given — always confirm on the official site. Free, no application fees ever.</p>
-<form action="opportunities.html"><input name="q" type="search" placeholder="Search scholarships, countries, levels…"><button class="btn">Search</button></form>{social('social heroSocial')}</section>
+region_counts={name:sum(1 for r in rows if r['region']==name) for name in list(REGIONS)+['Global / beyond Africa']}
+home=f'''<section class="hero earth"><div class="heroText"><p class="kicker">FUNDEDPATH AFRICA</p><h1>Your future,<br>funded.</h1>
+<p>Scholarships, fellowships &amp; internships for African students — {len(rows)} opportunities with official application links, honest deadlines and no fees ever.</p>
+<form action="opportunities.html"><input name="q" type="search" placeholder="Search scholarships, countries, fields…" aria-label="Search opportunities"><button class="btn">Search</button></form>{social('social heroSocial')}</div><div class="heroArt" aria-hidden="true"><span class="sun"></span><span class="mountain"></span></div></section>
+<section><h2>Spotlight by region</h2><div class="regions">{''.join(f'<button class="regionChip" data-region="{n}">{n}<small>{region_counts[n]}</small></button>' for n in region_counts)}</div><p class="meta" id="regionNote">Tap a region to filter closing-soon opportunities below. <a href="opportunities.html">Browse all {len(rows)} →</a></p></section>
 <section><h2>Browse by category</h2><div class="cats">{''.join(f'<a href="{u}"><span>{'<img class="flagIcon big" src="flags/ke.svg" alt="Kenya flag" width="36" height="24">' if i=='KE' else i}</span><strong>{n}</strong><small>{len(x)} opportunities</small></a>' for n,u,x,i in cats)}</div></section>
-<section><h2>⏰ Closing soon — confirmed deadlines</h2><div class="grid" id="grid" data-api-filter="closing">{''.join(card(r) for r in closing)}</div></section>
+<section><h2>⏰ Closing soon — confirmed deadlines</h2><div class="grid" id="grid" data-api-filter="closing">{''.join(card(r) for r in closing)}</div><p id="empty" hidden>No closing-soon opportunities in that region yet — <a href="opportunities.html">browse all</a>.</p></section>
 <section class="notice"><h2>🛡️ Stay safe</h2><p>FundedPath Africa never charges to apply. If anyone asks for an application, processing or “activation” fee, or payment via personal M-Pesa, it is not us — stop and report it.</p><a href="about.html">How we verify →</a></section>'''
 files={'index.html':page('Home','Funded scholarships, fellowships and internships for African students, with official links and deadlines.',home,active='Home'),
 'opportunities.html':listing('All Opportunities',f'Search {len(rows)} scholarships, fellowships and internships for African students.',rows,'Opportunities','Search and filter every opportunity. Official application links only.','all'),
@@ -78,29 +92,38 @@ for r in rows:
 <p><a href="{e(r['report_url'])}" target="_blank" rel="noopener">Report broken link</a> · <a href="../opportunities.html">← All opportunities</a></p>
 <section class="notice"><h2>Visit us for daily deadlines</h2>{social()}</section></article>'''
  open(f"{SRC}/opportunity/{r['id']}.html",'w').write(page(r['name'],f"{r['name']}: {r['funding']}. {r['description'][:140]}",body,path='opportunity/'))
-open(f'{SRC}/style.css','w').write('''
-:root{--bg:#f7f5ef;--card:#fff;--text:#14213d;--muted:#5a6478;--navy:#0b1f4a;--gold:#c9a227;--line:#e3ddcf}
-[data-theme=dark]{--bg:#0a1122;--card:#131e38;--text:#f2ead2;--muted:#b8c0d4;--line:#2a3a63}
+open(f'{SRC}/style.css','w').write(''':root{--bg:#FAF7F2;--card:#F0EAE1;--surface:#fff;--text:#261F1B;--muted:#6B5D52;--indigo:#1E3A5F;--terra:#9E472A;--ochre:#C98A1B;--gold:#FFC800;--line:#D8C9B8}
+[data-theme=dark]{--bg:#1B1512;--card:#2A211C;--surface:#241C17;--text:#F5EDE3;--muted:#C4B2A2;--indigo:#8FB0D8;--terra:#E08A63;--line:#4A382C}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-a{color:inherit}header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:.6rem max(1rem,calc((100vw - 1150px)/2));display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}
+a{color:inherit}h1,h2{letter-spacing:-.02em}header{position:sticky;top:0;z-index:5;background:#1E3A5F;color:#fff;padding:.6rem max(1rem,calc((100vw - 1150px)/2));display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}
 .brand{display:flex;gap:.6rem;align-items:center;text-decoration:none;font-weight:800;font-size:1.15rem}.brand img{width:42px;height:42px;border-radius:50%}.brand em{color:var(--gold);font-style:normal}
-nav{display:flex;flex-wrap:wrap;gap:.2rem}nav a{color:#fff;text-decoration:none;padding:.35rem .55rem;border-radius:999px;font-size:.92rem}nav a:hover,nav a.on{background:var(--gold);color:#111}
+nav{display:flex;flex-wrap:wrap;gap:.2rem}nav a{color:#fff;text-decoration:none;padding:.35rem .55rem;border-radius:999px;font-size:.92rem}nav a:hover,nav a.on{background:var(--terra);color:#fff}
 #theme{margin-left:auto;background:none;border:1px solid #fff6;color:#fff;border-radius:999px;width:38px;height:38px;cursor:pointer}
-.social{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;justify-content:flex-start;font-size:.88rem}.social a{display:inline-flex;align-items:center;gap:.3rem;line-height:1.2}footer .social{justify-content:flex-start}.heroSocial{justify-content:center}.flagIcon{width:24px;height:16px;object-fit:cover;border-radius:3px;vertical-align:-3px;border:1px solid #0003}.flagIcon.big{width:36px;height:24px}.tag.flag{display:inline-flex;align-items:center;gap:.35rem;vertical-align:middle}.social a{border:1px solid var(--gold);border-radius:999px;padding:.25rem .6rem;text-decoration:none}
-header .social{width:100%}header .social a{color:#fff}.heroSocial{justify-content:center;margin-top:1rem}
-main{max-width:1150px;margin:auto;padding:1rem}.hero{text-align:center;padding:2.2rem 1rem}.hero.small{padding:1.2rem 1rem}.hero h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.15;color:var(--navy)}[data-theme=dark] .hero h1{color:var(--gold)}
-.heroLogo{width:130px;height:130px;border-radius:50%}.hero form{display:flex;gap:.5rem;max-width:560px;margin:1rem auto;align-items:stretch;justify-content:center}.hero form input{flex:1 1 auto;min-width:0}.hero form .btn{flex:0 0 auto;display:inline-flex;align-items:center}input,select{padding:.7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font:inherit}.hero input{flex:1}
-.btn{background:var(--gold);color:#111!important;border:0;padding:.65rem 1rem;border-radius:999px;font-weight:700;text-decoration:none;cursor:pointer;display:inline-block}.btn.alt{background:var(--navy);color:#fff!important}.btn.disabled{opacity:.5}
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}.cats a{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem;text-decoration:none;display:grid;gap:.2rem}.cats span{font-size:1.6rem}.cats small{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1rem}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem}.card h3{margin:.5rem 0}.card h3 a{text-decoration:none}.meta{color:var(--muted);font-size:.92rem}
-.tag{background:var(--navy);color:#fff;border-radius:999px;padding:.15rem .55rem;font-size:.78rem;font-weight:700}.tag.ke{background:#146c2e}.tag.flag{background:var(--gold);color:#111}
-.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1rem 0}.tools input[type=search]{flex:1 1 220px;min-width:0}.tools select,.tools label{flex:0 1 auto}.fromWrap{display:inline-flex;align-items:center;gap:.4rem}
-.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}.save{background:none;border:1px solid var(--gold);color:var(--text);border-radius:999px;padding:.6rem .9rem;cursor:pointer;font:inherit}.save.saved{background:var(--gold);color:#111}
-.notice,.prose,.detail{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.2rem;margin:1.2rem 0}.detail h1{line-height:1.2}.lead{font-size:1.08rem}.facts{list-style:none;padding:0;display:grid;gap:.5rem}
-footer{background:var(--navy);color:#fff;padding:1.5rem 1rem;margin-top:2rem}footer a{color:#fff}footer .social a{color:#fff}
-@media(max-width:640px){nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}nav a{white-space:nowrap}.hero form{flex-direction:column}.hero form .btn{justify-content:center;width:100%}.tools>*{flex:1 1 100%}.tools label{display:flex;align-items:center;gap:.4rem}header .social,footer .social{justify-content:flex-start}}
+.social{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;justify-content:flex-start;font-size:.88rem}.social a{display:inline-flex;align-items:center;gap:.3rem;line-height:1.2;border:1px solid var(--terra);border-radius:999px;padding:.25rem .6rem;text-decoration:none}header .social{width:100%}header .social a{color:#fff;border-color:#ffffff55}
+.flagIcon{width:24px;height:16px;object-fit:cover;border-radius:3px;vertical-align:-3px;border:1px solid #0003}.flagIcon.big{width:36px;height:24px}.tag.flag{display:inline-flex;align-items:center;gap:.35rem;vertical-align:middle}
+main{max-width:1150px;margin:auto;padding:1rem}
+.hero{text-align:center;padding:2.2rem 1rem}.hero.small{padding:1.2rem 1rem}.hero h1{font-size:clamp(1.7rem,5vw,2.8rem);line-height:1.12}
+.hero.earth{display:grid;grid-template-columns:1.6fr 1fr;text-align:left;background:#1E3A5F;color:#FAF7F2;border-radius:24px;padding:0;overflow:hidden;margin-bottom:1.4rem}
+.heroText{padding:2.4rem 2rem}.heroText .kicker{color:var(--gold);font-weight:800;letter-spacing:.14em;margin:0}.hero.earth h1{font-size:clamp(2.4rem,6vw,4rem);margin:.4rem 0;color:#fff}
+.heroArt{position:relative;background:var(--terra);min-height:280px}.sun{position:absolute;top:12%;left:50%;transform:translateX(-50%);width:150px;height:150px;border-radius:50%;background:var(--gold)}
+.mountain{position:absolute;bottom:0;left:8%;width:0;height:0;border-left:150px solid transparent;border-right:150px solid transparent;border-bottom:170px solid #FAF7F2}
+.hero form{display:flex;gap:.5rem;max-width:560px;margin:1rem 0;align-items:stretch}.hero.small form,.hero:not(.earth) form{margin-inline:auto}.hero form input{flex:1 1 auto;min-width:0;border:2px solid var(--terra);border-radius:14px}.hero form .btn{flex:0 0 auto;display:inline-flex;align-items:center}
+.heroSocial{justify-content:flex-start;margin-top:1rem}.heroSocial a{color:#FAF7F2;border-color:#ffffff66}.hero.small .heroSocial{justify-content:center}
+input,select{padding:.7rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit}
+.btn{background:var(--terra);color:#fff!important;border:0;padding:.65rem 1rem;border-radius:999px;font-weight:700;text-decoration:none;cursor:pointer;display:inline-block}.btn.alt{background:#1E3A5F;color:#fff!important}.btn.disabled{opacity:.5}
+.regions{display:flex;flex-wrap:wrap;gap:.5rem}.regionChip{background:var(--card);color:var(--text);border:1.5px solid var(--line);border-radius:999px;padding:.55rem 1rem;font:inherit;font-weight:700;cursor:pointer;display:inline-flex;gap:.45rem;align-items:center}.regionChip small{background:var(--terra);color:#fff;border-radius:999px;padding:.05rem .45rem}.regionChip.on{background:#1E3A5F;color:#fff;border-color:#1E3A5F}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}.cats a{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:1rem;text-decoration:none;display:grid;gap:.2rem}.cats a:hover{border-color:var(--terra)}.cats span{font-size:1.6rem}.cats small{color:var(--muted)}
+.card[hidden]{display:none!important}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1rem}
+.card{background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--indigo);border-radius:16px;padding:1rem}.card.urgent{border-left-color:var(--terra)}.card.soon{border-left-color:var(--ochre)}
+.card h3{margin:.5rem 0}.card h3 a{text-decoration:none}.meta{color:var(--muted);font-size:.92rem}.deadline{font-weight:700;color:var(--terra)}
+.tag{background:#1E3A5F;color:#fff;border-radius:999px;padding:.15rem .55rem;font-size:.78rem;font-weight:700}.tag.flag{background:var(--surface);color:var(--text);border:1px solid var(--line)}
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1rem 0}.tools input[type=search]{flex:1 1 220px;min-width:0}.fromWrap{display:inline-flex;align-items:center;gap:.4rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}.save{background:none;border:1.5px solid var(--terra);color:var(--text);border-radius:999px;padding:.6rem .9rem;cursor:pointer;font:inherit}.save.saved{background:var(--terra);color:#fff}
+.notice,.prose,.detail{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:1.2rem;margin:1.2rem 0}.detail h1{line-height:1.2}.lead{font-size:1.08rem}.facts{list-style:none;padding:0;display:grid;gap:.5rem}
+footer{background:#261F1B;color:#FAF7F2;padding:1.5rem 1rem;margin-top:2rem}footer a{color:#FAF7F2}footer .social a{border-color:#ffffff44}
 .waFloat{position:fixed;right:1rem;bottom:1rem;z-index:20;background:#25d366;color:#063!important;font-weight:800;text-decoration:none;padding:.75rem 1rem;border-radius:999px;box-shadow:0 4px 16px #0004}
-.installBtn{position:fixed;left:1rem;bottom:1rem;z-index:20;background:var(--gold);color:#111;border:0;font-weight:800;padding:.75rem 1rem;border-radius:999px;box-shadow:0 4px 16px #0004;cursor:pointer;font:inherit}
+.installBtn{position:fixed;left:1rem;bottom:1rem;z-index:20;background:var(--gold);color:#261F1B;border:0;font-weight:800;padding:.75rem 1rem;border-radius:999px;box-shadow:0 4px 16px #0004;cursor:pointer;font:inherit}
+@media(max-width:640px){nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap}nav a{white-space:nowrap}.hero.earth{grid-template-columns:1fr}.heroArt{min-height:150px}.sun{width:90px;height:90px}.mountain{border-left-width:90px;border-right-width:90px;border-bottom-width:100px}.heroText{padding:1.6rem 1.2rem}.hero form{flex-direction:column}.hero form .btn{justify-content:center}.tools>*{flex:1 1 100%}}
 ''')
 open(f'{SRC}/app.js','w').write('''
 document.getElementById('theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.theme=t};
@@ -109,17 +132,18 @@ function paint(){document.querySelectorAll('.save').forEach(b=>{const on=saved.h
 document.addEventListener('click',e=>{if(e.target.classList.contains('save')){const id=e.target.dataset.id;saved.has(id)?saved.delete(id):saved.add(id);localStorage.saved=JSON.stringify([...saved]);paint();filter()}});
 const q=document.getElementById('q'),type=document.getElementById('type'),so=document.getElementById('savedOnly'),fromEl=document.getElementById('from');
 const params=new URLSearchParams(location.search);if(q&&params.get('q'))q.value=params.get('q');if(fromEl)fromEl.value=params.get('from')||localStorage.fromCountry||'';if(type&&params.get('type'))type.value=params.get('type');function syncURL(){const u=new URL(location.href);[['q',q?.value],['type',type?.value],['from',fromEl?.value]].forEach(([k,v])=>v?u.searchParams.set(k,v):u.searchParams.delete(k));history.replaceState(null,'',u);if(fromEl)localStorage.fromCountry=fromEl.value}
-function fromOK(c){const f=fromEl?.value;if(!f)return true;const scope=c.dataset.scope,elig=(c.dataset.eligible||'').split(' ');if(f==='KE')return elig.includes('KE')||scope==='africa'||scope==='global';return scope==='africa'||scope==='global'}function filter(){syncURL();if(!document.querySelector('.card'))return;let n=0;const today=new Date().toISOString().slice(0,10);document.querySelectorAll('.card').forEach(c=>{const expired=c.dataset.deadline&&c.dataset.deadline<today;const ok=!expired&&(!q||!q.value||c.dataset.search.includes(q.value.toLowerCase()))&&(!type||!type.value||c.dataset.type===type.value)&&(!so||!so.checked||saved.has(c.querySelector('.save').dataset.id))&&fromOK(c);c.hidden=!ok;if(ok)n++});
+function fromOK(c){const f=fromEl?.value;if(!f)return true;const scope=c.dataset.scope,elig=(c.dataset.eligible||'').split(' ');if(f==='KE')return elig.includes('KE')||scope==='africa'||scope==='global';return scope==='africa'||scope==='global'}function filter(){syncURL();if(!document.querySelector('.card'))return;let n=0;const today=new Date().toISOString().slice(0,10);document.querySelectorAll('.card').forEach(c=>{const expired=c.dataset.deadline&&c.dataset.deadline<today;const ok=!expired&&(!q||!q.value||(c.dataset.search||'').includes(q.value.toLowerCase()))&&(!type||!type.value||c.dataset.type===type.value)&&(!so||!so.checked||saved.has(c.querySelector('.save')?.dataset.id))&&fromOK(c);c.hidden=!ok;if(ok)n++});
 const cnt=document.getElementById('count'),emp=document.getElementById('empty');if(cnt)cnt.textContent=n+' shown';if(emp)emp.hidden=n>0}
 [q,type,so,fromEl].forEach(el=>el&&el.addEventListener('input',filter));
-function deadlines(){document.querySelectorAll('[data-deadline]').forEach(el=>{if(el.dataset.done)return;el.dataset.done=1;const d=Math.ceil((new Date(el.dataset.deadline+'T23:59:59')-new Date())/864e5);el.textContent+=d<0?' — closed':d===0?' — closes today':` — ${d} days left`})}
+function deadlines(){document.querySelectorAll('.deadline[data-deadline]').forEach(el=>{if(el.dataset.done||!el.dataset.deadline)return;const t=new Date(el.dataset.deadline+'T23:59:59');if(isNaN(t))return;el.dataset.done=1;const d=Math.ceil((t-new Date())/864e5);el.textContent+=d<0?' — closed':d===0?' — closes today':d===1?' — 1 day left':` — ${d} days left`})}
 paint();filter();deadlines();
 /* --- Opportunities API: fetch api/opportunities.json, cache, fallback data.json, then static HTML --- */
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function cardHTML(r){const ke=r.kenya||r.country==='Kenya';
 const dl=r.deadline?`<span class="deadline" data-deadline="${esc(r.deadline)}">⏳ Closes ${esc(r.deadline)}</span>`:r.window?`<span>🗓 ${esc(r.window)} <small>(typical window, unconfirmed)</small></span>`:'<span>🗓 Check official site for dates</span>';
-const flags=(r.host_flag_svgs||['flags/xx.svg']).slice(0,4).map(s=>`<img class="flagIcon" src="${esc(s)}" alt="" width="24" height="16" loading="lazy">`).join('');
-return `<article class="card" data-search="${esc((r.name+' '+r.type+' '+r.country+' '+(r.host_country||'')+' '+r.levels+' '+r.funding).toLowerCase())}" data-type="${esc(r.type)}" data-eligible="${esc((r.eligible_country_codes||[]).join(' '))}" data-scope="${esc(r.eligibility_scope||'unknown_check_official')}" data-deadline="${esc(r.deadline||'')}"><span class="tag">${esc(r.type)}</span> <span class="tag flag" title="Offering / host country">${flags} ${esc(r.host_country||r.country||'Multiple / see official site')}</span><h3><a href="opportunity/${esc(r.id)}.html">${esc(r.name)}</a></h3><p>${esc((r.description||'').slice(0,180))}</p><p class="meta">${flags} ${esc(r.host_country||r.country||'Multiple / see official site')} · 🎓 ${esc(r.levels)}<br>💰 ${esc(r.funding)}<br>${dl}</p><div class="actions"><a class="btn" href="opportunity/${esc(r.id)}.html">View details</a><button class="save" data-id="${esc(r.id)}">☆ Save</button></div></article>`}
+const flags=((r.host_flag_svgs&&r.host_flag_svgs.length)?r.host_flag_svgs:['flags/xx.svg']).slice(0,4).map(s=>`<img class="flagIcon" src="${esc(s)}" alt="" width="24" height="16" loading="lazy">`).join('');
+const urg=r.deadline?(()=>{const d=Math.ceil((new Date(r.deadline+'T23:59:59')-new Date())/864e5);return isNaN(d)?'':d<=14?' urgent':d<=30?' soon':''})():'';
+return `<article class="card${urg}" data-region="${esc(r.region||'Global / beyond Africa')}" data-search="${esc((r.name+' '+r.type+' '+r.country+' '+(r.host_country||'')+' '+r.levels+' '+r.funding).toLowerCase())}" data-type="${esc(r.type)}" data-eligible="${esc((r.eligible_country_codes||[]).join(' '))}" data-scope="${esc(r.eligibility_scope||'unknown_check_official')}" data-deadline="${esc(r.deadline||'')}"><span class="tag">${esc(r.type)}</span> <span class="tag flag" title="Offering / host country">${flags} ${esc(r.host_country||r.country||'Multiple / see official site')}</span><h3><a href="opportunity/${esc(r.id)}.html">${esc(r.name)}</a></h3><p>${esc((r.description||'').slice(0,180))}</p><p class="meta">${flags} ${esc(r.host_country||r.country||'Multiple / see official site')} · 🎓 ${esc(r.levels)}<br>💰 ${esc(r.funding)}<br>${dl}</p><div class="actions"><a class="btn" href="opportunity/${esc(r.id)}.html">View details</a><button class="save" data-id="${esc(r.id)}">☆ Save</button></div></article>`}
 function applyFilter(rows,f){if(f==='kenya')return rows.filter(r=>r.kenya||r.country==='Kenya');
 if(f==='closing')return rows.filter(r=>r.deadline).sort((a,b)=>a.deadline.localeCompare(b.deadline));
 if(f==='Internship')return rows.filter(r=>r.type.includes('Internship'));
@@ -129,7 +153,7 @@ g.innerHTML=applyFilter(rows,g.dataset.apiFilter).map(cardHTML).join('');
 const st=document.getElementById('apiStatus');if(st)st.textContent=`· List updated ${updated||''} (${src})`;
 paint();filter();deadlines();return true}
 async function loadAPI(){const g=document.getElementById('grid');if(!g)return;
-const KEY='fundedpath_api_v2';
+const KEY='fundedpath_api_v3';
 try{const c=JSON.parse(localStorage.getItem(KEY)||'null');
 if(c&&c.rows)renderAPI(c.rows,'cached',c.updated)}catch(e){}
 for(const url of ['api/v1/opportunities.json','api/opportunities.json','data.json']){
@@ -137,6 +161,7 @@ try{const res=await fetch(url,{headers:{Accept:'application/json'}});if(!res.ok)
 const j=await res.json();const rows=Array.isArray(j)?j:j.data;const updated=j.meta?.updated_at?.slice(0,10)||'';
 if(renderAPI(rows,'live API',updated)){try{localStorage.setItem(KEY,JSON.stringify({rows,updated,at:Date.now()}))}catch(e){}return}}catch(e){}}
 const st=document.getElementById('apiStatus');if(st&&!st.textContent)st.textContent='· Showing saved list (offline)'}
+document.querySelectorAll('.regionChip').forEach(ch=>ch.onclick=()=>{const on=ch.classList.contains('on');document.querySelectorAll('.regionChip').forEach(c=>c.classList.remove('on'));let n=0;document.querySelectorAll('#grid .card').forEach(c=>{c.hidden=!on&&c.dataset.region!==ch.dataset.region;if(!c.hidden)n++});if(!on)ch.classList.add('on');const e=document.getElementById('empty');if(e)e.hidden=n>0;const note=document.getElementById('regionNote');if(note)note.firstChild.textContent=on?'Tap a region to filter closing-soon opportunities below. ':ch.dataset.region+': '+n+' closing soon. '});
 loadAPI();
 if('serviceWorker' in navigator){addEventListener('load',()=>{navigator.serviceWorker.register((location.pathname.includes('/opportunity/')?'../':'')+'sw.js').then(r=>r.update()).catch(()=>{});let swReloaded=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(swReloaded)return;swReloaded=true;location.reload()})})}
 let deferredInstall;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;const b=document.getElementById('installBtn');if(b)b.hidden=false});

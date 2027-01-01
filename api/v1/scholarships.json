@@ -2,7 +2,7 @@
  "meta": {
   "name": "FundedPath Africa Opportunities API",
   "version": "1.1",
-  "updated_at": "2027-01-01T16:59:32+00:00",
+  "updated_at": "2027-01-01T17:15:00+00:00",
   "count": 164,
   "kenya_count": 16,
   "closing_soon_count": 15,
@@ -51,7 +51,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "KAUST Fall 2027 Graduate Admission — Round 2 (MS / MS-PhD / PhD)",
@@ -77,7 +78,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Duke Karsh International Scholars Program 2027",
@@ -103,7 +105,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Queen Elizabeth Commonwealth Scholarships (QECS) 2027–28 Cycle 1",
@@ -127,7 +130,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "MEXT Teacher Training Scholarship Kenya 2027",
@@ -155,7 +159,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ADB-Japan Scholarship Program",
@@ -179,7 +184,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "AERC Collaborative Programmes",
@@ -203,7 +209,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Africa Oxford Initiative (AfOx)",
@@ -229,7 +236,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Africa Research Excellence Fund (AREF)",
@@ -255,7 +263,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "African Institute for Mathematical Sciences (AIMS)",
@@ -279,7 +288,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Aga Khan Foundation International Scholarship",
@@ -303,7 +313,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Aga Khan Foundation International Scholarship Programme",
@@ -327,7 +338,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "American University Emerging Global Leader",
@@ -353,7 +365,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Amsterdam Merit Scholarship",
@@ -379,7 +392,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ANSO Scholarship for Young Talents",
@@ -405,7 +419,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ANU Scholarships",
@@ -431,7 +446,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ARES International Training Scholarships",
@@ -457,7 +473,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ARES Scholarships",
@@ -483,7 +500,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Ashinaga Africa Initiative",
@@ -507,7 +525,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Australia Awards",
@@ -533,7 +552,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Australia Research Training Program (RTP) Scholarships",
@@ -559,7 +579,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Beit Trust Postgraduate Scholarships",
@@ -587,7 +608,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Southern Africa"
   },
   {
    "name": "Bocconi International Awards",
@@ -613,7 +635,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Bolashak International Scholarship",
@@ -637,7 +660,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Brazil PEC-PG Graduate Scholarship",
@@ -663,7 +687,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Brunei Darussalam Government Scholarship (BDGS)",
@@ -689,7 +714,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Cambridge Trust Scholarships",
@@ -715,7 +741,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "CampusBourses – Scholarship Directory",
@@ -741,7 +768,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Canada Graduate Research Scholarship - Doctoral (CGRS D)",
@@ -767,7 +795,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Canon Collins RMTF Scholarships",
@@ -793,7 +822,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Southern Africa"
   },
   {
    "name": "Chevening Scholarships",
@@ -819,7 +849,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Chinese Government Scholarship (CSC)",
@@ -845,7 +876,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Clarendon Fund (Oxford)",
@@ -871,7 +903,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Clarendon Scholarships (University of Oxford)",
@@ -897,7 +930,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Commonwealth Distance Learning Scholarships",
@@ -923,7 +957,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Commonwealth Master's & PhD Scholarships",
@@ -949,7 +984,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Commonwealth Master's Scholarships",
@@ -975,7 +1011,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Commonwealth PhD Scholarships",
@@ -1001,7 +1038,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Commonwealth Shared Scholarships",
@@ -1027,7 +1065,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Czech Government Scholarships",
@@ -1053,7 +1092,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Czech Government Scholarships (Developing Countries)",
@@ -1079,7 +1119,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "DAAD Scholarships (incl. EPOS)",
@@ -1105,7 +1146,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Deutschlandstipendium",
@@ -1131,7 +1173,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Eiffel Excellence Scholarship",
@@ -1157,7 +1200,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Erasmus Mundus Joint Master's",
@@ -1183,7 +1227,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Erasmus+ International Credit Mobility",
@@ -1209,7 +1254,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP)",
@@ -1235,7 +1281,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ETH Zurich Excellence Scholarship (ESOP)",
@@ -1261,7 +1308,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "EURAXESS – Researchers in Motion",
@@ -1287,7 +1335,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Fogarty International Center (NIH)",
@@ -1313,7 +1362,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "France Excellence Eiffel Scholarship",
@@ -1339,7 +1389,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Friedrich Ebert Foundation Scholarships",
@@ -1365,7 +1416,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Fulbright Foreign Student Program",
@@ -1391,7 +1443,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Fully funded US PhDs (assistantships)",
@@ -1417,7 +1470,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Gates Cambridge Scholarship",
@@ -1443,7 +1497,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Gates Foundation – Grand Challenges",
@@ -1467,7 +1522,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Geneva Graduate Institute Scholarships",
@@ -1493,7 +1549,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Global Korea Scholarship (GKS)",
@@ -1519,7 +1576,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Government of Ireland International Education Scholarships",
@@ -1545,7 +1603,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Government of Ireland International Education Scholarships (GOI-IES)",
@@ -1571,7 +1630,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "GREAT Scholarships",
@@ -1597,7 +1657,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Hamad Bin Khalifa University (HBKU)",
@@ -1623,7 +1684,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Heinrich Böll Foundation Scholarships",
@@ -1649,7 +1711,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
@@ -1675,7 +1738,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ICCR Scholarships",
@@ -1701,7 +1765,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ICCR Scholarships (India)",
@@ -1727,7 +1792,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "ICTP Programmes (Trieste, Italy)",
@@ -1753,7 +1819,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "IDRC Research Awards",
@@ -1779,7 +1846,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Imperial College President's PhD Scholarships",
@@ -1805,7 +1873,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Indonesia KNB Scholarship",
@@ -1831,7 +1900,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Institut Pasteur International PhD Programme",
@@ -1857,7 +1927,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Institute of Tropical Medicine Antwerp",
@@ -1883,7 +1954,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Intra-Africa Academic Mobility Scheme",
@@ -1907,7 +1979,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Invest Your Talent in Italy",
@@ -1933,7 +2006,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Islamic Development Bank (IsDB) Scholarship Programmes",
@@ -1957,7 +2031,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Islamic Development Bank Scholarship Programme",
@@ -1983,7 +2058,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Italian Government (MAECI) Scholarships",
@@ -2009,7 +2085,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "JASSO Scholarships",
@@ -2035,7 +2112,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "JICA Africa Programmes (ABE Initiative)",
@@ -2061,7 +2139,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Joint Japan/World Bank Graduate Scholarship",
@@ -2085,7 +2164,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP)",
@@ -2109,7 +2189,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "KAAD Scholarships",
@@ -2135,7 +2216,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "KAIST International Scholarships",
@@ -2161,7 +2243,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Khalifa University Scholarships",
@@ -2187,7 +2270,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Knight-Hennessy Scholars",
@@ -2213,7 +2297,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "KOICA Scholarship Programme",
@@ -2239,7 +2324,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Konrad-Adenauer-Stiftung Scholarships",
@@ -2265,7 +2351,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "L'Oréal–UNESCO For Women in Science",
@@ -2291,7 +2378,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Leiden University Excellence Scholarship (LExS)",
@@ -2317,7 +2405,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Lester B. Pearson International Scholarships (University of Toronto)",
@@ -2343,7 +2432,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Lester B. Pearson Scholarship (U of Toronto)",
@@ -2369,7 +2459,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "LSHTM Scholarships",
@@ -2395,7 +2486,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Lund University Global Scholarship",
@@ -2421,7 +2513,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Malaysia International Scholarship (MIS)",
@@ -2447,7 +2540,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Manaaki New Zealand Scholarships",
@@ -2473,7 +2567,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Marie Skłodowska-Curie Actions (MSCA)",
@@ -2499,7 +2594,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Mastercard Foundation Scholars Program",
@@ -2523,7 +2619,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Max Planck IMPRS PhD Programmes",
@@ -2549,7 +2646,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "MBZUAI Graduate Funding",
@@ -2575,7 +2673,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "McCall MacBain Scholarships (McGill University)",
@@ -2601,7 +2700,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Melbourne Graduate Research Scholarships",
@@ -2627,7 +2727,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Melbourne Research Scholarship",
@@ -2653,7 +2754,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Mexican Government Excellence Scholarships for Foreigners (AMEXCID)",
@@ -2679,7 +2781,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Mexican Government Scholarships (AMEXCID)",
@@ -2705,7 +2808,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "MEXT Japanese Government Scholarship",
@@ -2731,7 +2835,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "National Research Foundation (South Africa)",
@@ -2757,7 +2862,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Southern Africa"
   },
   {
    "name": "NAWA – Ignacy Łukasiewicz Scholarship (Poland)",
@@ -2783,7 +2889,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "NL Scholarship",
@@ -2809,7 +2916,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "NUS Research Scholarship",
@@ -2835,7 +2943,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "OAS Academic Scholarship Program",
@@ -2859,7 +2968,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Obama Foundation Scholars",
@@ -2885,7 +2995,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Okinawa Institute of Science & Technology (OIST)",
@@ -2911,7 +3022,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "OPEC Fund Scholarship",
@@ -2937,7 +3049,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Open Doors: Russian Scholarship Project",
@@ -2963,7 +3076,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Oxford-Pershing Square Graduate Scholarships",
@@ -2989,7 +3103,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Pan African University (African Union)",
@@ -3013,7 +3128,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Pan African University Scholarships",
@@ -3037,7 +3153,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "PASET – Regional Scholarship & Innovation Fund (RSIF)",
@@ -3061,7 +3178,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "PEC-PG Brazil (CAPES)",
@@ -3087,7 +3205,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Radboud Scholarship Programme",
@@ -3113,7 +3232,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Reach Oxford Scholarship",
@@ -3139,7 +3259,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Research Training Program (RTP)",
@@ -3165,7 +3286,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Rhodes Scholarship",
@@ -3191,7 +3313,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Romania MFA Government Scholarships",
@@ -3217,7 +3340,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Romanian Government Scholarships",
@@ -3243,7 +3367,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "RUFORUM Scholarships",
@@ -3267,7 +3392,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Schlumberger Foundation Faculty for the Future",
@@ -3291,7 +3417,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Schwarzman Scholars",
@@ -3317,7 +3444,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Science for Africa Foundation",
@@ -3345,7 +3473,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Seoul National University Scholarships",
@@ -3371,7 +3500,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Singapore International Graduate Award (SINGA)",
@@ -3397,7 +3527,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Slovak National Scholarship Programme",
@@ -3423,7 +3554,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Stefan Banach NAWA Programme",
@@ -3449,7 +3581,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Stipendium Hungaricum",
@@ -3475,7 +3608,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "africa",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Study in Finland Scholarships",
@@ -3501,7 +3635,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Study in Saudi – Government Scholarships",
@@ -3527,7 +3662,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Swedish Institute Scholarship for Global Professionals 2027",
@@ -3553,7 +3689,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Swiss Government Excellence Scholarships",
@@ -3579,7 +3716,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Taiwan ICDF Scholarships",
@@ -3605,7 +3743,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Taiwan Scholarship (MOE)",
@@ -3631,7 +3770,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "TaiwanICDF International Higher Education Scholarship",
@@ -3657,7 +3797,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Trudeau Foundation Doctoral Scholarships",
@@ -3683,7 +3824,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Türkiye Bursları",
@@ -3709,7 +3851,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Türkiye Scholarships (Türkiye Bursları)",
@@ -3735,7 +3878,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "UBC International Scholars",
@@ -3761,7 +3905,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "University of Auckland Doctoral Scholarships",
@@ -3787,7 +3932,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "University of Edinburgh Scholarships",
@@ -3813,7 +3959,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "University of Padova Excellence Scholarships",
@@ -3839,7 +3986,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "University of Queensland Research Scholarships",
@@ -3865,7 +4013,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "University of Sydney Scholarships",
@@ -3891,7 +4040,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "University of Westminster Full International Scholarships",
@@ -3917,7 +4067,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Université Paris-Saclay International Master's Scholarships",
@@ -3943,7 +4094,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Uppsala University Global Scholarships",
@@ -3969,7 +4121,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Utrecht Excellence Scholarship",
@@ -3995,7 +4148,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "VLIR-UOS ICP Connect Scholarships",
@@ -4021,7 +4175,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "VLIR-UOS Scholarships",
@@ -4047,7 +4202,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Wageningen University Scholarships",
@@ -4073,7 +4229,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Weidenfeld-Hoffmann Scholarships",
@@ -4099,7 +4256,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Wellcome Funding Schemes",
@@ -4125,7 +4283,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "WHO/TDR Postgraduate Training Scheme",
@@ -4151,7 +4310,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Yenching Academy of Peking University",
@@ -4177,7 +4337,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Yenching Academy Scholarship (Peking University)",
@@ -4203,7 +4364,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Émile Boutmy Scholarship (Sciences Po)",
@@ -4229,7 +4391,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Europubhealth+ Erasmus Mundus Joint Master 2027–2029",
@@ -4253,7 +4416,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   }
  ]
 }

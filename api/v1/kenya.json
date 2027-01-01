@@ -2,7 +2,7 @@
  "meta": {
   "name": "FundedPath Africa Opportunities API",
   "version": "1.1",
-  "updated_at": "2027-01-01T16:59:32+00:00",
+  "updated_at": "2027-01-01T17:15:00+00:00",
   "count": 16,
   "kenya_count": 16,
   "closing_soon_count": 15,
@@ -51,7 +51,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Standard Media Group Industrial Attachment — January 2027 Intake",
@@ -79,7 +80,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Strathmore University @iLabAfrica Research Scholar Programme 2027",
@@ -107,7 +109,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "President's Fellowship — Chandaria Legacy Award Cohort 7 (2027)",
@@ -135,7 +138,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "AFRACA Digital Programme Internships 2027 (Nairobi / remote)",
@@ -163,7 +167,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "OpenAI Foundation Fellowship 2027",
@@ -191,7 +196,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "CEMA Internship Program 2027",
@@ -219,7 +225,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "MEXT Teacher Training Scholarship Kenya 2027",
@@ -247,7 +254,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "NHC Industrial Attachment Jan-Mar 2027",
@@ -275,7 +283,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Vienna BioCenter Talents for Future",
@@ -303,7 +312,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "CIFOR-ICRAF / World Agroforestry Internship",
@@ -331,7 +341,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "ILRI Internship Programme",
@@ -359,7 +370,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "KEMRI Internship Program",
@@ -387,7 +399,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "KEMRI-Wellcome Postgraduate Diploma Research Internships",
@@ -415,7 +428,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Kenya Public Service Internship Programme (PSIP)",
@@ -443,7 +457,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "UNEP Internships (Nairobi)",
@@ -471,7 +486,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   }
  ]
 }

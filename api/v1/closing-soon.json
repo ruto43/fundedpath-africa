@@ -2,7 +2,7 @@
  "meta": {
   "name": "FundedPath Africa Opportunities API",
   "version": "1.1",
-  "updated_at": "2027-01-01T16:59:32+00:00",
+  "updated_at": "2027-01-01T17:15:00+00:00",
   "count": 15,
   "kenya_count": 16,
   "closing_soon_count": 15,
@@ -49,7 +49,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Duke Karsh International Scholars Program 2027",
@@ -75,7 +76,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "OpenAI Foundation Fellowship 2027",
@@ -103,7 +105,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Standard Media Group Industrial Attachment — January 2027 Intake",
@@ -131,7 +134,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "CEMA Internship Program 2027",
@@ -159,7 +163,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Europubhealth+ Erasmus Mundus Joint Master 2027–2029",
@@ -183,7 +188,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Vienna BioCenter Talents for Future",
@@ -211,7 +217,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Queen Elizabeth Commonwealth Scholarships (QECS) 2027–28 Cycle 1",
@@ -235,7 +242,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "unknown_check_official",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Communications Authority of Kenya Student Attachment 2027",
@@ -263,7 +271,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "Strathmore University @iLabAfrica Research Scholar Programme 2027",
@@ -291,7 +300,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "NHC Industrial Attachment Jan-Mar 2027",
@@ -319,7 +329,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "AFRACA Digital Programme Internships 2027 (Nairobi / remote)",
@@ -347,7 +358,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "President's Fellowship — Chandaria Legacy Award Cohort 7 (2027)",
@@ -375,7 +387,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "East Africa"
   },
   {
    "name": "MEXT Teacher Training Scholarship Kenya 2027",
@@ -403,7 +416,8 @@
     "KE"
    ],
    "eligibility_scope": "kenya_confirmed",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   },
   {
    "name": "Swedish Institute Scholarship for Global Professionals 2027",
@@ -429,7 +443,8 @@
    ],
    "eligible_country_codes": [],
    "eligibility_scope": "global",
-   "status": "active"
+   "status": "active",
+   "region": "Global / beyond Africa"
   }
  ]
 }
