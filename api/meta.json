@@ -1,12 +1,21 @@
 {
  "name": "FundedPath Africa Opportunities API",
- "version": "1.0",
- "updated_at": "2027-01-01T16:44:03+00:00",
+ "version": "1.1",
+ "updated_at": "2027-01-01T16:59:32+00:00",
  "count": 285,
  "kenya_count": 16,
  "closing_soon_count": 15,
+ "expired_count": 0,
+ "total_including_expired": 285,
  "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
  "endpoints": {
+  "v1_all": "/api/v1/opportunities.json",
+  "v1_kenya": "/api/v1/kenya.json",
+  "v1_closing_soon": "/api/v1/closing-soon.json",
+  "v1_scholarships": "/api/v1/scholarships.json",
+  "v1_fellowships": "/api/v1/fellowships.json",
+  "v1_internships": "/api/v1/internships.json",
+  "v1_expired": "/api/v1/expired.json",
   "all": "/api/opportunities.json",
   "legacy": "/data.json",
   "meta": "/api/meta.json"

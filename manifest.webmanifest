@@ -1,1 +1,43 @@
-{"name":"FundedPath Africa","short_name":"FundedPath","description":"Funded scholarships, fellowships & internships for African students","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#0b1f4a","theme_color":"#0b1f4a","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/maskable-192.png","sizes":"192x192","type":"image/png","purpose":"maskable"},{"src":"icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+ "name": "FundedPath Africa",
+ "short_name": "FundedPath",
+ "description": "Funded scholarships, fellowships & internships for African students",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b1f4a",
+ "theme_color": "#0b1f4a",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "./index.html",
+ "lang": "en",
+ "categories": [
+  "education"
+ ],
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ]
+}

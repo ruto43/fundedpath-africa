@@ -4,3 +4,10 @@
 /data.json
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300, stale-while-revalidate=86400
+/flags/*
+  Cache-Control: public, max-age=604800, immutable
+/sw.js
+  Cache-Control: no-cache
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

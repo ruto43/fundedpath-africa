@@ -29,7 +29,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "data.json"
 REQUIRED = ["name", "type", "country", "levels", "funding", "description", "url", "source"]
-FIELDS = REQUIRED + ["window", "deadline", "kenya", "id", "last_verified", "report_url"]
+FIELDS = REQUIRED + ["window", "deadline", "kenya", "id", "last_verified", "report_url", "host_country", "host_country_codes", "host_flag_svgs", "eligible_country_codes", "eligibility_scope", "status"]
 
 def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:90]
@@ -47,6 +47,8 @@ def normalise(row):
     r = {k: row.get(k, "" if k != "kenya" else False) for k in FIELDS}
     r["id"] = r["id"] or slug(r["name"])
     r["kenya"] = bool(r["kenya"]) or r["country"] == "Kenya"
+    from flags import enrich
+    enrich(r)  # host/eligible ISO + SVG flags
     r["last_verified"] = r["last_verified"] or date.today().isoformat()
     r["report_url"] = r["report_url"] or (
         "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20"

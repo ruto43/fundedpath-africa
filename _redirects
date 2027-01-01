@@ -1,2 +1,10 @@
 /api/opportunities /api/opportunities.json 200
 /api/meta /api/meta.json 200
+/api/v1/opportunities /api/v1/opportunities.json 200
+/api/v1/kenya /api/v1/kenya.json 200
+/api/v1/closing-soon /api/v1/closing-soon.json 200
+/api/v1/scholarships /api/v1/scholarships.json 200
+/api/v1/fellowships /api/v1/fellowships.json 200
+/api/v1/internships /api/v1/internships.json 200
+/api/v1/expired /api/v1/expired.json 200
+/api/v1/meta /api/v1/meta.json 200
