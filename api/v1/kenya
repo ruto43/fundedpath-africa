@@ -2,12 +2,12 @@
  "meta": {
   "name": "FundedPath Africa Opportunities API",
   "version": "1.1",
-  "updated_at": "2027-01-02T04:33:34+00:00",
-  "count": 20,
-  "kenya_count": 20,
-  "closing_soon_count": 24,
+  "updated_at": "2027-01-02T05:42:43+00:00",
+  "count": 21,
+  "kenya_count": 21,
+  "closing_soon_count": 28,
   "expired_count": 0,
-  "total_including_expired": 293,
+  "total_including_expired": 297,
   "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
   "endpoints": {
    "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
@@ -603,6 +603,35 @@
     "flags/ke.svg",
     "flags/ug.svg",
     "flags/tz.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Coastal Bottlers Communications & CSR Support Trainee 2027 — Kenya",
+   "type": "Internship",
+   "country": "Kenya",
+   "levels": "Graduates (communications, PR, journalism, marketing, media)",
+   "funding": "Trainee role — pay not stated in advert",
+   "description": "Communications & CSR Support Trainee in the Public Affairs, Communications & Sustainability (PACS) Department at Coastal Bottlers Limited, Kenya. For graduates with a bachelor's degree in Communication, Public Relations, Journalism, Marketing, Media Studies or a related field. Apply by email to recruitment@coastalbottlers.com with the subject line Communications & CSR Support Trainee. Pay and duration are not stated in the advert.",
+   "url": "https://ke.linkedin.com/company/cocacolacbl",
+   "source": "Coastal Bottlers Limited official LinkedIn company post, verified 2 Jan 2027",
+   "window": "Open now — closes 4 Jan 2027",
+   "deadline": "2027-01-04",
+   "kenya": true,
+   "id": "coastal-bottlers-communications-csr-support-trainee-2027-kenya",
+   "last_verified": "2027-01-02",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Coastal%20Bottlers%20Communications%20%26%20CSR%20Support%20Trainee%202027%20%E2%80%94%20Kenya",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
    ],
    "eligible_country_codes": [
     "KE"

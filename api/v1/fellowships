@@ -2,12 +2,12 @@
  "meta": {
   "name": "FundedPath Africa Opportunities API",
   "version": "1.1",
-  "updated_at": "2027-01-02T04:33:34+00:00",
-  "count": 67,
-  "kenya_count": 20,
-  "closing_soon_count": 24,
+  "updated_at": "2027-01-02T05:42:43+00:00",
+  "count": 68,
+  "kenya_count": 21,
+  "closing_soon_count": 28,
   "expired_count": 0,
-  "total_including_expired": 293,
+  "total_including_expired": 297,
   "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
   "endpoints": {
    "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
@@ -1847,6 +1847,33 @@
    "eligibility_scope": "kenya_confirmed",
    "status": "active",
    "region": "East Africa"
+  },
+  {
+   "name": "MPIWG First Research Article Fellowship 2027–28 (Berlin)",
+   "type": "Fellowship",
+   "country": "Germany",
+   "levels": "PhD students at African, Asian or Latin American institutions",
+   "funding": "Monthly stipend per Max Planck Society guidelines; travel/housing not stated",
+   "description": "Six-month fellowships at the Max Planck Institute for the History of Science (MPIWG), Berlin, 1 Sep 2027 – 28 Feb 2028, for doctoral students enrolled at Asian, African or Latin American institutions to prepare their first single-authored research paper in English, on history of science, technology and medicine or science and technology studies. Fellows must remain enrolled at their home institution through the fellowship. Apply via the MPIWG application portal by 15 Jan 2027, 23:59 CET.",
+   "url": "https://www.mpg.de/27012389/first-research-article-fellowship-program",
+   "source": "Max Planck Society official call, verified 2 Jan 2027",
+   "window": "Open now — closes 15 Jan 2027, 23:59 CET",
+   "deadline": "2027-01-15",
+   "kenya": false,
+   "id": "mpiwg-first-research-article-fellowship-2027-28-berlin",
+   "last_verified": "2027-01-02",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20MPIWG%20First%20Research%20Article%20Fellowship%202027%E2%80%9328%20%28Berlin%29",
+   "host_country": "Germany",
+   "host_country_codes": [
+    "DE"
+   ],
+   "host_flag_svgs": [
+    "flags/de.svg"
+   ],
+   "eligible_country_codes": [],
+   "eligibility_scope": "africa",
+   "status": "active",
+   "region": "Global / beyond Africa"
   }
  ]
 }
