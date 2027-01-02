@@ -1,0 +1,25 @@
+name: Unpack Jan2 website
+on:
+  push:
+    paths:
+      - fundedpath-push-2027-01-02.zip
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack zip over repo
+        run: |
+          unzip -o fundedpath-push-2027-01-02.zip
+          rm fundedpath-push-2027-01-02.zip
+          rm .github/workflows/unpack-jan2-20270102.yml
+      - name: Commit unpacked site
+        run: |
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add -A
+          git commit -m "Publish Jan 2 website from zip" || exit 0
+          git push
