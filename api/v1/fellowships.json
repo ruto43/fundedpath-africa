@@ -2,12 +2,12 @@
  "meta": {
   "name": "FundedPath Africa Opportunities API",
   "version": "1.1",
-  "updated_at": "2027-01-01T19:21:05+00:00",
-  "count": 65,
-  "kenya_count": 16,
-  "closing_soon_count": 15,
+  "updated_at": "2027-01-02T04:33:34+00:00",
+  "count": 67,
+  "kenya_count": 20,
+  "closing_soon_count": 24,
   "expired_count": 0,
-  "total_including_expired": 285,
+  "total_including_expired": 293,
   "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
   "endpoints": {
    "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
@@ -1789,6 +1789,64 @@
    "eligibility_scope": "unknown_check_official",
    "status": "active",
    "region": "Global / beyond Africa"
+  },
+  {
+   "name": "GLF Landscape Leadership Camp 2027 (Nairobi)",
+   "type": "Fellowship",
+   "country": "Kenya",
+   "levels": "Young leaders aged 18–35",
+   "funding": "Limited full and partial travel support — not fully funded for everyone",
+   "description": "Leadership camp in Nairobi, Kenya in April 2027 for citizens and current residents of an African country aged 18–35. Limited full and partial travel support (travel, accommodation, attendance costs) is awarded on need and merit; other selected participants raise their own funds. A one-minute video in your own words is required.",
+   "url": "https://events.globallandscapesforum.org/2027-glf-landscape-leadership-camp-in-africa/",
+   "source": "Global Landscapes Forum official event page, verified 2 Jan 2027",
+   "window": "Open now — closes 11 Jan 2027",
+   "deadline": "2027-01-11",
+   "kenya": true,
+   "id": "glf-landscape-leadership-camp-2027-nairobi",
+   "last_verified": "2027-01-02",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20GLF%20Landscape%20Leadership%20Camp%202027%20%28Nairobi%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "LEA-WH Fellowship Cohort II 2027 (KEMRI)",
+   "type": "Fellowship",
+   "country": "Kenya",
+   "levels": "Researchers and innovators in women's health across Africa",
+   "funding": "Fellowship, mentorship and leadership training — stipend not stated on official page",
+   "description": "12-month women's health research and innovation fellowship implemented by the Kenya Medical Research Institute (KEMRI) with the U.S. National Academy of Medicine. Twenty fellows. Applications opened 1 Dec 2026; informational webinar 7 Jan 2027. Check track criteria on the official portal before applying.",
+   "url": "https://lea-whafrica.com/",
+   "source": "LEA-WH official site (KEMRI), verified 2 Jan 2027",
+   "window": "Open now — closes 22 Jan 2027",
+   "deadline": "2027-01-22",
+   "kenya": true,
+   "id": "lea-wh-fellowship-cohort-ii-2027-kemri",
+   "last_verified": "2027-01-02",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20LEA-WH%20Fellowship%20Cohort%20II%202027%20%28KEMRI%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
  "name": "FundedPath Africa Opportunities API",
  "version": "1.1",
- "updated_at": "2027-01-01T19:21:05+00:00",
- "count": 285,
- "kenya_count": 16,
- "closing_soon_count": 15,
+ "updated_at": "2027-01-02T04:33:34+00:00",
+ "count": 293,
+ "kenya_count": 20,
+ "closing_soon_count": 24,
  "expired_count": 0,
- "total_including_expired": 285,
+ "total_including_expired": 293,
  "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
  "endpoints": {
   "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",

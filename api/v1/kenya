@@ -2,12 +2,12 @@
  "meta": {
   "name": "FundedPath Africa Opportunities API",
   "version": "1.1",
-  "updated_at": "2027-01-01T19:21:05+00:00",
-  "count": 16,
-  "kenya_count": 16,
-  "closing_soon_count": 15,
+  "updated_at": "2027-01-02T04:33:34+00:00",
+  "count": 20,
+  "kenya_count": 20,
+  "closing_soon_count": 24,
   "expired_count": 0,
-  "total_including_expired": 285,
+  "total_including_expired": 293,
   "source": "Official provider pages only; deadlines exact only where provider publishes them, typical windows labelled unconfirmed.",
   "endpoints": {
    "v1_all": "https://ruto43.github.io/fundedpath-africa/api/v1/opportunities.json",
@@ -481,6 +481,128 @@
    ],
    "host_flag_svgs": [
     "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "GLF Landscape Leadership Camp 2027 (Nairobi)",
+   "type": "Fellowship",
+   "country": "Kenya",
+   "levels": "Young leaders aged 18–35",
+   "funding": "Limited full and partial travel support — not fully funded for everyone",
+   "description": "Leadership camp in Nairobi, Kenya in April 2027 for citizens and current residents of an African country aged 18–35. Limited full and partial travel support (travel, accommodation, attendance costs) is awarded on need and merit; other selected participants raise their own funds. A one-minute video in your own words is required.",
+   "url": "https://events.globallandscapesforum.org/2027-glf-landscape-leadership-camp-in-africa/",
+   "source": "Global Landscapes Forum official event page, verified 2 Jan 2027",
+   "window": "Open now — closes 11 Jan 2027",
+   "deadline": "2027-01-11",
+   "kenya": true,
+   "id": "glf-landscape-leadership-camp-2027-nairobi",
+   "last_verified": "2027-01-02",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20GLF%20Landscape%20Leadership%20Camp%202027%20%28Nairobi%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "LEA-WH Fellowship Cohort II 2027 (KEMRI)",
+   "type": "Fellowship",
+   "country": "Kenya",
+   "levels": "Researchers and innovators in women's health across Africa",
+   "funding": "Fellowship, mentorship and leadership training — stipend not stated on official page",
+   "description": "12-month women's health research and innovation fellowship implemented by the Kenya Medical Research Institute (KEMRI) with the U.S. National Academy of Medicine. Twenty fellows. Applications opened 1 Dec 2026; informational webinar 7 Jan 2027. Check track criteria on the official portal before applying.",
+   "url": "https://lea-whafrica.com/",
+   "source": "LEA-WH official site (KEMRI), verified 2 Jan 2027",
+   "window": "Open now — closes 22 Jan 2027",
+   "deadline": "2027-01-22",
+   "kenya": true,
+   "id": "lea-wh-fellowship-cohort-ii-2027-kemri",
+   "last_verified": "2027-01-02",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20LEA-WH%20Fellowship%20Cohort%20II%202027%20%28KEMRI%29",
+   "host_country": "Kenya",
+   "host_country_codes": [
+    "KE"
+   ],
+   "host_flag_svgs": [
+    "flags/ke.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "East Africa"
+  },
+  {
+   "name": "Global UGRAD Exchange Program 2027–28 (USA, Kenya eligible)",
+   "type": "Scholarship",
+   "country": "United States",
+   "levels": "Undergraduate",
+   "funding": "Fully funded exchange — tuition, travel, housing, meals and stipend per programme",
+   "description": "U.S. Government one-semester non-degree exchange in the USA in fall 2027 or spring 2028. Kenya is a participating country. For full-time undergraduates aged 18+ by 1 Aug 2027 in eligible fields. Deadline 11 Jan 2027, 11:59pm EST (12 Jan 7:59am EAT); recommenders must also submit by then.",
+   "url": "https://www.globalugrad.org/participating-countries/",
+   "source": "Global UGRAD official participating countries and apply pages, verified 2 Jan 2027",
+   "window": "Open now — closes 11 Jan 2027, 11:59pm EST",
+   "deadline": "2027-01-11",
+   "kenya": true,
+   "id": "global-ugrad-exchange-program-2027-28-usa-kenya-eligible",
+   "last_verified": "2027-01-02",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20Global%20UGRAD%20Exchange%20Program%202027%E2%80%9328%20%28USA%2C%20Kenya%20eligible%29",
+   "host_country": "United States",
+   "host_country_codes": [
+    "US"
+   ],
+   "host_flag_svgs": [
+    "flags/us.svg"
+   ],
+   "eligible_country_codes": [
+    "KE"
+   ],
+   "eligibility_scope": "kenya_confirmed",
+   "status": "active",
+   "region": "Global / beyond Africa"
+  },
+  {
+   "name": "COCREATE-Africa Credit-Seeking Mobility Scholarships 2026/2027",
+   "type": "Scholarship",
+   "country": "Ethiopia; Kenya; Uganda; Tanzania; DR Congo",
+   "levels": "Master's;PhD",
+   "funding": "MSc €890/month, PhD €1,230/month incl. travel, visa, accommodation; tuition and insurance covered",
+   "description": "EU Intra-Africa Academic Mobility research stays for postgraduate students already enrolled at African institutions — credit-seeking mobility, not a full-degree scholarship. Six PhD (up to 9 months) and fifteen MSc (6–8 months) awards at hosts in Ethiopia, Kenya (University of Eldoret), Uganda, Tanzania and DR Congo; host must be outside your country of citizenship or residence. Deadline 10 Jan 2027, 17:00 EAT.",
+   "url": "https://www.co-createafrica.org/index.php/2026/12/22/credit-seeking-mobility-scholarships-2026-2027/",
+   "source": "COCREATE-Africa official call, verified 2 Jan 2027",
+   "window": "Open now — closes 10 Jan 2027, 17:00 EAT",
+   "deadline": "2027-01-10",
+   "kenya": true,
+   "id": "cocreate-africa-credit-seeking-mobility-scholarships-2026-2027",
+   "last_verified": "2027-01-02",
+   "report_url": "https://github.com/ruto43/fundedpath-africa/issues/new?title=Broken%20link%3A%20COCREATE-Africa%20Credit-Seeking%20Mobility%20Scholarships%202026/2027",
+   "host_country": "Ethiopia; Kenya; Uganda; Tanzania; DR Congo",
+   "host_country_codes": [
+    "ET",
+    "KE",
+    "UG",
+    "TZ"
+   ],
+   "host_flag_svgs": [
+    "flags/et.svg",
+    "flags/ke.svg",
+    "flags/ug.svg",
+    "flags/tz.svg"
    ],
    "eligible_country_codes": [
     "KE"
