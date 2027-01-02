@@ -1,0 +1,23 @@
+name: Unpack Jan 2 linkfix zip
+on:
+  push:
+    paths:
+      - "fundedpath-push-2027-01-02-linkfix.zip"
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack website zip over repository root
+        run: |
+          set -e
+          unzip -o fundedpath-push-2027-01-02-linkfix.zip -d .
+          rm fundedpath-push-2027-01-02-linkfix.zip
+          rm .github/workflows/unpack-jan2-linkfix-20270102.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish Jan 2 linkfix website from zip" || echo "No changes"
+          git push
